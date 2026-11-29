@@ -1,0 +1,81 @@
+:root {
+  --bach-hoa-xanh-primary: #008848;
+  --bach-hoa-xanh-accent-1: #FFD400; /* Fresh Yellow */
+  --bach-hoa-xanh-accent-2: #333333; /* Dark Gray */
+  --be-primary: #FFC700;
+  --be-accent-1: #111111; /* be Black */
+  --bitis-primary: #ED1C24;
+  --bitis-accent-1: #FF4F00; /* Hunter Orange */
+  --bitis-accent-2: #333333; /* Dark Gray */
+  --fpt-primary: #F37021;
+  --fpt-accent-1: #00A0E3; /* FPT Blue */
+  --fpt-accent-2: #FFDD00; /* FPT Yellow */
+  --fpt-accent-3: #333333; /* Dark Gray */
+  --highlands-coffee-primary: #A6192E;
+  --highlands-coffee-accent-1: #5C2E1F; /* Highlands Brown */
+  --highlands-coffee-accent-2: #F5EFE6; /* Cream */
+  --hoa-phat-primary: #00529B;
+  --hoa-phat-accent-1: #6B7280; /* Steel Gray */
+  --hoa-phat-accent-2: #333333; /* Dark Gray */
+  --mbbank-primary: #0033A0;
+  --mbbank-accent-1: #FFD700; /* Gold Accent */
+  --mbbank-accent-2: #333333; /* Dark Gray */
+  --momo-primary: #A50064;
+  --momo-accent-1: #FF6B9D; /* Soft Pink */
+  --momo-accent-2: #333333; /* Dark Gray */
+  --phuc-long-primary: #00693C;
+  --phuc-long-accent-1: #C9A227; /* Tea Gold */
+  --phuc-long-accent-2: #F5EFE6; /* Cream */
+  --pnj-primary: #A6093D;
+  --pnj-accent-1: #C9A227; /* PNJ Gold */
+  --pnj-accent-2: #333333; /* Dark Gray */
+  --techcombank-primary: #E31837;
+  --techcombank-accent-1: #FFD700; /* Gold Accent */
+  --techcombank-accent-2: #333333; /* Dark Gray */
+  --th-true-milk-primary: #005EB8;
+  --th-true-milk-accent-1: #7FB8E6; /* Sky Blue */
+  --th-true-milk-accent-2: #333333; /* Dark Gray */
+  --the-gioi-di-dong-primary: #FFD400;
+  --the-gioi-di-dong-accent-1: #111111; /* TGDD Black */
+  --tiki-primary: #1A94FF;
+  --tiki-accent-1: #FF6A00; /* Tiki Orange */
+  --tiki-accent-2: #333333; /* Dark Gray */
+  --vietcombank-primary: #00703C;
+  --vietcombank-accent-1: #FFD700; /* Gold Accent */
+  --vietcombank-accent-2: #333333; /* Dark Gray */
+  --vietjet-primary: #E30613;
+  --vietjet-accent-1: #FFC20E; /* Vietjet Yellow */
+  --vietjet-accent-2: #333333; /* Dark Gray */
+  --vietnam-airlines-primary: #0066B3;
+  --vietnam-airlines-accent-1: #C9A227; /* Lotus Gold */
+  --vietnam-airlines-accent-2: #333333; /* Dark Gray */
+  --viettel-primary: #EE0033;
+  --viettel-accent-1: #FFCC00; /* Viettel Yellow */
+  --viettel-accent-2: #F5F5F5; /* Light Gray */
+  --viettel-accent-3: #000000; /* Black */
+  --vinamilk-primary: #0057A8;
+  --vinamilk-accent-1: #F4B400; /* Golden Yellow */
+  --vinamilk-accent-2: #8BC34A; /* Leaf Green */
+  --vinamilk-accent-3: #00918A; /* Teal */
+  --vinfast-primary: #001E50;
+  --vinfast-accent-1: #00A0E3; /* Light Blue */
+  --vinfast-accent-2: #C0C0C0; /* Silver Gray */
+  --vingroup-primary: #ED1C24;
+  --vingroup-accent-1: #C9A227; /* Vingroup Gold */
+  --vingroup-accent-2: #333333; /* Dark Gray */
+  --vnpay-primary: #005BAA;
+  --vnpay-accent-1: #ED1C24; /* VNPay Red */
+  --vnpay-accent-2: #FFD700; /* Gold Accent */
+  --vpbank-primary: #00A651;
+  --vpbank-accent-1: #FFD700; /* Gold Accent */
+  --vpbank-accent-2: #333333; /* Dark Gray */
+  --winmart-primary: #ED1C24;
+  --winmart-accent-1: #008848; /* WinMart Green */
+  --winmart-accent-2: #333333; /* Dark Gray */
+  --xanh-sm-primary: #00BFA6;
+  --xanh-sm-accent-1: #00897B; /* Deep Teal */
+  --xanh-sm-accent-2: #333333; /* Dark Gray */
+  --zalo-primary: #0068FF;
+  --zalo-accent-1: #00A0E3; /* Light Blue */
+  --zalo-accent-2: #333333; /* Dark Gray */
+}

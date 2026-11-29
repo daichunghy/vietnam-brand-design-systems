@@ -1,0 +1,119 @@
+# Vietnam Brand Design Systems
+
+![Vietnam Brand Design Systems](assets/hero.png)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Brands](https://img.shields.io/badge/brands-26-blue) ![Format](https://img.shields.io/badge/format-Markdown%20%2B%20JSON%20%2B%20CSS-green) ![For](https://img.shields.io/badge/for-AI%20design%20agents-purple)
+
+A curated, machine-readable reference of the **design systems of 26 major
+Vietnamese brands**: brand colors, typography, visual language and personality,
+organized so that **AI design agents** (and humans) can design interfaces,
+slides, landing pages and mockups that actually look like the brand.
+
+> Vietnamese summary: Bộ sưu tập hệ thống thiết kế của 26 thương hiệu lớn tại
+> Việt Nam (màu sắc, chữ, ngôn ngữ hình ảnh), đóng gói dạng skill cho AI agent
+> dùng khi thiết kế giao diện, slide và ấn phẩm theo đúng nhận diện thương hiệu.
+
+## Why this exists
+
+Ask an AI agent to "make a landing page in Techcombank style" and it will guess
+the red, guess the font, and produce something vaguely bank-like. This repo
+fixes that: it gives the agent the brand's actual documented palette,
+typography direction and design tokens in formats it can consume directly
+(Markdown, CSS variables, W3C-style design tokens JSON).
+
+## Brand index
+
+| # | Brand | Industry | Primary | File |
+|---|---|---|---|---|
+| 1 | Viettel | Telecom & digital services | `#EE0033` | [viettel](brands/viettel.md) |
+| 2 | Vinamilk | Dairy & FMCG | `#0057A8` | [vinamilk](brands/vinamilk.md) |
+| 3 | VinFast | Electric vehicles | `#001E50` | [vinfast](brands/vinfast.md) |
+| 4 | Vingroup | Conglomerate & real estate | `#ED1C24` | [vingroup](brands/vingroup.md) |
+| 5 | FPT | Technology & IT services | `#F37021` | [fpt](brands/fpt.md) |
+| 6 | Techcombank | Banking | `#E31837` | [techcombank](brands/techcombank.md) |
+| 7 | Vietcombank | Banking | `#00703C` | [vietcombank](brands/vietcombank.md) |
+| 8 | MB Bank | Banking | `#0033A0` | [mbbank](brands/mbbank.md) |
+| 9 | VPBank | Banking | `#00A651` | [vpbank](brands/vpbank.md) |
+| 10 | MoMo | Fintech & e-wallet | `#A50064` | [momo](brands/momo.md) |
+| 11 | Zalo (VNG) | Messaging & social platform | `#0068FF` | [zalo](brands/zalo.md) |
+| 12 | VNPay | Payments & QR | `#005BAA` | [vnpay](brands/vnpay.md) |
+| 13 | Vietnam Airlines | Aviation | `#0066B3` | [vietnam-airlines](brands/vietnam-airlines.md) |
+| 14 | Vietjet Air | Aviation (low-cost) | `#E30613` | [vietjet](brands/vietjet.md) |
+| 15 | Xanh SM | Electric taxi & mobility | `#00BFA6` | [xanh-sm](brands/xanh-sm.md) |
+| 16 | be (Be Group) | Ride-hailing & delivery | `#FFC700` | [be](brands/be.md) |
+| 17 | Tiki | E-commerce | `#1A94FF` | [tiki](brands/tiki.md) |
+| 18 | Thế Giới Di Động | Electronics retail (MWG) | `#FFD400` | [the-gioi-di-dong](brands/the-gioi-di-dong.md) |
+| 19 | Bách Hóa Xanh | Grocery retail (MWG) | `#008848` | [bach-hoa-xanh](brands/bach-hoa-xanh.md) |
+| 20 | PNJ | Jewelry retail | `#A6093D` | [pnj](brands/pnj.md) |
+| 21 | Hòa Phát | Steel & industry | `#00529B` | [hoa-phat](brands/hoa-phat.md) |
+| 22 | Highlands Coffee | Coffee chain | `#A6192E` | [highlands-coffee](brands/highlands-coffee.md) |
+| 23 | Phúc Long | Tea & coffee chain | `#00693C` | [phuc-long](brands/phuc-long.md) |
+| 24 | TH True Milk | Dairy & FMCG | `#005EB8` | [th-true-milk](brands/th-true-milk.md) |
+| 25 | Biti's | Footwear | `#ED1C24` | [bitis](brands/bitis.md) |
+| 26 | WinMart (Masan) | Retail & FMCG | `#ED1C24` | [winmart](brands/winmart.md) |
+
+Each brand file includes a palette card image, the color table, typography
+direction, ready-to-paste CSS variables, and usage notes for agents.
+
+## Palette gallery
+
+<table>
+<tr><td><a href="brands/viettel.md"><img src="assets/palettes/viettel.png" width="260" alt="Viettel palette"></a></td><td><a href="brands/vinamilk.md"><img src="assets/palettes/vinamilk.png" width="260" alt="Vinamilk palette"></a></td><td><a href="brands/vinfast.md"><img src="assets/palettes/vinfast.png" width="260" alt="VinFast palette"></a></td></tr>
+<tr><td><a href="brands/vingroup.md"><img src="assets/palettes/vingroup.png" width="260" alt="Vingroup palette"></a></td><td><a href="brands/fpt.md"><img src="assets/palettes/fpt.png" width="260" alt="FPT palette"></a></td><td><a href="brands/techcombank.md"><img src="assets/palettes/techcombank.png" width="260" alt="Techcombank palette"></a></td></tr>
+<tr><td><a href="brands/vietcombank.md"><img src="assets/palettes/vietcombank.png" width="260" alt="Vietcombank palette"></a></td><td><a href="brands/mbbank.md"><img src="assets/palettes/mbbank.png" width="260" alt="MB Bank palette"></a></td><td><a href="brands/vpbank.md"><img src="assets/palettes/vpbank.png" width="260" alt="VPBank palette"></a></td></tr>
+<tr><td><a href="brands/momo.md"><img src="assets/palettes/momo.png" width="260" alt="MoMo palette"></a></td><td><a href="brands/zalo.md"><img src="assets/palettes/zalo.png" width="260" alt="Zalo palette"></a></td><td><a href="brands/vnpay.md"><img src="assets/palettes/vnpay.png" width="260" alt="VNPay palette"></a></td></tr>
+<tr><td><a href="brands/vietnam-airlines.md"><img src="assets/palettes/vietnam-airlines.png" width="260" alt="Vietnam Airlines palette"></a></td><td><a href="brands/vietjet.md"><img src="assets/palettes/vietjet.png" width="260" alt="Vietjet palette"></a></td><td><a href="brands/xanh-sm.md"><img src="assets/palettes/xanh-sm.png" width="260" alt="Xanh SM palette"></a></td></tr>
+<tr><td><a href="brands/be.md"><img src="assets/palettes/be.png" width="260" alt="be palette"></a></td><td><a href="brands/tiki.md"><img src="assets/palettes/tiki.png" width="260" alt="Tiki palette"></a></td><td><a href="brands/the-gioi-di-dong.md"><img src="assets/palettes/the-gioi-di-dong.png" width="260" alt="Thế Giới Di Động palette"></a></td></tr>
+<tr><td><a href="brands/bach-hoa-xanh.md"><img src="assets/palettes/bach-hoa-xanh.png" width="260" alt="Bách Hóa Xanh palette"></a></td><td><a href="brands/pnj.md"><img src="assets/palettes/pnj.png" width="260" alt="PNJ palette"></a></td><td><a href="brands/hoa-phat.md"><img src="assets/palettes/hoa-phat.png" width="260" alt="Hòa Phát palette"></a></td></tr>
+<tr><td><a href="brands/highlands-coffee.md"><img src="assets/palettes/highlands-coffee.png" width="260" alt="Highlands Coffee palette"></a></td><td><a href="brands/phuc-long.md"><img src="assets/palettes/phuc-long.png" width="260" alt="Phúc Long palette"></a></td><td><a href="brands/th-true-milk.md"><img src="assets/palettes/th-true-milk.png" width="260" alt="TH True Milk palette"></a></td></tr>
+<tr><td><a href="brands/bitis.md"><img src="assets/palettes/bitis.png" width="260" alt="Biti's palette"></a></td><td><a href="brands/winmart.md"><img src="assets/palettes/winmart.png" width="260" alt="WinMart palette"></a></td></tr>
+</table>
+
+## Use it as an AI agent skill
+
+This repo ships a [`SKILL.md`](SKILL.md). Point your agent at it:
+
+- **Muse / Muse skills**: copy this folder into your skills directory,
+  the agent will load `SKILL.md` and pull the per-brand files on demand.
+- **Any LLM agent**: give the agent the repo URL and the brand file for the
+  brand you are designing for, plus `tokens/tokens.css` or
+  `tokens/tokens.json` for exact values.
+- **Design tools & code**: import `tokens/tokens.css` directly, or convert
+  `tokens/tokens.json` with Style Dictionary.
+
+## Repository structure
+
+```
+.
+├── SKILL.md            # Agent skill definition and workflow
+├── README.md           # This file
+├── brands/             # One Markdown file per brand (26)
+├── tokens/
+│   ├── tokens.json     # All brands, W3C design-token style JSON
+│   └── tokens.css      # All brands as CSS custom properties
+└── assets/
+    ├── hero.png        # Repo banner
+    └── palettes/       # One palette card PNG per brand
+```
+
+## Accuracy and disclaimer
+
+Color values and notes are documented from public brand materials, official
+websites and widely published brand guidelines, then cross-checked. They are a
+**close reference for design work, not official brand assets**. Trademarks and
+logos belong to their owners; this repo is an independent documentation
+project, not affiliated with or endorsed by any brand listed. Verify against
+the brand's current official guideline before production or commercial use,
+and never use this repo to imitate a brand in a way that misleads users.
+
+## Contributing
+
+Corrections are welcome, especially hex values with a source. Open an issue or
+a pull request that cites the official guideline or brand page the value came
+from. New brands: follow the structure of an existing file in `brands/` and
+regenerate tokens.
+
+## License
+
+Documentation and code in this repo are released under the MIT License.
+Brand names, logos and trademarks remain the property of their owners.
