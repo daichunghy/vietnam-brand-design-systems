@@ -728,6 +728,25 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for Vietnam Airlines. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "Vietnam Airlines"
+    "vn.brand": "Vietnam Airlines",
+    "vn.brand_evidence": [
+      {
+        "claim": "Vietnam Airlines' official 2015 identity guide documents the Golden Lotus symbol, a customized wordmark, fixed logo lockups and positive/negative variants.",
+        "source_ids": [
+          "vietnam-airlines-corporate-identity-2015",
+          "vietnam-airlines-corporate-identity-page"
+        ],
+        "scope": "logo-construction-and-usage",
+        "limitations": "The guide's qualitative description does not by itself verify the repository's exact numeric color tokens."
+      },
+      {
+        "claim": "The 2015 identity guide describes the corporate palette as VNA blue and gold, refined to lighter, warmer and brighter tones, with cream used in aircraft livery and blue/gold in cabin design.",
+        "source_ids": [
+          "vietnam-airlines-corporate-identity-2015"
+        ],
+        "scope": "palette-direction-and-applications",
+        "limitations": "Exact HEX values remain unverified until matched to a technical color specification or reproducible sampling method."
+      }
+    ]
   }
 }

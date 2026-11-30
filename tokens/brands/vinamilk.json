@@ -746,6 +746,25 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for Vinamilk. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "Vinamilk"
+    "vn.brand": "Vinamilk",
+    "vn.brand_evidence": [
+      {
+        "claim": "Vinamilk's 2023 rebrand changed the emblem to a custom wordmark, including the smile over the i and a milk-drop shape in the a; the brand personality is described as bold, determined and authentic.",
+        "source_ids": [
+          "vinamilk-rebrand-2023-gov"
+        ],
+        "scope": "logo-construction-and-brand-personality",
+        "limitations": "The article does not provide numeric color values or downloadable font files."
+      },
+      {
+        "claim": "The 2023 identity uses energized blue and soft cream as core color directions, a tropical secondary palette, custom typography, hand-drawn patterns and illustrations.",
+        "source_ids": [
+          "vinamilk-rebrand-2023-gov",
+          "vinamilk-investor-presentation-1h2023"
+        ],
+        "scope": "color-direction-and-visual-language",
+        "limitations": "Qualitative descriptions only; repository HEX values remain unverified and must not be treated as official codes."
+      }
+    ]
   }
 }

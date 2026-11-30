@@ -746,6 +746,24 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for Viettel. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "Viettel"
+    "vn.brand": "Viettel",
+    "vn.brand_evidence": [
+      {
+        "claim": "Viettel's official 2021 rebrand announcement identifies red as the new logo's main color and explains the youthfulness, desire, passion and dynamism it is intended to convey.",
+        "source_ids": [
+          "viettel-rebranding-2021"
+        ],
+        "scope": "logo-color-and-brand-personality",
+        "limitations": "The announcement does not publish the exact sRGB/HEX code; #EE0033 remains an unverified working value."
+      },
+      {
+        "claim": "The 2021 rebrand introduced the 'Your way' slogan alongside a change in the group's development strategy.",
+        "source_ids": [
+          "viettel-rebranding-2021"
+        ],
+        "scope": "brand-positioning",
+        "limitations": "This source does not define the full visual system, typography or UI specifications."
+      }
+    ]
   }
 }
