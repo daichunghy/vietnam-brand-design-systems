@@ -78,7 +78,7 @@ function renderBrands() {
   const industry = $("#industry").value;
   const source = $("#source").value;
   const filtered = brands.filter((brand) => {
-    const searchable = (brand.name + " " + brand.industry + " " + brand.slug).toLowerCase();
+    const searchable = (brand.name + " " + brand.industry + " " + brand.slug + " " + (brand.searchText || "")).toLowerCase();
     const statuses = brand.tokensFlat.map(x => getStatus(x.token));
     return (!query || searchable.includes(query)) && (!industry || brand.industry === industry) && (!source || statuses.includes(source));
   });
@@ -170,10 +170,11 @@ async function init() {
     const manifest = await fetchJSON("tokens/index.json");
     brands = await Promise.all(manifest.brands.map(async (brand) => {
       try {
-        const tokens = await fetchJSON(brand.files.tokens_json);
+        const [tokens, guide] = await Promise.all([fetchJSON(brand.files.tokens_json), fetchText(brand.files.guide)]);
         const tokensFlat = collectTokens(tokens);
         const colorTokens = collectTokens(tokens.color);
-        return {...brand,tokens,tokensFlat,colorTokens,tokenCount:tokensFlat.length,colorCount:colorTokens.length};
+        const searchText = guide + " " + tokensFlat.map(x => x.name + " " + JSON.stringify(x.token.$value) + " " + (x.token.$description || "")).join(" ");
+        return {...brand,tokens,tokensFlat,colorTokens,searchText,tokenCount:tokensFlat.length,colorCount:colorTokens.length};
       } catch (error) {
         return {...brand,tokens:{color:{}},tokensFlat:[],colorTokens:[],tokenCount:0,colorCount:0,loadError:error.message};
       }
