@@ -36,6 +36,9 @@ def color_hex(value, where):
     if any(not isinstance(c, (int, float)) or isinstance(c, bool) or not 0 <= c <= 1 for c in components):
         errors.append(f"{where}: sRGB components must be numbers from 0 to 1")
         return None
+    alpha = value.get("alpha", 1)
+    if not isinstance(alpha, (int, float)) or isinstance(alpha, bool) or not 0 <= alpha <= 1:
+        errors.append(f"{where}: alpha must be a number from 0 to 1")
     hx = value.get("hex")
     if hx is not None:
         if not isinstance(hx, str) or not HEX.fullmatch(hx):
@@ -82,9 +85,10 @@ def validate_token(token, path):
     if token_type not in VALID_TYPES:
         errors.append(f"{path}: unsupported or missing DTCG type {token_type!r}")
         return None
+    result = None
     if token_type == "color":
-        return color_hex(value, path)
-    if token_type == "dimension":
+        result = color_hex(value, path)
+    elif token_type == "dimension":
         if not valid_dimension(value):
             errors.append(f"{path}: expected a DTCG dimension object with value and px/rem unit")
     elif token_type == "fontFamily":
@@ -109,7 +113,7 @@ def validate_token(token, path):
         errors.append(f"{path}: vn.source_urls must be an array of HTTP(S) URLs")
     elif source in {"official", "observed", "approximate"} and not urls:
         errors.append(f"{path}: {source} status requires at least one source URL")
-    return None
+    return result
 
 def main():
     index_path = os.path.join(ROOT, "tokens", "index.json")
@@ -155,7 +159,7 @@ def main():
             errors.append(f"{slug}: missing tokens/brands/{slug}.css")
         else:
             css = open(css_path, encoding="utf-8").read()
-            match = re.search(r"--" + re.escape(slug) + r"-color-primary:\\s*(#[0-9A-Fa-f]{6});", css)
+            match = re.search(r"--" + re.escape(slug) + r"-color-primary:\s*(#[0-9A-Fa-f]{6});", css)
             if not match or match.group(1).upper() != primary:
                 errors.append(f"{slug}: CSS primary missing or differs from JSON")
         tailwind_path = os.path.join(ROOT, "tokens", "brands", slug + ".tailwind.js")
@@ -170,7 +174,7 @@ def main():
             html = open(example_path, encoding="utf-8").read()
             if f"../tokens/brands/{slug}.css" not in html:
                 errors.append(f"{slug}: example does not link its brand CSS")
-            for hx in set(x.upper() for x in re.findall(r"#[0-9A-Fa-f]{6}\\b", html)):
+            for hx in set(x.upper() for x in re.findall(r"#[0-9A-Fa-f]{6}\b", html)):
                 if hx not in hexset:
                     errors.append(f"{slug}: example uses hex {hx} outside its brand token set")
         if not os.path.exists(os.path.join(ROOT, "brands", slug + ".md")):
