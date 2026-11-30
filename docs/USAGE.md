@@ -23,7 +23,7 @@ the per-brand JSON or CSS files.
 ## Value shapes
 
 Color values use an sRGB object. Components are normalized to the
-0–1 range; the six-digit hex is a fallback for tools that need it.
+0 to 1 range; the six-digit hex is a fallback for tools that need it.
 
 ```json
 {
