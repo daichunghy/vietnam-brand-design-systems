@@ -58,7 +58,7 @@ direction, ready-to-paste CSS variables, and usage notes for agents.
 
 ## Interactive gallery
 
-Explore the token layer in a searchable browser interface: **[Open the interactive brand atlas](gallery/)**. The gallery supports industry filters, token inspection, CSS copying and direct links to the source guides. Preview locally with the instructions in [`gallery/README.md`](gallery/README.md).
+Explore the token layer in a searchable browser interface: **[Browse the interactive gallery source](gallery/)**. The gallery supports industry filters, token inspection, CSS copying and direct links to the source guides. Preview locally with [`gallery/README.md`](gallery/README.md); GitHub Pages deployment instructions are included there.
 
 ## Palette gallery
 
