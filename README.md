@@ -74,6 +74,13 @@ direction, ready-to-paste CSS variables, and usage notes for agents.
 
 This repo ships a [`SKILL.md`](SKILL.md). Point your agent at it:
 
+Install directly from GitHub with the Skills CLI:
+
+```bash
+npx skills add daichunghy/vietnam-brand-design-systems
+```
+
+
 - **Muse / Muse skills**: copy this folder into your skills directory,
   the agent will load `SKILL.md` and pull the per-brand files on demand.
 - **Any LLM agent**: give the agent the repo URL and the brand file for the
