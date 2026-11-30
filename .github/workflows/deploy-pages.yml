@@ -6,6 +6,7 @@ on:
     paths:
       - "gallery/**"
       - "tokens/**"
+      - "research/**"
       - "brands/**"
       - "assets/palettes/**"
       - "examples/**"
@@ -37,6 +38,7 @@ jobs:
           mkdir -p _site/assets
           cp gallery/index.html gallery/styles.css gallery/app.js gallery/brand.html gallery/brand.css gallery/brand.js gallery/compare.html gallery/compare.css gallery/compare.js _site/
           cp -R tokens _site/tokens
+          cp -R research _site/research
           cp -R brands _site/brands
           cp -R examples _site/examples
           cp -R assets/palettes _site/assets/palettes
@@ -44,6 +46,7 @@ jobs:
           test -f _site/brand.html
           test -f _site/compare.html
           test -f _site/tokens/index.json
+          test -f _site/research/sources.json
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
