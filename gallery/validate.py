@@ -40,8 +40,10 @@ def main():
                 path = ROOT / brand["files"][key]
                 if not path.exists():
                     errors.append(f"{brand['slug']} missing {brand['files'][key]}")
+    if not (ROOT / "research/sources.json").exists():
+        errors.append("missing research/sources.json")
     js = (GALLERY / "brand.js").read_text(encoding="utf-8") if (GALLERY / "brand.js").exists() else ""
-    for feature in ("contrast", "source_urls", "Agent prompt guide", "tokens/index.json", "brand.files.tailwind"):
+    for feature in ("contrast", "source_urls", "Agent prompt guide", "tokens/index.json", "brand.files.tailwind", "vn.brand_evidence", "research/sources.json"):
         if feature not in js:
             errors.append(f"brand.js missing expected feature: {feature}")
     compare = (GALLERY / "compare.js").read_text(encoding="utf-8") if (GALLERY / "compare.js").exists() else ""
