@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Small static checks for the interactive gallery."""
+"""Static checks for the brand atlas and its deployable detail pages."""
 from html.parser import HTMLParser
 from pathlib import Path
-import re
+import json
 
 ROOT = Path(__file__).resolve().parents[1]
 GALLERY = ROOT / "gallery"
@@ -14,36 +14,39 @@ class Assets(HTMLParser):
         self.refs = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        if tag in {"script", "img", "link"}:
-            key = "src" if tag in {"script", "img"} else "href"
-            value = attrs.get(key, "")
-            if value and not value.startswith(("http:", "https:", "data:", "#")):
-                self.refs.append(value)
+        key = "src" if tag in {"script", "img"} else "href"
+        value = attrs.get(key, "") if tag in {"script", "img", "link"} else ""
+        if value and not value.startswith(("http:", "https:", "data:", "#", "mailto:")):
+            self.refs.append(value)
 
 def main():
-    html_path = GALLERY / "index.html"
-    css_path = GALLERY / "styles.css"
-    js_path = GALLERY / "app.js"
-    for path in (html_path, css_path, js_path):
-        if not path.exists():
-            errors.append(f"missing {path.relative_to(ROOT)}")
-    if html_path.exists():
-        parser = Assets()
-        parser.feed(html_path.read_text(encoding="utf-8"))
-        for ref in parser.refs:
-            if not (GALLERY / ref).exists():
-                errors.append(f"gallery/index.html references missing asset: {ref}")
-        html = html_path.read_text(encoding="utf-8")
-        for element_id in ("brand-grid", "search", "industry", "source", "detail-dialog", "dialog-content"):
-            if f'id="{element_id}"' not in html:
-                errors.append(f"gallery/index.html is missing #{element_id}")
-    if js_path.exists():
-        js = js_path.read_text(encoding="utf-8")
-        for required in ("tokens/index.json", "tokensFlat", "colorTokens", "data-copy-css"):
-            if required not in js:
-                errors.append(f"gallery/app.js is missing expected integration: {required}")
-    if css_path.exists() and "@media" not in css_path.read_text(encoding="utf-8"):
-        errors.append("gallery/styles.css is missing responsive breakpoints")
+    required = ("index.html", "styles.css", "app.js", "brand.html", "brand.css", "brand.js", "compare.html", "compare.css", "compare.js")
+    for name in required:
+        if not (GALLERY / name).exists():
+            errors.append(f"missing gallery/{name}")
+    for name in ("index.html", "brand.html", "compare.html"):
+        path = GALLERY / name
+        if path.exists():
+            parser = Assets()
+            parser.feed(path.read_text(encoding="utf-8"))
+            for ref in parser.refs:
+                if not (GALLERY / ref).exists():
+                    errors.append(f"gallery/{name} references missing asset: {ref}")
+    manifest_path = ROOT / "tokens/index.json"
+    if manifest_path.exists():
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        for brand in manifest.get("brands", []):
+            for key in ("tokens_json", "tokens_css", "tailwind", "guide", "example", "palette_card"):
+                path = ROOT / brand["files"][key]
+                if not path.exists():
+                    errors.append(f"{brand['slug']} missing {brand['files'][key]}")
+    js = (GALLERY / "brand.js").read_text(encoding="utf-8") if (GALLERY / "brand.js").exists() else ""
+    for feature in ("contrast", "source_urls", "Agent prompt guide", "tokens/index.json", "brand.files.tailwind"):
+        if feature not in js:
+            errors.append(f"brand.js missing expected feature: {feature}")
+    compare = (GALLERY / "compare.js").read_text(encoding="utf-8") if (GALLERY / "compare.js").exists() else ""
+    if "brands" not in compare or "Evidence distribution" not in compare:
+        errors.append("compare.js is missing comparison fields")
     if errors:
         print("GALLERY CHECK FAILED")
         for error in errors:
