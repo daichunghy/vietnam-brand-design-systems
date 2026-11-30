@@ -605,9 +605,9 @@
           "components": [
             0,
             0,
-            0.00031372549019607844
+            0
           ],
-          "alpha": null
+          "alpha": 0.08
         },
         "offsetX": {
           "value": 0,
@@ -641,9 +641,9 @@
           "components": [
             0,
             0,
-            0.0004705882352941176
+            0
           ],
-          "alpha": null
+          "alpha": 0.12
         },
         "offsetX": {
           "value": 0,
@@ -677,9 +677,9 @@
           "components": [
             0,
             0,
-            0.0007058823529411764
+            0
           ],
-          "alpha": null
+          "alpha": 0.18
         },
         "offsetX": {
           "value": 0,
