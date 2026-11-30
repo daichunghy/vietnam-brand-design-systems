@@ -728,6 +728,25 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for Techcombank. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "Techcombank"
+    "vn.brand": "Techcombank",
+    "vn.brand_evidence": [
+      {
+        "claim": "Official materials show the Techcombank wordmark in red and black and a red interlocking double-diamond mark.",
+        "source_ids": [
+          "techcombank-2019-strategy-deck",
+          "techcombank-charter-2025"
+        ],
+        "scope": "qualitative-logo-appearance",
+        "limitations": "These sources do not publish sRGB/HEX values; the repository's #E31837 primary token remains unverified."
+      },
+      {
+        "claim": "The 2025 annual report documents the 'Be Greater' brand story, the 'Change banking, Change lives' vision and a visual language using red and blue diamond forms.",
+        "source_ids": [
+          "techcombank-annual-report-2025"
+        ],
+        "scope": "brand-story-and-imagery",
+        "limitations": "The annual report is not a complete design system or a numeric color specification."
+      }
+    ]
   }
 }

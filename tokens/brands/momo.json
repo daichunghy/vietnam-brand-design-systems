@@ -728,6 +728,24 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for MoMo. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "MoMo"
+    "vn.brand": "MoMo",
+    "vn.brand_evidence": [
+      {
+        "claim": "MoMo's official brand-use guide requires its primary logo to appear on the signature pink background and documents approved logo variants and misuse rules.",
+        "source_ids": [
+          "momo-brand-usage-guidelines"
+        ],
+        "scope": "logo-usage-and-background",
+        "limitations": "The guide does not publish the exact sRGB/HEX value of the signature pink; #A50064 remains unverified."
+      },
+      {
+        "claim": "MoMo's Mini App guideline specifies white wordmark/icon use and pink-white or black-white icon variants, with minimum-size and clear-space requirements.",
+        "source_ids": [
+          "momo-mini-app-branding-guidelines"
+        ],
+        "scope": "logo-color-variants-and-clear-space",
+        "limitations": "The guideline does not publish the exact sRGB/HEX value of the pink icon; #A50064 remains unverified."
+      }
+    ]
   }
 }
