@@ -18,7 +18,7 @@ The MoMo logo is a vibrant magenta wordmark with a playful, modern design. Its v
 | White | `#FFFFFF` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+MoMo's official developer guidelines document logo placement, signature pink backgrounds, color variants and sizing rules. They do not publish the exact sRGB/HEX value of the pink, so palette tokens remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 
@@ -94,3 +94,11 @@ When generating a design in the style of MoMo: lead with the primary color `#A50
   --momo-accent-3: #FFFFFF;
 }
 ```
+
+
+## 9. Official sources and evidence limits
+
+- [MoMo Developers: Brand Usage & Guidelines](https://developers.momo.vn/v3/docs/payment/branding/brand-usage-agreement/) documents the primary logo, signature pink background, approved variants and misuse rules.
+- [MoMo Developers: Branding Guidelines](https://developers.momo.vn/v3/docs/app-center/design-guideline/branding-guideline/) documents white logo treatment, pink-white and black-white icon variants, clear space and minimum sizes.
+
+These sources establish logo-use rules, not the numeric HEX values in this repository. The primary magenta and accent colors remain working references; do not describe them as official brand color codes.

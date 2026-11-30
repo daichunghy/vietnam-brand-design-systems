@@ -18,7 +18,7 @@ The Techcombank logo is a bold red square with a white stylized "T" that conveys
 | White | `#FFFFFF` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+Official materials support the qualitative red/black wordmark and double-diamond mark, but do not publish exact sRGB/HEX values. Palette tokens therefore remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 
@@ -94,3 +94,12 @@ When generating a design in the style of Techcombank: lead with the primary colo
   --techcombank-accent-3: #FFFFFF;
 }
 ```
+
+
+## 9. Official sources and evidence limits
+
+- [Techcombank: 2019 Strategy and Business Results](https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Cong_bo_KQKD_nam_2019_8d5a136695_4aa1e9b5d4.pdf#page=20) shows the red/black wordmark and red interlocking double-diamond mark.
+- [Techcombank: 2025 Charter](https://techcombank.com/content/dam/techcombank/public-site/documents/charter-tcb-3nd-amendment-2025.pdf#page=2) confirms the logo lockup in an official 2025 document.
+- [Techcombank: 2025 Annual Report](https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-2025-annual-report-eng.pdf#page=17) documents the current “Be Greater” brand story, “Change banking, Change lives” vision and diamond-based visual language.
+
+These sources support the qualitative brand description and logo construction. They do not specify the exact HEX values, font files or complete UI system in this repository. Treat the palette and open-font alternatives as working references until directly verified.
