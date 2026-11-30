@@ -17,6 +17,7 @@ const getStatus = (token) => token?.$extensions?.["vn.source"] || "unverified";
 const getHex = (token) => token?.$value?.hex || "";
 let brands = [];
 let toastTimer;
+const compared = new Set();
 
 async function fetchJSON(path) {
   const response = await fetch(asset(path));
@@ -59,15 +60,17 @@ function summarize(record) {
 }
 function renderCard(brand) {
   const status = getStatus(brand.tokens.color?.primary);
+  const selected = compared.has(brand.slug);
   return `<article class="brand-card">
-    <button class="card-open" type="button" data-brand="${escapeHTML(brand.slug)}" aria-label="Open ${escapeHTML(brand.name)} design system">
+    <a class="card-open" href="brand.html?brand=${escapeHTML(brand.slug)}" aria-label="Open ${escapeHTML(brand.name)} design system">
       <div class="card-image"><img src="${escapeHTML(asset(brand.files.palette_card))}" alt="${escapeHTML(brand.name)} palette card" loading="lazy"></div>
       <div class="card-body">
         <div class="card-topline"><span class="card-industry">${escapeHTML(brand.industry)}</span><span class="status-pill">${escapeHTML(status)}</span></div>
         <h3 class="card-name">${escapeHTML(brand.name)}</h3>
         <div class="card-foot"><span class="primary-ref"><i class="primary-dot" style="background:${escapeHTML(brand.primary)}"></i>${escapeHTML(brand.primary)}</span><span class="token-meta">${brand.colorCount} colors · ${brand.tokenCount} tokens ↗</span></div>
       </div>
-    </button>
+    </a>
+    <button class="compare-pick ${selected?"selected":""}" type="button" data-compare="${escapeHTML(brand.slug)}" aria-pressed="${selected}">${selected?"✓ Added":"+ Compare"}</button>
   </article>`;
 }
 function renderBrands() {
@@ -76,12 +79,13 @@ function renderBrands() {
   const source = $("#source").value;
   const filtered = brands.filter((brand) => {
     const searchable = (brand.name + " " + brand.industry + " " + brand.slug).toLowerCase();
-    const primaryStatus = getStatus(brand.tokens.color?.primary);
-    return (!query || searchable.includes(query)) && (!industry || brand.industry === industry) && (!source || primaryStatus === source);
+    const statuses = brand.tokensFlat.map(x => getStatus(x.token));
+    return (!query || searchable.includes(query)) && (!industry || brand.industry === industry) && (!source || statuses.includes(source));
   });
   $("#brand-grid").innerHTML = filtered.length ? filtered.map(renderCard).join("") : "";
   $("#empty-state").hidden = filtered.length !== 0;
   $("#result-count").textContent = filtered.length + " / " + brands.length + " SYSTEMS";
+  updateCompareTray();
 }
 function initFilters() {
   const industries = [...new Set(brands.map((brand) => brand.industry))].sort();
@@ -153,6 +157,14 @@ async function openBrand(slug) {
     $("#dialog-content").innerHTML = `<p class="notice">${escapeHTML(error.message)}</p>`;
   }
 }
+function updateCompareTray() {
+  const tray = $("#compare-tray");
+  if (!tray) return;
+  tray.hidden = compared.size === 0;
+  $("#compare-count").textContent = compared.size + " selected";
+  $("#compare-open").disabled = compared.size < 2;
+  $("#compare-open").textContent = compared.size < 2 ? "Select one more brand" : "Compare selected systems ↗";
+}
 async function init() {
   try {
     const manifest = await fetchJSON("tokens/index.json");
@@ -178,8 +190,17 @@ async function init() {
   }
 }
 $("#brand-grid").addEventListener("click", (event) => {
-  const button = event.target.closest("[data-brand]");
-  if (button) openBrand(button.dataset.brand);
+  const pick = event.target.closest("[data-compare]");
+  if (!pick) return;
+  const slug = pick.dataset.compare;
+  if (compared.has(slug)) compared.delete(slug);
+  else if (compared.size < 3) compared.add(slug);
+  else { showToast("Compare up to three brands at a time"); return; }
+  renderBrands();
+});
+$("#compare-open")?.addEventListener("click", () => {
+  if (compared.size < 2) return;
+  location.href = "compare.html?brands=" + [...compared].join(",");
 });
 $("#dialog-close").addEventListener("click", () => $("#detail-dialog").close());
 $("#detail-dialog").addEventListener("click", (event) => { if (event.target === $("#detail-dialog")) $("#detail-dialog").close(); });
