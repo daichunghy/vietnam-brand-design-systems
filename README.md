@@ -58,7 +58,7 @@ direction, ready-to-paste CSS variables, and usage notes for agents.
 
 ## Interactive gallery
 
-Explore the token layer in a searchable browser interface: **[Browse the interactive gallery source](gallery/)**. The gallery supports industry filters, token inspection, CSS copying and direct links to the source guides. Preview locally with [`gallery/README.md`](gallery/README.md); GitHub Pages deployment instructions are included there.
+Explore the token layer in a searchable design atlas: **[Browse the gallery source](gallery/)**. Open a dedicated study for each brand, inspect palette and typography tokens, test WCAG contrast, view a sector-specific UI specimen, export CSS/JSON/Tailwind, and compare up to three systems. Preview locally with [`gallery/README.md`](gallery/README.md); GitHub Pages deployment instructions are included there.
 
 ## Palette gallery
 

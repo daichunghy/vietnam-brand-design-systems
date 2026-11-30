@@ -1,7 +1,12 @@
 # Interactive brand gallery
 
-A static, dependency-free browser interface over the repository's existing
+A static, dependency-free browser atlas over the repository's existing
 DTCG token files, brand guides, palette cards and worked examples.
+
+The directory links to dedicated brand study pages and a side-by-side
+comparison view. Study pages include source-aware token inspection, a
+contrast calculator, a constructed sector-specific UI specimen, full guide
+rendering, AI-agent prompt copying and CSS/JSON/Tailwind exports.
 
 ## Preview locally
 
@@ -11,7 +16,9 @@ From the repository root:
 python3 -m http.server 8000
 ```
 
-Open <http://localhost:8000/gallery/>.
+Open <http://localhost:8000/gallery/>. For example, open
+<http://localhost:8000/gallery/brand.html?brand=techcombank> for a brand
+study or select two or three systems in the directory to compare them.
 
 The gallery reads `tokens/index.json` and the per-brand token files at
 runtime. It does not duplicate or rewrite token values.
