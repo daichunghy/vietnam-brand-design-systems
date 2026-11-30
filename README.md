@@ -3,6 +3,7 @@
 ![Vietnam Brand Design Systems](assets/hero.png)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Brands](https://img.shields.io/badge/brands-26-blue) ![Format](https://img.shields.io/badge/format-Markdown%20%2B%20JSON%20%2B%20CSS-green) ![For](https://img.shields.io/badge/for-AI%20design%20agents-purple)
+[![Validate](https://github.com/daichunghy/vietnam-brand-design-systems/actions/workflows/validate.yml/badge.svg)](https://github.com/daichunghy/vietnam-brand-design-systems/actions/workflows/validate.yml)
 
 A curated, machine-readable reference of the **design systems of 26 major
 Vietnamese brands**: brand colors, typography, visual language and personality,
@@ -105,6 +106,22 @@ logos belong to their owners; this repo is an independent documentation
 project, not affiliated with or endorsed by any brand listed. Verify against
 the brand's current official guideline before production or commercial use,
 and never use this repo to imitate a brand in a way that misleads users.
+
+## Validation
+
+Every push and pull request runs both validators in GitHub Actions
+(see `.github/workflows/validate.yml`):
+
+- `python3 scripts/validate.py` checks the guides against the shared
+  token files: palette tables, per-brand token blocks, `tokens.json`
+  and `tokens.css` must agree, every referenced image and link must
+  exist, and no Markdown file may contain em dash or en dash
+  characters.
+- `python3 scripts/validate_tokens.py` checks the per-brand token
+  layer in `tokens/brands/`, including that examples only use hex
+  values from their own brand's token set.
+
+Run both locally before opening a pull request.
 
 ## Contributing
 

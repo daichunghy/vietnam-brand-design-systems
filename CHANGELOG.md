@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0 - 2026-11-30
+
+- GitHub Actions validation: `.github/workflows/validate.yml` runs
+  `scripts/validate.py` and `scripts/validate_tokens.py` on every
+  push to main and every pull request, with a status badge in the
+  README.
+- README documents how validation works and how to run it locally.
+
 ## 1.1.0 - 2026-11-30
 
 - Per-brand token layer: `tokens/brands/<slug>.json` in W3C DTCG format
