@@ -1,82 +1,167 @@
 {
-  "brand": {
-    "$value": "Techcombank",
-    "$type": "other",
-    "$description": "Banking. Full prose guide: brands/techcombank.md"
-  },
   "color": {
     "primary": {
-      "$value": "#E31837",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8901960784313725,
+          0.09411764705882353,
+          0.21568627450980393
+        ],
+        "hex": "#E31837"
+      },
       "$type": "color",
-      "$description": "Documented brand primary from brands/techcombank.md section 2.",
+      "$description": "Working primary reference listed in brands/techcombank.md section 2. Source URL not yet recorded.",
       "$extensions": {
-        "vn.source": "documented"
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
       }
     },
     "on-primary": {
-      "$value": "#FFFFFF",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#FFFFFF"
+      },
       "$type": "color",
       "$description": "Derived: text color on primary, picked by WCAG contrast (white 4.72:1 vs near-black 4.00:1 against #E31837). Not a documented brand value.",
       "$extensions": {
-        "vn.source": "derived"
+        "vn.source": "derived",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Computed by this repository; not an official brand value."
       }
     },
     "primary-hover": {
-      "$value": "#D11633",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8196078431372549,
+          0.08627450980392157,
+          0.2
+        ],
+        "hex": "#D11633"
+      },
       "$type": "color",
       "$description": "Derived: primary darkened 8% for hover states. Not a documented brand value.",
       "$extensions": {
-        "vn.source": "derived"
+        "vn.source": "derived",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Computed by this repository; not an official brand value."
       }
     },
     "primary-active": {
-      "$value": "#BF142E",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7490196078431373,
+          0.0784313725490196,
+          0.1803921568627451
+        ],
+        "hex": "#BF142E"
+      },
       "$type": "color",
       "$description": "Derived: primary darkened 16% for active states. Not a documented brand value.",
       "$extensions": {
-        "vn.source": "derived"
+        "vn.source": "derived",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Computed by this repository; not an official brand value."
       }
     },
     "accent": {
       "gold-accent": {
-        "$value": "#FFD700",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.8431372549019608,
+            0
+          ],
+          "hex": "#FFD700"
+        },
         "$type": "color",
-        "$description": "Documented accent 'Gold Accent' from brands/techcombank.md section 2.",
+        "$description": "Working accent reference listed in 'Gold Accent' from brands/techcombank.md section 2. Source URL not yet recorded.",
         "$extensions": {
-          "vn.source": "documented"
+          "vn.source": "unverified",
+          "vn.source_urls": [],
+          "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
         }
       },
       "dark-gray": {
-        "$value": "#333333",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "hex": "#333333"
+        },
         "$type": "color",
-        "$description": "Documented accent 'Dark Gray' from brands/techcombank.md section 2.",
+        "$description": "Working accent reference listed in 'Dark Gray' from brands/techcombank.md section 2. Source URL not yet recorded.",
         "$extensions": {
-          "vn.source": "documented"
+          "vn.source": "unverified",
+          "vn.source_urls": [],
+          "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
         }
       },
       "white": {
-        "$value": "#FFFFFF",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "hex": "#FFFFFF"
+        },
         "$type": "color",
-        "$description": "Documented accent 'White' from brands/techcombank.md section 2.",
+        "$description": "Working accent reference listed in 'White' from brands/techcombank.md section 2. Source URL not yet recorded.",
         "$extensions": {
-          "vn.source": "documented"
+          "vn.source": "unverified",
+          "vn.source_urls": [],
+          "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
         }
       }
     },
     "surface": {
-      "$value": "#FFFFFF",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#FFFFFF"
+      },
       "$type": "color",
-      "$description": "Backgrounds, cards, breathing room (role wording from brands/techcombank.md section 2).",
+      "$description": "Backgrounds, cards, breathing room (role wording from brands/techcombank.md section 2). Source URL not yet recorded.",
       "$extensions": {
-        "vn.source": "documented"
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
       }
     },
     "text": {
-      "$value": "#333333",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "hex": "#333333"
+      },
       "$type": "color",
-      "$description": "Default text color for this brand layer in this repo.",
+      "$description": "Default text color for this brand layer in this repo. Source URL not yet recorded.",
       "$extensions": {
-        "vn.source": "documented"
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
       }
     }
   },
@@ -88,108 +173,257 @@
         "Be Vietnam Pro"
       ],
       "$type": "fontFamily",
-      "$description": "Open alternatives named in brands/techcombank.md section 3, in that file's order. All listed families support Vietnamese diacritics or are paired with Be Vietnam Pro in the CSS fallback chain.",
+      "$description": "Suggested open alternatives listed in brands/techcombank.md section 3, in that file's order. All listed families support Vietnamese diacritics or are paired with Be Vietnam Pro in the CSS fallback chain. Source URL not yet recorded.",
       "$extensions": {
-        "vn.source": "documented"
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
       }
     },
     "scale": {
       "display": {
         "fontSize": {
-          "$value": "40px",
-          "$type": "dimension"
+          "$value": {
+            "value": 40,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "lineHeight": {
-          "$value": "48px",
-          "$type": "dimension"
+          "$value": {
+            "value": 48,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "fontWeight": {
           "$value": 700,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         }
       },
       "headline": {
         "fontSize": {
-          "$value": "32px",
-          "$type": "dimension"
+          "$value": {
+            "value": 32,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "lineHeight": {
-          "$value": "40px",
-          "$type": "dimension"
+          "$value": {
+            "value": 40,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "fontWeight": {
           "$value": 700,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         }
       },
       "title": {
         "fontSize": {
-          "$value": "24px",
-          "$type": "dimension"
+          "$value": {
+            "value": 24,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "lineHeight": {
-          "$value": "32px",
-          "$type": "dimension"
+          "$value": {
+            "value": 32,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "fontWeight": {
           "$value": 600,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         }
       },
       "subtitle": {
         "fontSize": {
-          "$value": "20px",
-          "$type": "dimension"
+          "$value": {
+            "value": 20,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "lineHeight": {
-          "$value": "28px",
-          "$type": "dimension"
+          "$value": {
+            "value": 28,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "fontWeight": {
           "$value": 600,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         }
       },
       "body": {
         "fontSize": {
-          "$value": "16px",
-          "$type": "dimension"
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "lineHeight": {
-          "$value": "24px",
-          "$type": "dimension"
+          "$value": {
+            "value": 24,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "fontWeight": {
           "$value": 400,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         }
       },
       "small": {
         "fontSize": {
-          "$value": "14px",
-          "$type": "dimension"
+          "$value": {
+            "value": 14,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "lineHeight": {
-          "$value": "21px",
-          "$type": "dimension"
+          "$value": {
+            "value": 21,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "fontWeight": {
           "$value": 400,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         }
       },
       "caption": {
         "fontSize": {
-          "$value": "12px",
-          "$type": "dimension"
+          "$value": {
+            "value": 12,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "lineHeight": {
-          "$value": "18px",
-          "$type": "dimension"
+          "$value": {
+            "value": 18,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "fontWeight": {
           "$value": 500,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         }
       }
     },
@@ -197,93 +431,303 @@
   },
   "spacing": {
     "0": {
-      "$value": "0px",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "1": {
-      "$value": "4px",
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "2": {
-      "$value": "8px",
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "3": {
-      "$value": "12px",
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "4": {
-      "$value": "16px",
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "5": {
-      "$value": "24px",
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "6": {
-      "$value": "32px",
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "7": {
-      "$value": "48px",
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "8": {
-      "$value": "64px",
+      "$value": {
+        "value": 64,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     }
   },
   "radius": {
     "none": {
-      "$value": "0px",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default radius scale, 'sharp' profile (corner character follows brands/techcombank.md section 5 where documented)."
+      "$description": "Repo default radius scale, 'sharp' profile (corner character follows brands/techcombank.md section 5 where documented).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "sm": {
-      "$value": "2px",
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default radius scale, 'sharp' profile (corner character follows brands/techcombank.md section 5 where documented)."
+      "$description": "Repo default radius scale, 'sharp' profile (corner character follows brands/techcombank.md section 5 where documented).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "md": {
-      "$value": "4px",
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default radius scale, 'sharp' profile (corner character follows brands/techcombank.md section 5 where documented)."
+      "$description": "Repo default radius scale, 'sharp' profile (corner character follows brands/techcombank.md section 5 where documented).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "lg": {
-      "$value": "8px",
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default radius scale, 'sharp' profile (corner character follows brands/techcombank.md section 5 where documented)."
+      "$description": "Repo default radius scale, 'sharp' profile (corner character follows brands/techcombank.md section 5 where documented).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "full": {
-      "$value": "9999px",
+      "$value": {
+        "value": 9999,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default radius scale, 'sharp' profile (corner character follows brands/techcombank.md section 5 where documented)."
+      "$description": "Repo default radius scale, 'sharp' profile (corner character follows brands/techcombank.md section 5 where documented).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     }
   },
   "shadow": {
     "sm": {
-      "$value": "0 1px 2px rgba(0,0,0,0.08)",
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.08
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 1,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 2,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
       "$type": "shadow",
-      "$description": "Repo default shadow (not a documented brand value)."
+      "$description": "Repo default shadow (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "md": {
-      "$value": "0 4px 16px rgba(0,0,0,0.12)",
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.12
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 4,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 16,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
       "$type": "shadow",
-      "$description": "Repo default shadow (not a documented brand value)."
+      "$description": "Repo default shadow (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "lg": {
-      "$value": "0 12px 40px rgba(0,0,0,0.18)",
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.18
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 12,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 40,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
       "$type": "shadow",
-      "$description": "Repo default shadow (not a documented brand value)."
+      "$description": "Repo default shadow (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     }
+  },
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Design tokens for Techcombank. Design Tokens Format Module 2025.10.",
+  "$extensions": {
+    "vn.brand": "Techcombank"
   }
 }
