@@ -18,7 +18,7 @@ The Viettel logo is a modern, lowercase wordmark with a red color scheme that si
 | Black | `#000000` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+Viettel's official 2021 rebrand announcement confirms red as the main logo color and documents the 'Your way' positioning. It does not publish the exact HEX value, so the numeric token remains `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 
@@ -94,3 +94,10 @@ When generating a design in the style of Viettel: lead with the primary color `#
   --viettel-accent-3: #000000;
 }
 ```
+
+
+## Official source and evidence limits
+
+- [Viettel Group: Viettel announces rebranding](https://international.viettel.vn/news-detail/viettel-announces-rebranding) documents the 2021 logo and slogan update, states that red is the logo's main color, and explains the intended brand associations.
+
+The source supports the qualitative red color family and positioning. It does not publish an sRGB/HEX code, font file or full digital design system. Keep the primary token as a working reference until a technical specification is found.
