@@ -5,8 +5,11 @@ DTCG token files, brand guides, palette cards and worked examples.
 
 The directory links to dedicated brand study pages and a side-by-side
 comparison view. Study pages include source-aware token inspection, a
+separate panel for source-backed brand claims and their limitations, a
 contrast calculator, a constructed sector-specific UI specimen, full guide
-rendering, AI-agent prompt copying and CSS/JSON/Tailwind exports.
+rendering, AI-agent prompt copying and CSS/JSON/Tailwind exports. The
+source registry at `research/sources.json` is loaded at runtime and included
+in the GitHub Pages artifact.
 
 ## Preview locally
 

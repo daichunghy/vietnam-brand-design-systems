@@ -58,7 +58,11 @@ direction, ready-to-paste CSS variables, and usage notes for agents.
 
 ## Interactive gallery
 
-Explore the token layer in a searchable design atlas: **[Browse the gallery source](gallery/)**. Open a dedicated study for each brand, inspect palette and typography tokens, test WCAG contrast, view a sector-specific UI specimen, export CSS/JSON/Tailwind, and compare up to three systems. Preview locally with [`gallery/README.md`](gallery/README.md); GitHub Pages deployment instructions are included there.
+Explore the token layer in a searchable design atlas: **[Browse the gallery source](gallery/)**. Open a dedicated study for each brand, inspect palette and typography tokens, test WCAG contrast, view a sector-specific UI specimen, inspect source-backed brand claims with explicit limitations, export CSS/JSON/Tailwind, and compare up to three systems. Preview locally with [`gallery/README.md`](gallery/README.md); GitHub Pages deployment instructions are included there.
+
+## Research evidence
+
+[`research/sources.json`](research/sources.json) records official and institutional sources with claim scope and limitations. Brand-level evidence (logo construction, positioning, color direction and usage rules) is kept separate from numeric token confidence. A qualitative source does not verify an exact HEX value; unverified values remain labeled as working references.
 
 ## Palette gallery
 
