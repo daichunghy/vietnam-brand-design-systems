@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "checked_on": "2026-12-01",
+  "methodology": "A source supports only the claims listed. Qualitative evidence for a logo or brand story does not validate an exact sRGB/HEX token.",
+  "sources": [
+    {
+      "id": "techcombank-2019-strategy-deck",
+      "title": "Chiến lược và Kết quả Kinh doanh năm 2019",
+      "publisher": "Techcombank",
+      "published_date": "2020-02-26",
+      "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Cong_bo_KQKD_nam_2019_8d5a136695_4aa1e9b5d4.pdf#page=20",
+      "source_type": "official-corporate-presentation",
+      "language": "vi",
+      "supports": [
+        "Techcombank logo wordmark uses red for TECHCO and black for MBANK in the shown lockup",
+        "Red interlocking double-diamond mark and customer-centric brand positioning"
+      ],
+      "limitations": [
+        "Does not publish an sRGB/HEX specification for the red or black"
+      ]
+    },
+    {
+      "id": "techcombank-annual-report-2025",
+      "title": "Annual Report 2025",
+      "publisher": "Techcombank",
+      "published_year": 2026,
+      "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-2025-annual-report-eng.pdf#page=17",
+      "source_type": "official-annual-report",
+      "language": "en",
+      "supports": [
+        "Current brand story, 'Be Greater' promise and 'Change banking, Change lives' vision",
+        "2025 visual language includes red and blue diamond forms and customer-centric financial ecosystem narrative"
+      ],
+      "limitations": [
+        "Report visuals are not a formal color specification; no exact HEX values"
+      ]
+    },
+    {
+      "id": "techcombank-charter-2025",
+      "title": "Charter of Vietnam Technological & Commercial Joint Stock Bank (third amendment, 2025)",
+      "publisher": "Techcombank",
+      "published_year": 2025,
+      "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/charter-tcb-3nd-amendment-2025.pdf#page=2",
+      "source_type": "official-corporate-charter",
+      "language": "en",
+      "supports": [
+        "Official 2025 logo lockup: red double-diamond mark, TECHCOM in red and BANK in black"
+      ],
+      "limitations": [
+        "Does not publish exact sRGB/HEX values or full typography specifications"
+      ]
+    },
+    {
+      "id": "momo-brand-usage-guidelines",
+      "title": "Brand Usage & Guidelines",
+      "publisher": "MoMo Developers",
+      "url": "https://developers.momo.vn/v3/docs/payment/branding/brand-usage-agreement/",
+      "source_type": "official-brand-guideline",
+      "language": "en",
+      "supports": [
+        "Official MoMo logo composition and approved placement on signature pink background",
+        "Logo misuse restrictions and minimum-size rules"
+      ],
+      "limitations": [
+        "Does not publish exact sRGB/HEX values for the signature pink"
+      ]
+    },
+    {
+      "id": "momo-mini-app-branding-guidelines",
+      "title": "Branding Guidelines",
+      "publisher": "MoMo Developers",
+      "url": "https://developers.momo.vn/v3/docs/app-center/design-guideline/branding-guideline/",
+      "source_type": "official-brand-guideline",
+      "language": "en",
+      "supports": [
+        "Logo color rules: white wordmark/icon and pink-white or black-white icon variants",
+        "Logo spacing and minimum-size requirements"
+      ],
+      "limitations": [
+        "Does not publish exact sRGB/HEX values for the pink icon"
+      ]
+    }
+  ]
+}

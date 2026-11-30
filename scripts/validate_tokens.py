@@ -14,6 +14,7 @@ SCHEMA = "https://www.designtokens.org/schemas/2025.10/format.json"
 HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
 VALID_TYPES = {"color", "dimension", "fontFamily", "fontWeight", "shadow"}
 VALID_SOURCES = {"official", "observed", "approximate", "unverified", "derived", "repo-default"}
+SOURCE_IDS = set()
 errors = []
 
 def walk_tokens(node, path, out):
@@ -116,6 +117,34 @@ def validate_token(token, path):
     return result
 
 def main():
+    global SOURCE_IDS
+    source_path = os.path.join(ROOT, "research", "sources.json")
+    if not os.path.exists(source_path):
+        errors.append("missing research/sources.json")
+        sources = []
+    else:
+        try:
+            registry = json.load(open(source_path, encoding="utf-8"))
+            sources = registry.get("sources", [])
+        except Exception as exc:
+            errors.append(f"research/sources.json does not parse: {exc}")
+            sources = []
+    for source in sources:
+        source_id = source.get("id")
+        if not isinstance(source_id, str) or not source_id:
+            errors.append("research/sources.json contains a source without an ID")
+            continue
+        if source_id in SOURCE_IDS:
+            errors.append(f"duplicate source ID {source_id}")
+        SOURCE_IDS.add(source_id)
+        if not source.get("title") or not source.get("publisher"):
+            errors.append(f"{source_id}: source title and publisher are required")
+        if not isinstance(source.get("url"), str) or not source["url"].startswith("https://"):
+            errors.append(f"{source_id}: source URL must be HTTPS")
+        if not isinstance(source.get("supports"), list) or not source["supports"]:
+            errors.append(f"{source_id}: supports must be a non-empty array")
+        if not isinstance(source.get("limitations"), list) or not source["limitations"]:
+            errors.append(f"{source_id}: limitations must be a non-empty array")
     index_path = os.path.join(ROOT, "tokens", "index.json")
     idx = json.load(open(index_path, encoding="utf-8"))
     total_tokens = 0
@@ -136,6 +165,23 @@ def main():
         metadata = data.get("$extensions", {})
         if metadata.get("vn.brand") != brand.get("name"):
             errors.append(f"{slug}: root vn.brand metadata differs from tokens/index.json")
+        evidence = metadata.get("vn.brand_evidence", [])
+        if not isinstance(evidence, list):
+            errors.append(f"{slug}: vn.brand_evidence must be an array")
+        else:
+            for item in evidence:
+                if not isinstance(item, dict) or not item.get("claim"):
+                    errors.append(f"{slug}: each brand evidence item needs a claim")
+                    continue
+                ids = item.get("source_ids", [])
+                if not isinstance(ids, list) or not ids:
+                    errors.append(f"{slug}: brand evidence claim needs source_ids")
+                else:
+                    for source_id in ids:
+                        if source_id not in SOURCE_IDS:
+                            errors.append(f"{slug}: unknown brand evidence source ID {source_id!r}")
+                if not item.get("limitations"):
+                    errors.append(f"{slug}: brand evidence claim needs limitations")
         tokens = []
         walk_tokens(data, slug, tokens)
         total_tokens += len(tokens)
