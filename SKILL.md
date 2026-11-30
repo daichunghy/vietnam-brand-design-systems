@@ -1,70 +1,60 @@
 ---
 name: vietnam-brand-design-systems
-description: Design systems of 26 major Vietnamese brands (colors, typography, visual language, design tokens). Use when designing a UI, landing page, slide deck, poster or mockup "in the style of" a Vietnamese brand such as Viettel, Vinamilk, VinFast, FPT, Techcombank, Vietcombank, MoMo, Zalo, Vietnam Airlines, Vietjet, Tiki or Highlands Coffee, or when a design must match one of these brands' identity.
+description: Independent working reference for design systems of 26 Vietnamese brands. Use when creating brand-inspired interfaces, landing pages, slide decks or mockups; check each token's provenance before presenting a value as official.
 ---
 
 # Vietnam Brand Design Systems
 
-You have access to documented brand identity data for 26 major Vietnamese
-brands, in two layers:
+This repository provides research notes and machine-readable design
+references for 26 Vietnamese brands. It is not an official brand-guideline
+archive and is not affiliated with the brands listed.
 
-- **Prose layer**: `brands/<slug>.md`, one file per brand with palette,
-  typography direction, imagery, components, do's and don'ts, and an agent
-  prompt guide. This is the source of truth for voice and judgement calls.
-- **Token layer** (v1.1.0): `tokens/brands/<slug>.json` (W3C DTCG design
-  tokens), `tokens/brands/<slug>.css` (ready-to-link CSS variables) and
-  `tokens/brands/<slug>.tailwind.js` (Tailwind theme) per brand, plus
-  `tokens/index.json`, the manifest listing every brand and its files.
-  The older `tokens/tokens.json` and `tokens/tokens.css` (all brands in one
-  file) remain for compatibility; prefer the per-brand files.
+## Layers
 
-## Workflow (follow in order)
+- **Research layer**: `brands/<slug>.md` contains working palette references,
+  typography suggestions, imagery direction, component guidance and design
+  do's and don'ts.
+- **Token layer**: `tokens/brands/<slug>.json` uses DTCG Format Module 2025.10.
+  The matching CSS and Tailwind files are ready for implementation.
+- **Manifest**: `tokens/index.json` lists every brand and its files.
+- **Legacy layer**: `tokens/tokens.json` and `tokens/tokens.css` remain for
+  compatibility; prefer the per-brand files for new work.
 
-1. **Find the brand slug.** Read `tokens/index.json` and match the user's
-   brand to a slug. If the brand is not in the manifest, say so; do not
-   approximate it with another brand.
-2. **Load the tokens.** For code, link or copy
-   `tokens/brands/<slug>.css` (or import the JSON / Tailwind config).
-   Use only that brand's variables. Never load the all-brands
-   `tokens/tokens.css` into a single-brand design.
-3. **Read the prose guide.** Open `brands/<slug>.md` for personality,
-   imagery direction, component behaviour and the do's and don'ts. Tokens
-   give values; the guide gives judgement.
-4. **Respect the value labels.** Every token in the JSON carries
-   `$extensions.vn.source`:
-   - `documented`: taken from the brand's documented palette or direction
-     in `brands/<slug>.md`.
-   - `derived`: computed by this repo (on-primary text color by WCAG
-     contrast, hover/active shades). Safe to use, but never present it to
-     the user as an official brand value.
-   - Spacing, type scale, radius and shadow are repo defaults unless the
-     JSON says otherwise (be's scale is observed; see its file). They make
-     the system complete enough to build with; they are not brand facts.
-5. **Build with roles, not raw accents.** Use `color.primary` for key
-   actions and brand moments, `color.on-primary` for text on top of it,
-   `color.surface` and `color.text` for large areas, accents sparingly.
-6. **Check an example.** `examples/<slug>.html` is a token showcase for
-   every brand, generated from that brand's CSS file only. Mirror its
-   structure when in doubt.
-7. **Vietnamese text.** Keep full diacritics. The token font stacks all
-   support Vietnamese; do not substitute a Latin-only font.
+## Workflow
+
+1. Read `tokens/index.json` and identify the exact brand slug. Do not
+   substitute a different brand if the requested one is absent.
+2. Read `brands/<slug>.md` for design direction and limitations.
+3. Load `tokens/brands/<slug>.json` or the matching CSS/Tailwind file.
+   Use one brand's tokens at a time unless the user requests co-branding.
+4. Inspect `$extensions.vn.source` and `$extensions.vn.source_urls` for
+   every value that matters:
+   - `official`: supported by a current official guideline or asset.
+   - `observed`: observed on an official public website or product.
+   - `approximate`: reconstructed from a cited public source.
+   - `unverified`: no direct source URL is recorded; treat as a working
+     reference and do not call it an official brand value.
+   - `derived`: computed by this repository, not an official brand value.
+   - `repo-default`: a repository default, not a brand fact.
+5. Use semantic roles such as `color.primary`, `color.on-primary`,
+   `color.surface` and `color.text`; do not load the all-brand CSS file
+   into a single-brand project.
+6. Check `examples/<slug>.html` before inventing a new application pattern.
+7. Preserve Vietnamese diacritics and use a font stack that supports them.
 
 ## Rules
 
-- Never invent a brand color when a documented one exists in this repo.
-- Do not redraw, trace or approximate an official logo. Where a logo
-  belongs, leave a clearly labeled placeholder.
-- Do not mix two brands' palettes in one design unless the user explicitly
-  asks for a co-branded piece.
-- Values here are a close public reference, not official assets. If the
-  user is producing final commercial material, remind them once to verify
-  against the brand's current official guideline.
+- Never present an `unverified`, `derived`, or `repo-default` value as
+  an official brand specification.
+- Do not redraw or trace official logos. Use a clearly labeled placeholder
+  where a logo is required.
+- Do not combine two brand palettes unless the user explicitly requests it.
+- For production or commercial work, verify important values against the
+  brand's current official guideline.
 
 ## Brand files
 
-viettel, vinamilk, vinfast, vingroup, fpt, techcombank, vietcombank, mbbank,
-vpbank, momo, zalo, vnpay, vietnam-airlines, vietjet, xanh-sm, be, tiki,
-the-gioi-di-dong, bach-hoa-xanh, pnj, hoa-phat, highlands-coffee, phuc-long,
-th-true-milk, bitis, winmart. For each slug: guide at `brands/<slug>.md`,
-tokens at `tokens/brands/<slug>.{json,css,tailwind.js}`, showcase at
-`examples/<slug>.html`, palette card at `assets/palettes/<slug>.png`.
+The 26 slugs are listed in `tokens/index.json`. Each has a guide in
+`brands/<slug>.md`, tokens in `tokens/brands/<slug>.json`, CSS and
+Tailwind exports, a showcase in `examples/<slug>.html`, and a palette
+card in `assets/palettes/<slug>.png`.

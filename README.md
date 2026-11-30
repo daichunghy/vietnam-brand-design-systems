@@ -20,7 +20,7 @@ Ask an AI agent to "make a landing page in Techcombank style" and it will guess
 the red, guess the font, and produce something vaguely bank-like. This repo
 fixes that: it gives the agent the brand's actual documented palette,
 typography direction and design tokens in formats it can consume directly
-(Markdown, CSS variables, W3C-style design tokens JSON).
+(Markdown, CSS variables, DTCG 2025.10 design-token JSON).
 
 ## Brand index
 
@@ -90,7 +90,7 @@ This repo ships a [`SKILL.md`](SKILL.md). Point your agent at it:
 ├── README.md           # This file
 ├── brands/             # One Markdown file per brand (26)
 ├── tokens/
-│   ├── tokens.json     # All brands, W3C design-token style JSON
+│   ├── tokens.json     # All brands, legacy palette JSON (not DTCG)
 │   └── tokens.css      # All brands as CSS custom properties
 └── assets/
     ├── hero.png        # Repo banner
