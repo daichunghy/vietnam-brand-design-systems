@@ -64,7 +64,7 @@ Lighting: Bright, natural, and realistic. Products should appear fresh and clear
 
 **Spacing:** Compact product-list spacing with more generous space for campaign banners.
 
-**Corner radius:** Moderate rounding, approximately 8–12px as a recommended digital implementation.
+**Corner radius:** Moderate rounding, approximately 8-12px as a recommended digital implementation.
 
 **Buttons:** Red primary buttons with white text; green can be used for freshness-related supporting actions.
 
@@ -240,17 +240,17 @@ Recommended next step
 
 Build a separate SKILL.md for each brand, rather than a single large file containing all 13 identities. Each skill should include:
 
-brand-overview.md — Brand identity and positioning.
+brand-overview.md: Brand identity and positioning.
 
-design-tokens.json — Colors, typography, spacing, and radii.
+design-tokens.json, Colors, typography, spacing, and radii.
 
-imagery.md — Photography, illustrations, and image-generation rules.
+imagery.md: Photography, illustrations, and image-generation rules.
 
-components.md — Buttons, cards, navigation, and UI patterns.
+components.md: Buttons, cards, navigation, and UI patterns.
 
-generation-rules.md — Do's, Don'ts, and agent instructions.
+generation-rules.md: Do's, Don'ts, and agent instructions.
 
-references/ — Logo assets, screenshots, and source documents.
+references/, Logo assets, screenshots, and source documents.
 
 This structure will make the repository easier to maintain and allow AI agents to load only the relevant Vietnamese brand system when generating designs.
 

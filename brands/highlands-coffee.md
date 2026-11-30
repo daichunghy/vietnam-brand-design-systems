@@ -64,7 +64,7 @@ Lighting: Warm natural lighting, comfortable interior lighting, and appetizing c
 
 **Spacing:** Medium spacing with generous breathing room around hero photography.
 
-**Corner radius:** Moderate rounding, approximately 8–16px for digital product cards.
+**Corner radius:** Moderate rounding, approximately 8-16px for digital product cards.
 
 **Buttons:** Red primary CTA with white text; neutral secondary buttons.
 

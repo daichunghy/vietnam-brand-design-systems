@@ -62,7 +62,7 @@ Lifestyle photography: Employees arranging products, customers shopping, familie
 
 **Spacing:** Compact spacing for product listings; larger spacing for category headers and promotional campaigns.
 
-**Corner radius:** Moderate rounding, approximately 8–12px as a recommended digital implementation.
+**Corner radius:** Moderate rounding, approximately 8-12px as a recommended digital implementation.
 
 **Buttons:** Green primary buttons; yellow can highlight promotions and important offers.
 

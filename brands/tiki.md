@@ -58,7 +58,7 @@ Lifestyle photography: Use customers, families, and everyday shopping scenarios 
 
 **Spacing:** Compact and efficient, especially on product listings. Use more whitespace on campaign landing pages.
 
-**Corner radius:** Small-to-medium rounded corners, approximately 6–12px as an implementation recommendation.
+**Corner radius:** Small-to-medium rounded corners, approximately 6-12px as an implementation recommendation.
 
 **Buttons:** Blue primary actions, orange promotional accents, and clearly differentiated disabled states.
 

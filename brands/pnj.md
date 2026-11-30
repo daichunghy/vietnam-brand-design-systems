@@ -64,7 +64,7 @@ Backgrounds: Deep navy, warm beige, champagne, cream, and carefully selected tex
 
 **Spacing:** Generous spacing between product imagery and text. Premium layouts should not feel crowded.
 
-**Corner radius:** Minimal or small, approximately 2–6px for cards and controls.
+**Corner radius:** Minimal or small, approximately 2-6px for cards and controls.
 
 **Buttons:** Deep navy or gold primary buttons. Outlined secondary buttons.
 

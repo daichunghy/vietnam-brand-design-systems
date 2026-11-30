@@ -66,7 +66,7 @@ Important distinction: Use authentic agricultural imagery rather than generic gr
 
 **Spacing:** Generous whitespace to communicate cleanliness and quality.
 
-**Corner radius:** Moderate rounding, approximately 8–12px for digital cards and promotional components.
+**Corner radius:** Moderate rounding, approximately 8-12px for digital cards and promotional components.
 
 **Buttons:** Blue primary CTA, with white or outlined secondary buttons.
 
