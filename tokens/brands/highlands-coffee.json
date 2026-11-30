@@ -1,90 +1,185 @@
 {
-  "brand": {
-    "$value": "Highlands Coffee",
-    "$type": "other",
-    "$description": "Coffee chain. Full prose guide: brands/highlands-coffee.md"
-  },
   "color": {
     "primary": {
-      "$value": "#A6192E",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6509803921568628,
+          0.09803921568627451,
+          0.1803921568627451
+        ],
+        "hex": "#A6192E"
+      },
       "$type": "color",
-      "$description": "Documented brand primary from brands/highlands-coffee.md section 2.",
+      "$description": "Working primary reference listed in brands/highlands-coffee.md section 2. Source URL not yet recorded.",
       "$extensions": {
-        "vn.source": "documented"
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
       }
     },
     "on-primary": {
-      "$value": "#FFFFFF",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#FFFFFF"
+      },
       "$type": "color",
       "$description": "Derived: text color on primary, picked by WCAG contrast (white 7.50:1 vs near-black 2.52:1 against #A6192E). Not a documented brand value.",
       "$extensions": {
-        "vn.source": "derived"
+        "vn.source": "derived",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Computed by this repository; not an official brand value."
       }
     },
     "primary-hover": {
-      "$value": "#99172A",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6,
+          0.09019607843137255,
+          0.16470588235294117
+        ],
+        "hex": "#99172A"
+      },
       "$type": "color",
       "$description": "Derived: primary darkened 8% for hover states. Not a documented brand value.",
       "$extensions": {
-        "vn.source": "derived"
+        "vn.source": "derived",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Computed by this repository; not an official brand value."
       }
     },
     "primary-active": {
-      "$value": "#8B1527",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5450980392156862,
+          0.08235294117647059,
+          0.15294117647058825
+        ],
+        "hex": "#8B1527"
+      },
       "$type": "color",
       "$description": "Derived: primary darkened 16% for active states. Not a documented brand value.",
       "$extensions": {
-        "vn.source": "derived"
+        "vn.source": "derived",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Computed by this repository; not an official brand value."
       }
     },
     "accent": {
       "highlands-brown": {
-        "$value": "#5C2E1F",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3607843137254902,
+            0.1803921568627451,
+            0.12156862745098039
+          ],
+          "hex": "#5C2E1F"
+        },
         "$type": "color",
-        "$description": "Documented accent 'Highlands Brown' from brands/highlands-coffee.md section 2.",
+        "$description": "Working accent reference listed in 'Highlands Brown' from brands/highlands-coffee.md section 2. Source URL not yet recorded.",
         "$extensions": {
-          "vn.source": "documented"
+          "vn.source": "unverified",
+          "vn.source_urls": [],
+          "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
         }
       },
       "cream": {
-        "$value": "#F5EFE6",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9607843137254902,
+            0.9372549019607843,
+            0.9019607843137255
+          ],
+          "hex": "#F5EFE6"
+        },
         "$type": "color",
-        "$description": "Documented accent 'Cream' from brands/highlands-coffee.md section 2.",
+        "$description": "Working accent reference listed in 'Cream' from brands/highlands-coffee.md section 2. Source URL not yet recorded.",
         "$extensions": {
-          "vn.source": "documented"
+          "vn.source": "unverified",
+          "vn.source_urls": [],
+          "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
         }
       },
       "white": {
-        "$value": "#FFFFFF",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "hex": "#FFFFFF"
+        },
         "$type": "color",
-        "$description": "Documented accent 'White' from brands/highlands-coffee.md section 2.",
+        "$description": "Working accent reference listed in 'White' from brands/highlands-coffee.md section 2. Source URL not yet recorded.",
         "$extensions": {
-          "vn.source": "documented"
+          "vn.source": "unverified",
+          "vn.source_urls": [],
+          "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
         }
       }
     },
     "surface": {
-      "$value": "#FFFFFF",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#FFFFFF"
+      },
       "$type": "color",
-      "$description": "Backgrounds, cards, breathing room (role wording from brands/highlands-coffee.md section 2).",
+      "$description": "Backgrounds, cards, breathing room (role wording from brands/highlands-coffee.md section 2). Source URL not yet recorded.",
       "$extensions": {
-        "vn.source": "documented"
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
       }
     },
     "text": {
-      "$value": "#333333",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "hex": "#333333"
+      },
       "$type": "color",
       "$description": "Default text color for this brand layer in this repo.",
       "$extensions": {
-        "vn.source": "derived"
+        "vn.source": "derived",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Computed by this repository; not an official brand value."
       }
     },
     "surface-warm": {
-      "$value": "#F5EFE6",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9607843137254902,
+          0.9372549019607843,
+          0.9019607843137255
+        ],
+        "hex": "#F5EFE6"
+      },
       "$type": "color",
-      "$description": "Documented Cream accent, assigned the warm-surface role in this repo layer.",
+      "$description": "Documented Cream accent, assigned the warm-surface role in this repo layer. Source URL not yet recorded.",
       "$extensions": {
-        "vn.source": "documented"
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
       }
     }
   },
@@ -95,108 +190,257 @@
         "Be Vietnam Pro"
       ],
       "$type": "fontFamily",
-      "$description": "Open alternatives named in brands/highlands-coffee.md section 3, in that file's order. All listed families support Vietnamese diacritics or are paired with Be Vietnam Pro in the CSS fallback chain.",
+      "$description": "Suggested open alternatives listed in brands/highlands-coffee.md section 3, in that file's order. All listed families support Vietnamese diacritics or are paired with Be Vietnam Pro in the CSS fallback chain. Source URL not yet recorded.",
       "$extensions": {
-        "vn.source": "documented"
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
       }
     },
     "scale": {
       "display": {
         "fontSize": {
-          "$value": "40px",
-          "$type": "dimension"
+          "$value": {
+            "value": 40,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "lineHeight": {
-          "$value": "48px",
-          "$type": "dimension"
+          "$value": {
+            "value": 48,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "fontWeight": {
           "$value": 700,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         }
       },
       "headline": {
         "fontSize": {
-          "$value": "32px",
-          "$type": "dimension"
+          "$value": {
+            "value": 32,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "lineHeight": {
-          "$value": "40px",
-          "$type": "dimension"
+          "$value": {
+            "value": 40,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "fontWeight": {
           "$value": 700,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         }
       },
       "title": {
         "fontSize": {
-          "$value": "24px",
-          "$type": "dimension"
+          "$value": {
+            "value": 24,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "lineHeight": {
-          "$value": "32px",
-          "$type": "dimension"
+          "$value": {
+            "value": 32,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "fontWeight": {
           "$value": 600,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         }
       },
       "subtitle": {
         "fontSize": {
-          "$value": "20px",
-          "$type": "dimension"
+          "$value": {
+            "value": 20,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "lineHeight": {
-          "$value": "28px",
-          "$type": "dimension"
+          "$value": {
+            "value": 28,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "fontWeight": {
           "$value": 600,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         }
       },
       "body": {
         "fontSize": {
-          "$value": "16px",
-          "$type": "dimension"
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "lineHeight": {
-          "$value": "24px",
-          "$type": "dimension"
+          "$value": {
+            "value": 24,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "fontWeight": {
           "$value": 400,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         }
       },
       "small": {
         "fontSize": {
-          "$value": "14px",
-          "$type": "dimension"
+          "$value": {
+            "value": 14,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "lineHeight": {
-          "$value": "21px",
-          "$type": "dimension"
+          "$value": {
+            "value": 21,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "fontWeight": {
           "$value": 400,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         }
       },
       "caption": {
         "fontSize": {
-          "$value": "12px",
-          "$type": "dimension"
+          "$value": {
+            "value": 12,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "lineHeight": {
-          "$value": "18px",
-          "$type": "dimension"
+          "$value": {
+            "value": 18,
+            "unit": "px"
+          },
+          "$type": "dimension",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         },
         "fontWeight": {
           "$value": 500,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$extensions": {
+            "vn.source": "repo-default",
+            "vn.source_urls": [],
+            "vn.provenance_note": "Repository default; not a documented brand-specific value."
+          }
         }
       }
     },
@@ -208,101 +452,313 @@
         "Be Vietnam Pro"
       ],
       "$type": "fontFamily",
-      "$description": "Display alternative named in brands/highlands-coffee.md section 3 for selected headlines.",
+      "$description": "Display alternative named in brands/highlands-coffee.md section 3 for selected headlines. Source URL not yet recorded.",
       "$extensions": {
-        "vn.source": "documented"
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
       }
     }
   },
   "spacing": {
     "0": {
-      "$value": "0px",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "1": {
-      "$value": "4px",
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "2": {
-      "$value": "8px",
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "3": {
-      "$value": "12px",
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "4": {
-      "$value": "16px",
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "5": {
-      "$value": "24px",
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "6": {
-      "$value": "32px",
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "7": {
-      "$value": "48px",
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "8": {
-      "$value": "64px",
+      "$value": {
+        "value": 64,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+      "$description": "Repo default 4pt spacing scale (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     }
   },
   "radius": {
     "none": {
-      "$value": "0px",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/highlands-coffee.md section 5 where documented)."
+      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/highlands-coffee.md section 5 where documented).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "sm": {
-      "$value": "4px",
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/highlands-coffee.md section 5 where documented)."
+      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/highlands-coffee.md section 5 where documented).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "md": {
-      "$value": "8px",
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/highlands-coffee.md section 5 where documented)."
+      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/highlands-coffee.md section 5 where documented).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "lg": {
-      "$value": "12px",
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/highlands-coffee.md section 5 where documented)."
+      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/highlands-coffee.md section 5 where documented).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "full": {
-      "$value": "9999px",
+      "$value": {
+        "value": 9999,
+        "unit": "px"
+      },
       "$type": "dimension",
-      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/highlands-coffee.md section 5 where documented)."
+      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/highlands-coffee.md section 5 where documented).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     }
   },
   "shadow": {
     "sm": {
-      "$value": "0 1px 2px rgba(0,0,0,0.08)",
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0.00031372549019607844
+          ],
+          "alpha": null
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 1,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 2,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
       "$type": "shadow",
-      "$description": "Repo default shadow (not a documented brand value)."
+      "$description": "Repo default shadow (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "md": {
-      "$value": "0 4px 16px rgba(0,0,0,0.12)",
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0.0004705882352941176
+          ],
+          "alpha": null
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 4,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 16,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
       "$type": "shadow",
-      "$description": "Repo default shadow (not a documented brand value)."
+      "$description": "Repo default shadow (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     },
     "lg": {
-      "$value": "0 12px 40px rgba(0,0,0,0.18)",
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0.0007058823529411764
+          ],
+          "alpha": null
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 12,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 40,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
       "$type": "shadow",
-      "$description": "Repo default shadow (not a documented brand value)."
+      "$description": "Repo default shadow (not a documented brand value).",
+      "$extensions": {
+        "vn.source": "repo-default",
+        "vn.source_urls": [],
+        "vn.provenance_note": "Repository default; not a documented brand-specific value."
+      }
     }
+  },
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Design tokens for Highlands Coffee. Design Tokens Format Module 2025.10.",
+  "$extensions": {
+    "vn.brand": "Highlands Coffee"
   }
 }
