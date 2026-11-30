@@ -1,0 +1,53 @@
+/* VPBank design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/vpbank.md; derived and repo-default
+   values are marked in tokens/brands/vpbank.json. */
+:root {
+  --vpbank-color-primary: #00A651;
+  --vpbank-color-on-primary: #111111;
+  --vpbank-color-primary-hover: #00994B;
+  --vpbank-color-primary-active: #008B44;
+  --vpbank-color-accent-gold-accent: #FFD700;
+  --vpbank-color-accent-dark-gray: #333333;
+  --vpbank-color-accent-white: #FFFFFF;
+  --vpbank-color-surface: #FFFFFF;
+  --vpbank-color-text: #333333;
+  --vpbank-font-family: Inter, Montserrat, "Be Vietnam Pro", sans-serif;
+  --vpbank-font-size-display: 40px;
+  --vpbank-line-height-display: 48px;
+  --vpbank-font-weight-display: 700;
+  --vpbank-font-size-headline: 32px;
+  --vpbank-line-height-headline: 40px;
+  --vpbank-font-weight-headline: 700;
+  --vpbank-font-size-title: 24px;
+  --vpbank-line-height-title: 32px;
+  --vpbank-font-weight-title: 600;
+  --vpbank-font-size-subtitle: 20px;
+  --vpbank-line-height-subtitle: 28px;
+  --vpbank-font-weight-subtitle: 600;
+  --vpbank-font-size-body: 16px;
+  --vpbank-line-height-body: 24px;
+  --vpbank-font-weight-body: 400;
+  --vpbank-font-size-small: 14px;
+  --vpbank-line-height-small: 21px;
+  --vpbank-font-weight-small: 400;
+  --vpbank-font-size-caption: 12px;
+  --vpbank-line-height-caption: 18px;
+  --vpbank-font-weight-caption: 500;
+  --vpbank-space-0: 0px;
+  --vpbank-space-1: 4px;
+  --vpbank-space-2: 8px;
+  --vpbank-space-3: 12px;
+  --vpbank-space-4: 16px;
+  --vpbank-space-5: 24px;
+  --vpbank-space-6: 32px;
+  --vpbank-space-7: 48px;
+  --vpbank-space-8: 64px;
+  --vpbank-radius-none: 0px;
+  --vpbank-radius-sm: 4px;
+  --vpbank-radius-md: 8px;
+  --vpbank-radius-lg: 12px;
+  --vpbank-radius-full: 9999px;
+  --vpbank-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --vpbank-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --vpbank-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

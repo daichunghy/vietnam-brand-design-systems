@@ -1,0 +1,54 @@
+/* Viettel design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/viettel.md; derived and repo-default
+   values are marked in tokens/brands/viettel.json. */
+:root {
+  --viettel-color-primary: #EE0033;
+  --viettel-color-on-primary: #FFFFFF;
+  --viettel-color-primary-hover: #DB002F;
+  --viettel-color-primary-active: #C8002B;
+  --viettel-color-accent-viettel-yellow: #FFCC00;
+  --viettel-color-accent-light-gray: #F5F5F5;
+  --viettel-color-accent-black: #000000;
+  --viettel-color-accent-white-neutrals: #FFFFFF;
+  --viettel-color-surface: #FFFFFF;
+  --viettel-color-text: #333333;
+  --viettel-font-family: "Be Vietnam Pro", Montserrat, Inter, sans-serif;
+  --viettel-font-size-display: 40px;
+  --viettel-line-height-display: 48px;
+  --viettel-font-weight-display: 700;
+  --viettel-font-size-headline: 32px;
+  --viettel-line-height-headline: 40px;
+  --viettel-font-weight-headline: 700;
+  --viettel-font-size-title: 24px;
+  --viettel-line-height-title: 32px;
+  --viettel-font-weight-title: 600;
+  --viettel-font-size-subtitle: 20px;
+  --viettel-line-height-subtitle: 28px;
+  --viettel-font-weight-subtitle: 600;
+  --viettel-font-size-body: 16px;
+  --viettel-line-height-body: 24px;
+  --viettel-font-weight-body: 400;
+  --viettel-font-size-small: 14px;
+  --viettel-line-height-small: 21px;
+  --viettel-font-weight-small: 400;
+  --viettel-font-size-caption: 12px;
+  --viettel-line-height-caption: 18px;
+  --viettel-font-weight-caption: 500;
+  --viettel-space-0: 0px;
+  --viettel-space-1: 4px;
+  --viettel-space-2: 8px;
+  --viettel-space-3: 12px;
+  --viettel-space-4: 16px;
+  --viettel-space-5: 24px;
+  --viettel-space-6: 32px;
+  --viettel-space-7: 48px;
+  --viettel-space-8: 64px;
+  --viettel-radius-none: 0px;
+  --viettel-radius-sm: 4px;
+  --viettel-radius-md: 8px;
+  --viettel-radius-lg: 12px;
+  --viettel-radius-full: 9999px;
+  --viettel-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --viettel-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --viettel-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

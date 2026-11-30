@@ -1,0 +1,54 @@
+/* PNJ design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/pnj.md; derived and repo-default
+   values are marked in tokens/brands/pnj.json. */
+:root {
+  --pnj-color-primary: #A6093D;
+  --pnj-color-on-primary: #FFFFFF;
+  --pnj-color-primary-hover: #990838;
+  --pnj-color-primary-active: #8B0833;
+  --pnj-color-accent-pnj-gold: #C9A227;
+  --pnj-color-accent-dark-gray: #333333;
+  --pnj-color-accent-white: #FFFFFF;
+  --pnj-color-surface: #FFFFFF;
+  --pnj-color-text: #333333;
+  --pnj-font-family: Montserrat, "Open Sans", sans-serif;
+  --pnj-font-family-display: "Playfair Display", Montserrat, "Open Sans", sans-serif;
+  --pnj-font-size-display: 40px;
+  --pnj-line-height-display: 48px;
+  --pnj-font-weight-display: 700;
+  --pnj-font-size-headline: 32px;
+  --pnj-line-height-headline: 40px;
+  --pnj-font-weight-headline: 700;
+  --pnj-font-size-title: 24px;
+  --pnj-line-height-title: 32px;
+  --pnj-font-weight-title: 600;
+  --pnj-font-size-subtitle: 20px;
+  --pnj-line-height-subtitle: 28px;
+  --pnj-font-weight-subtitle: 600;
+  --pnj-font-size-body: 16px;
+  --pnj-line-height-body: 24px;
+  --pnj-font-weight-body: 400;
+  --pnj-font-size-small: 14px;
+  --pnj-line-height-small: 21px;
+  --pnj-font-weight-small: 400;
+  --pnj-font-size-caption: 12px;
+  --pnj-line-height-caption: 18px;
+  --pnj-font-weight-caption: 500;
+  --pnj-space-0: 0px;
+  --pnj-space-1: 4px;
+  --pnj-space-2: 8px;
+  --pnj-space-3: 12px;
+  --pnj-space-4: 16px;
+  --pnj-space-5: 24px;
+  --pnj-space-6: 32px;
+  --pnj-space-7: 48px;
+  --pnj-space-8: 64px;
+  --pnj-radius-none: 0px;
+  --pnj-radius-sm: 4px;
+  --pnj-radius-md: 8px;
+  --pnj-radius-lg: 12px;
+  --pnj-radius-full: 9999px;
+  --pnj-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --pnj-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --pnj-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

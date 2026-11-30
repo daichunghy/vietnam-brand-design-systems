@@ -1,0 +1,53 @@
+/* VinFast design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/vinfast.md; derived and repo-default
+   values are marked in tokens/brands/vinfast.json. */
+:root {
+  --vinfast-color-primary: #001E50;
+  --vinfast-color-on-primary: #FFFFFF;
+  --vinfast-color-primary-hover: #001C4A;
+  --vinfast-color-primary-active: #001943;
+  --vinfast-color-accent-light-blue: #00A0E3;
+  --vinfast-color-accent-silver-gray: #C0C0C0;
+  --vinfast-color-accent-white: #FFFFFF;
+  --vinfast-color-surface: #FFFFFF;
+  --vinfast-color-text: #333333;
+  --vinfast-font-family: Inter, Montserrat, "Avenir Next", sans-serif;
+  --vinfast-font-size-display: 40px;
+  --vinfast-line-height-display: 48px;
+  --vinfast-font-weight-display: 700;
+  --vinfast-font-size-headline: 32px;
+  --vinfast-line-height-headline: 40px;
+  --vinfast-font-weight-headline: 700;
+  --vinfast-font-size-title: 24px;
+  --vinfast-line-height-title: 32px;
+  --vinfast-font-weight-title: 600;
+  --vinfast-font-size-subtitle: 20px;
+  --vinfast-line-height-subtitle: 28px;
+  --vinfast-font-weight-subtitle: 600;
+  --vinfast-font-size-body: 16px;
+  --vinfast-line-height-body: 24px;
+  --vinfast-font-weight-body: 400;
+  --vinfast-font-size-small: 14px;
+  --vinfast-line-height-small: 21px;
+  --vinfast-font-weight-small: 400;
+  --vinfast-font-size-caption: 12px;
+  --vinfast-line-height-caption: 18px;
+  --vinfast-font-weight-caption: 500;
+  --vinfast-space-0: 0px;
+  --vinfast-space-1: 4px;
+  --vinfast-space-2: 8px;
+  --vinfast-space-3: 12px;
+  --vinfast-space-4: 16px;
+  --vinfast-space-5: 24px;
+  --vinfast-space-6: 32px;
+  --vinfast-space-7: 48px;
+  --vinfast-space-8: 64px;
+  --vinfast-radius-none: 0px;
+  --vinfast-radius-sm: 4px;
+  --vinfast-radius-md: 8px;
+  --vinfast-radius-lg: 12px;
+  --vinfast-radius-full: 9999px;
+  --vinfast-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --vinfast-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --vinfast-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

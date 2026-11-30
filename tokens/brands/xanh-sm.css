@@ -1,0 +1,53 @@
+/* Xanh SM design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/xanh-sm.md; derived and repo-default
+   values are marked in tokens/brands/xanh-sm.json. */
+:root {
+  --xanh-sm-color-primary: #00BFA6;
+  --xanh-sm-color-on-primary: #111111;
+  --xanh-sm-color-primary-hover: #00B099;
+  --xanh-sm-color-primary-active: #00A08B;
+  --xanh-sm-color-accent-deep-teal: #00897B;
+  --xanh-sm-color-accent-white: #FFFFFF;
+  --xanh-sm-color-accent-dark-gray: #333333;
+  --xanh-sm-color-surface: #FFFFFF;
+  --xanh-sm-color-text: #333333;
+  --xanh-sm-font-family: Manrope, Inter, "Avenir Next", sans-serif;
+  --xanh-sm-font-size-display: 40px;
+  --xanh-sm-line-height-display: 48px;
+  --xanh-sm-font-weight-display: 700;
+  --xanh-sm-font-size-headline: 32px;
+  --xanh-sm-line-height-headline: 40px;
+  --xanh-sm-font-weight-headline: 700;
+  --xanh-sm-font-size-title: 24px;
+  --xanh-sm-line-height-title: 32px;
+  --xanh-sm-font-weight-title: 600;
+  --xanh-sm-font-size-subtitle: 20px;
+  --xanh-sm-line-height-subtitle: 28px;
+  --xanh-sm-font-weight-subtitle: 600;
+  --xanh-sm-font-size-body: 16px;
+  --xanh-sm-line-height-body: 24px;
+  --xanh-sm-font-weight-body: 400;
+  --xanh-sm-font-size-small: 14px;
+  --xanh-sm-line-height-small: 21px;
+  --xanh-sm-font-weight-small: 400;
+  --xanh-sm-font-size-caption: 12px;
+  --xanh-sm-line-height-caption: 18px;
+  --xanh-sm-font-weight-caption: 500;
+  --xanh-sm-space-0: 0px;
+  --xanh-sm-space-1: 4px;
+  --xanh-sm-space-2: 8px;
+  --xanh-sm-space-3: 12px;
+  --xanh-sm-space-4: 16px;
+  --xanh-sm-space-5: 24px;
+  --xanh-sm-space-6: 32px;
+  --xanh-sm-space-7: 48px;
+  --xanh-sm-space-8: 64px;
+  --xanh-sm-radius-none: 0px;
+  --xanh-sm-radius-sm: 4px;
+  --xanh-sm-radius-md: 8px;
+  --xanh-sm-radius-lg: 12px;
+  --xanh-sm-radius-full: 9999px;
+  --xanh-sm-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --xanh-sm-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --xanh-sm-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

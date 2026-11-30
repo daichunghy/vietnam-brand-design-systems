@@ -1,0 +1,53 @@
+/* Techcombank design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/techcombank.md; derived and repo-default
+   values are marked in tokens/brands/techcombank.json. */
+:root {
+  --techcombank-color-primary: #E31837;
+  --techcombank-color-on-primary: #FFFFFF;
+  --techcombank-color-primary-hover: #D11633;
+  --techcombank-color-primary-active: #BF142E;
+  --techcombank-color-accent-gold-accent: #FFD700;
+  --techcombank-color-accent-dark-gray: #333333;
+  --techcombank-color-accent-white: #FFFFFF;
+  --techcombank-color-surface: #FFFFFF;
+  --techcombank-color-text: #333333;
+  --techcombank-font-family: Inter, Montserrat, "Be Vietnam Pro", sans-serif;
+  --techcombank-font-size-display: 40px;
+  --techcombank-line-height-display: 48px;
+  --techcombank-font-weight-display: 700;
+  --techcombank-font-size-headline: 32px;
+  --techcombank-line-height-headline: 40px;
+  --techcombank-font-weight-headline: 700;
+  --techcombank-font-size-title: 24px;
+  --techcombank-line-height-title: 32px;
+  --techcombank-font-weight-title: 600;
+  --techcombank-font-size-subtitle: 20px;
+  --techcombank-line-height-subtitle: 28px;
+  --techcombank-font-weight-subtitle: 600;
+  --techcombank-font-size-body: 16px;
+  --techcombank-line-height-body: 24px;
+  --techcombank-font-weight-body: 400;
+  --techcombank-font-size-small: 14px;
+  --techcombank-line-height-small: 21px;
+  --techcombank-font-weight-small: 400;
+  --techcombank-font-size-caption: 12px;
+  --techcombank-line-height-caption: 18px;
+  --techcombank-font-weight-caption: 500;
+  --techcombank-space-0: 0px;
+  --techcombank-space-1: 4px;
+  --techcombank-space-2: 8px;
+  --techcombank-space-3: 12px;
+  --techcombank-space-4: 16px;
+  --techcombank-space-5: 24px;
+  --techcombank-space-6: 32px;
+  --techcombank-space-7: 48px;
+  --techcombank-space-8: 64px;
+  --techcombank-radius-none: 0px;
+  --techcombank-radius-sm: 2px;
+  --techcombank-radius-md: 4px;
+  --techcombank-radius-lg: 8px;
+  --techcombank-radius-full: 9999px;
+  --techcombank-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --techcombank-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --techcombank-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

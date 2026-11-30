@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Techcombank token showcase, generated from this repo's tokens</title>
+<link rel="stylesheet" href="../tokens/brands/techcombank.css">
+<style>
+  body { font-family: var(--techcombank-font-family); margin: 0; background: var(--techcombank-color-surface); color: var(--techcombank-color-text); }
+  header { background: var(--techcombank-color-primary); color: var(--techcombank-color-on-primary); padding: var(--techcombank-space-7) var(--techcombank-space-5); }
+  header .display { font-size: var(--techcombank-font-size-display); line-height: var(--techcombank-line-height-display); font-weight: var(--techcombank-font-weight-display); margin: 0 0 var(--techcombank-space-2); }
+  main { max-width: 880px; margin: 0 auto; padding: var(--techcombank-space-6) var(--techcombank-space-5); }
+  .row { display: flex; gap: var(--techcombank-space-4); flex-wrap: wrap; }
+  .btn { background: var(--techcombank-color-primary); color: var(--techcombank-color-on-primary); border: 0; border-radius: var(--techcombank-radius-md); padding: var(--techcombank-space-3) var(--techcombank-space-5); font-size: var(--techcombank-font-size-body); cursor: pointer; }
+  .btn:hover { background: var(--techcombank-color-primary-hover); }
+  .btn:active { background: var(--techcombank-color-primary-active); }
+  .btn.secondary { background: var(--techcombank-color-surface); color: var(--techcombank-color-primary); border: 2px solid var(--techcombank-color-primary); }
+  .card { border: 1px solid var(--techcombank-color-accent-gold-accent); border-radius: var(--techcombank-radius-lg); padding: var(--techcombank-space-5); box-shadow: var(--techcombank-shadow-md); flex: 1 1 240px; }
+  .chip { border-radius: var(--techcombank-radius-full); padding: var(--techcombank-space-2) var(--techcombank-space-4); font-size: var(--techcombank-font-size-small); font-weight: var(--techcombank-font-weight-caption); }
+  h2 { font-size: var(--techcombank-font-size-headline); line-height: var(--techcombank-line-height-headline); }
+  .t-title { font-size: var(--techcombank-font-size-title); line-height: var(--techcombank-line-height-title); font-weight: var(--techcombank-font-weight-title); }
+  .t-body { font-size: var(--techcombank-font-size-body); line-height: var(--techcombank-line-height-body); }
+  .t-caption { font-size: var(--techcombank-font-size-caption); line-height: var(--techcombank-line-height-caption); }
+</style>
+</head>
+<body>
+<header>
+  <p class="t-caption" style="margin:0 0 var(--techcombank-space-2)">Banking</p>
+  <p class="display">Techcombank</p>
+  <p class="t-body" style="margin:0">Token showcase generated only from tokens/brands/techcombank.css. Mọi chữ tiếng Việt giữ nguyên dấu.</p>
+</header>
+<main>
+  <h2>Màu sắc thương hiệu</h2>
+  <div class="row">
+    <span class="chip" style="background:#E31837;color:#FFFFFF">Primary #E31837</span>
+    <span class="chip" style="background:#FFD700;color:#333333">Gold Accent #FFD700</span>
+    <span class="chip" style="background:#333333;color:#FFFFFF">Dark Gray #333333</span>
+    <span class="chip" style="background:#FFFFFF;color:#333333">White #FFFFFF</span>
+  </div>
+  <h2>Kiểu chữ</h2>
+  <p class="t-title">Tiêu đề: Thiết kế đúng nhận diện Techcombank</p>
+  <p class="t-body">Đoạn văn mẫu: màu chính, màu nhấn, khoảng cách và bo góc trên trang này đều lấy từ file token của thương hiệu, không có giá trị nào gõ tay ngoài token.</p>
+  <p class="t-caption">Chú thích nhỏ: on-primary được tính bằng độ tương phản WCAG, xem tokens/brands/techcombank.json.</p>
+  <h2>Thành phần</h2>
+  <div class="row">
+    <div class="card">
+      <p class="t-title" style="margin-top:0">Thẻ mẫu</p>
+      <p class="t-body">Thẻ dùng surface, shadow md và radius lg của thương hiệu.</p>
+      <button class="btn">Hành động chính</button>
+      <button class="btn secondary">Phụ</button>
+    </div>
+  </div>
+</main>
+</body>
+</html>

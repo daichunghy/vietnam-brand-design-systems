@@ -1,0 +1,53 @@
+/* MoMo design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/momo.md; derived and repo-default
+   values are marked in tokens/brands/momo.json. */
+:root {
+  --momo-color-primary: #A50064;
+  --momo-color-on-primary: #FFFFFF;
+  --momo-color-primary-hover: #98005C;
+  --momo-color-primary-active: #8B0054;
+  --momo-color-accent-soft-pink: #FF6B9D;
+  --momo-color-accent-dark-gray: #333333;
+  --momo-color-accent-white: #FFFFFF;
+  --momo-color-surface: #FFFFFF;
+  --momo-color-text: #333333;
+  --momo-font-family: Inter, Montserrat, "Be Vietnam Pro", sans-serif;
+  --momo-font-size-display: 40px;
+  --momo-line-height-display: 48px;
+  --momo-font-weight-display: 700;
+  --momo-font-size-headline: 32px;
+  --momo-line-height-headline: 40px;
+  --momo-font-weight-headline: 700;
+  --momo-font-size-title: 24px;
+  --momo-line-height-title: 32px;
+  --momo-font-weight-title: 600;
+  --momo-font-size-subtitle: 20px;
+  --momo-line-height-subtitle: 28px;
+  --momo-font-weight-subtitle: 600;
+  --momo-font-size-body: 16px;
+  --momo-line-height-body: 24px;
+  --momo-font-weight-body: 400;
+  --momo-font-size-small: 14px;
+  --momo-line-height-small: 21px;
+  --momo-font-weight-small: 400;
+  --momo-font-size-caption: 12px;
+  --momo-line-height-caption: 18px;
+  --momo-font-weight-caption: 500;
+  --momo-space-0: 0px;
+  --momo-space-1: 4px;
+  --momo-space-2: 8px;
+  --momo-space-3: 12px;
+  --momo-space-4: 16px;
+  --momo-space-5: 24px;
+  --momo-space-6: 32px;
+  --momo-space-7: 48px;
+  --momo-space-8: 64px;
+  --momo-radius-none: 0px;
+  --momo-radius-sm: 8px;
+  --momo-radius-md: 16px;
+  --momo-radius-lg: 24px;
+  --momo-radius-full: 9999px;
+  --momo-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --momo-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --momo-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

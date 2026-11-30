@@ -1,0 +1,53 @@
+/* Bách Hóa Xanh design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/bach-hoa-xanh.md; derived and repo-default
+   values are marked in tokens/brands/bach-hoa-xanh.json. */
+:root {
+  --bach-hoa-xanh-color-primary: #008848;
+  --bach-hoa-xanh-color-on-primary: #FFFFFF;
+  --bach-hoa-xanh-color-primary-hover: #007D42;
+  --bach-hoa-xanh-color-primary-active: #00723C;
+  --bach-hoa-xanh-color-accent-fresh-yellow: #FFD400;
+  --bach-hoa-xanh-color-accent-white: #FFFFFF;
+  --bach-hoa-xanh-color-accent-dark-gray: #333333;
+  --bach-hoa-xanh-color-surface: #FFFFFF;
+  --bach-hoa-xanh-color-text: #333333;
+  --bach-hoa-xanh-font-family: "Nunito Sans", "Be Vietnam Pro", Montserrat, sans-serif;
+  --bach-hoa-xanh-font-size-display: 40px;
+  --bach-hoa-xanh-line-height-display: 48px;
+  --bach-hoa-xanh-font-weight-display: 700;
+  --bach-hoa-xanh-font-size-headline: 32px;
+  --bach-hoa-xanh-line-height-headline: 40px;
+  --bach-hoa-xanh-font-weight-headline: 700;
+  --bach-hoa-xanh-font-size-title: 24px;
+  --bach-hoa-xanh-line-height-title: 32px;
+  --bach-hoa-xanh-font-weight-title: 600;
+  --bach-hoa-xanh-font-size-subtitle: 20px;
+  --bach-hoa-xanh-line-height-subtitle: 28px;
+  --bach-hoa-xanh-font-weight-subtitle: 600;
+  --bach-hoa-xanh-font-size-body: 16px;
+  --bach-hoa-xanh-line-height-body: 24px;
+  --bach-hoa-xanh-font-weight-body: 400;
+  --bach-hoa-xanh-font-size-small: 14px;
+  --bach-hoa-xanh-line-height-small: 21px;
+  --bach-hoa-xanh-font-weight-small: 400;
+  --bach-hoa-xanh-font-size-caption: 12px;
+  --bach-hoa-xanh-line-height-caption: 18px;
+  --bach-hoa-xanh-font-weight-caption: 500;
+  --bach-hoa-xanh-space-0: 0px;
+  --bach-hoa-xanh-space-1: 4px;
+  --bach-hoa-xanh-space-2: 8px;
+  --bach-hoa-xanh-space-3: 12px;
+  --bach-hoa-xanh-space-4: 16px;
+  --bach-hoa-xanh-space-5: 24px;
+  --bach-hoa-xanh-space-6: 32px;
+  --bach-hoa-xanh-space-7: 48px;
+  --bach-hoa-xanh-space-8: 64px;
+  --bach-hoa-xanh-radius-none: 0px;
+  --bach-hoa-xanh-radius-sm: 4px;
+  --bach-hoa-xanh-radius-md: 8px;
+  --bach-hoa-xanh-radius-lg: 12px;
+  --bach-hoa-xanh-radius-full: 9999px;
+  --bach-hoa-xanh-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --bach-hoa-xanh-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --bach-hoa-xanh-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

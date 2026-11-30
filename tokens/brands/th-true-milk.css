@@ -1,0 +1,53 @@
+/* TH True Milk design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/th-true-milk.md; derived and repo-default
+   values are marked in tokens/brands/th-true-milk.json. */
+:root {
+  --th-true-milk-color-primary: #005EB8;
+  --th-true-milk-color-on-primary: #FFFFFF;
+  --th-true-milk-color-primary-hover: #0056A9;
+  --th-true-milk-color-primary-active: #004F9B;
+  --th-true-milk-color-accent-sky-blue: #7FB8E6;
+  --th-true-milk-color-accent-white: #FFFFFF;
+  --th-true-milk-color-accent-dark-gray: #333333;
+  --th-true-milk-color-surface: #FFFFFF;
+  --th-true-milk-color-text: #333333;
+  --th-true-milk-font-family: "Avenir Next", Montserrat, "Nunito Sans", sans-serif;
+  --th-true-milk-font-size-display: 40px;
+  --th-true-milk-line-height-display: 48px;
+  --th-true-milk-font-weight-display: 700;
+  --th-true-milk-font-size-headline: 32px;
+  --th-true-milk-line-height-headline: 40px;
+  --th-true-milk-font-weight-headline: 700;
+  --th-true-milk-font-size-title: 24px;
+  --th-true-milk-line-height-title: 32px;
+  --th-true-milk-font-weight-title: 600;
+  --th-true-milk-font-size-subtitle: 20px;
+  --th-true-milk-line-height-subtitle: 28px;
+  --th-true-milk-font-weight-subtitle: 600;
+  --th-true-milk-font-size-body: 16px;
+  --th-true-milk-line-height-body: 24px;
+  --th-true-milk-font-weight-body: 400;
+  --th-true-milk-font-size-small: 14px;
+  --th-true-milk-line-height-small: 21px;
+  --th-true-milk-font-weight-small: 400;
+  --th-true-milk-font-size-caption: 12px;
+  --th-true-milk-line-height-caption: 18px;
+  --th-true-milk-font-weight-caption: 500;
+  --th-true-milk-space-0: 0px;
+  --th-true-milk-space-1: 4px;
+  --th-true-milk-space-2: 8px;
+  --th-true-milk-space-3: 12px;
+  --th-true-milk-space-4: 16px;
+  --th-true-milk-space-5: 24px;
+  --th-true-milk-space-6: 32px;
+  --th-true-milk-space-7: 48px;
+  --th-true-milk-space-8: 64px;
+  --th-true-milk-radius-none: 0px;
+  --th-true-milk-radius-sm: 4px;
+  --th-true-milk-radius-md: 8px;
+  --th-true-milk-radius-lg: 12px;
+  --th-true-milk-radius-full: 9999px;
+  --th-true-milk-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --th-true-milk-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --th-true-milk-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

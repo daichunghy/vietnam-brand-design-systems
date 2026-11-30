@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Biti's token showcase, generated from this repo's tokens</title>
+<link rel="stylesheet" href="../tokens/brands/bitis.css">
+<style>
+  body { font-family: var(--bitis-font-family); margin: 0; background: var(--bitis-color-surface); color: var(--bitis-color-text); }
+  header { background: var(--bitis-color-primary); color: var(--bitis-color-on-primary); padding: var(--bitis-space-7) var(--bitis-space-5); }
+  header .display { font-size: var(--bitis-font-size-display); line-height: var(--bitis-line-height-display); font-weight: var(--bitis-font-weight-display); margin: 0 0 var(--bitis-space-2); }
+  main { max-width: 880px; margin: 0 auto; padding: var(--bitis-space-6) var(--bitis-space-5); }
+  .row { display: flex; gap: var(--bitis-space-4); flex-wrap: wrap; }
+  .btn { background: var(--bitis-color-primary); color: var(--bitis-color-on-primary); border: 0; border-radius: var(--bitis-radius-md); padding: var(--bitis-space-3) var(--bitis-space-5); font-size: var(--bitis-font-size-body); cursor: pointer; }
+  .btn:hover { background: var(--bitis-color-primary-hover); }
+  .btn:active { background: var(--bitis-color-primary-active); }
+  .btn.secondary { background: var(--bitis-color-surface); color: var(--bitis-color-primary); border: 2px solid var(--bitis-color-primary); }
+  .card { border: 1px solid var(--bitis-color-accent-hunter-orange); border-radius: var(--bitis-radius-lg); padding: var(--bitis-space-5); box-shadow: var(--bitis-shadow-md); flex: 1 1 240px; }
+  .chip { border-radius: var(--bitis-radius-full); padding: var(--bitis-space-2) var(--bitis-space-4); font-size: var(--bitis-font-size-small); font-weight: var(--bitis-font-weight-caption); }
+  h2 { font-size: var(--bitis-font-size-headline); line-height: var(--bitis-line-height-headline); }
+  .t-title { font-size: var(--bitis-font-size-title); line-height: var(--bitis-line-height-title); font-weight: var(--bitis-font-weight-title); }
+  .t-body { font-size: var(--bitis-font-size-body); line-height: var(--bitis-line-height-body); }
+  .t-caption { font-size: var(--bitis-font-size-caption); line-height: var(--bitis-line-height-caption); }
+</style>
+</head>
+<body>
+<header>
+  <p class="t-caption" style="margin:0 0 var(--bitis-space-2)">Footwear</p>
+  <p class="display">Biti's</p>
+  <p class="t-body" style="margin:0">Token showcase generated only from tokens/brands/bitis.css. Mọi chữ tiếng Việt giữ nguyên dấu.</p>
+</header>
+<main>
+  <h2>Màu sắc thương hiệu</h2>
+  <div class="row">
+    <span class="chip" style="background:#ED1C24;color:#FFFFFF">Primary #ED1C24</span>
+    <span class="chip" style="background:#FF4F00;color:#333333">Hunter Orange #FF4F00</span>
+    <span class="chip" style="background:#FFFFFF;color:#333333">White #FFFFFF</span>
+    <span class="chip" style="background:#333333;color:#FFFFFF">Dark Gray #333333</span>
+  </div>
+  <h2>Kiểu chữ</h2>
+  <p class="t-title">Tiêu đề: Thiết kế đúng nhận diện Biti's</p>
+  <p class="t-body">Đoạn văn mẫu: màu chính, màu nhấn, khoảng cách và bo góc trên trang này đều lấy từ file token của thương hiệu, không có giá trị nào gõ tay ngoài token.</p>
+  <p class="t-caption">Chú thích nhỏ: on-primary được tính bằng độ tương phản WCAG, xem tokens/brands/bitis.json.</p>
+  <h2>Thành phần</h2>
+  <div class="row">
+    <div class="card">
+      <p class="t-title" style="margin-top:0">Thẻ mẫu</p>
+      <p class="t-body">Thẻ dùng surface, shadow md và radius lg của thương hiệu.</p>
+      <button class="btn">Hành động chính</button>
+      <button class="btn secondary">Phụ</button>
+    </div>
+  </div>
+</main>
+</body>
+</html>

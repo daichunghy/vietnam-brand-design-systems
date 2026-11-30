@@ -1,0 +1,371 @@
+{
+  "version": "1.1.0",
+  "generated": "2026-11-30",
+  "note": "Per-brand consumption layer. Documented values match brands/<slug>.md; values labeled derived or repo default in each JSON are computed by this repo, not documented brand facts.",
+  "brands": [
+    {
+      "slug": "viettel",
+      "name": "Viettel",
+      "industry": "Telecom & digital services",
+      "primary": "#EE0033",
+      "files": {
+        "tokens_json": "tokens/brands/viettel.json",
+        "tokens_css": "tokens/brands/viettel.css",
+        "tailwind": "tokens/brands/viettel.tailwind.js",
+        "guide": "brands/viettel.md",
+        "example": "examples/viettel.html",
+        "palette_card": "assets/palettes/viettel.png"
+      }
+    },
+    {
+      "slug": "vinamilk",
+      "name": "Vinamilk",
+      "industry": "Dairy & FMCG",
+      "primary": "#0057A8",
+      "files": {
+        "tokens_json": "tokens/brands/vinamilk.json",
+        "tokens_css": "tokens/brands/vinamilk.css",
+        "tailwind": "tokens/brands/vinamilk.tailwind.js",
+        "guide": "brands/vinamilk.md",
+        "example": "examples/vinamilk.html",
+        "palette_card": "assets/palettes/vinamilk.png"
+      }
+    },
+    {
+      "slug": "vinfast",
+      "name": "VinFast",
+      "industry": "Electric vehicles",
+      "primary": "#001E50",
+      "files": {
+        "tokens_json": "tokens/brands/vinfast.json",
+        "tokens_css": "tokens/brands/vinfast.css",
+        "tailwind": "tokens/brands/vinfast.tailwind.js",
+        "guide": "brands/vinfast.md",
+        "example": "examples/vinfast.html",
+        "palette_card": "assets/palettes/vinfast.png"
+      }
+    },
+    {
+      "slug": "vingroup",
+      "name": "Vingroup",
+      "industry": "Conglomerate & real estate",
+      "primary": "#ED1C24",
+      "files": {
+        "tokens_json": "tokens/brands/vingroup.json",
+        "tokens_css": "tokens/brands/vingroup.css",
+        "tailwind": "tokens/brands/vingroup.tailwind.js",
+        "guide": "brands/vingroup.md",
+        "example": "examples/vingroup.html",
+        "palette_card": "assets/palettes/vingroup.png"
+      }
+    },
+    {
+      "slug": "fpt",
+      "name": "FPT",
+      "industry": "Technology & IT services",
+      "primary": "#F37021",
+      "files": {
+        "tokens_json": "tokens/brands/fpt.json",
+        "tokens_css": "tokens/brands/fpt.css",
+        "tailwind": "tokens/brands/fpt.tailwind.js",
+        "guide": "brands/fpt.md",
+        "example": "examples/fpt.html",
+        "palette_card": "assets/palettes/fpt.png"
+      }
+    },
+    {
+      "slug": "techcombank",
+      "name": "Techcombank",
+      "industry": "Banking",
+      "primary": "#E31837",
+      "files": {
+        "tokens_json": "tokens/brands/techcombank.json",
+        "tokens_css": "tokens/brands/techcombank.css",
+        "tailwind": "tokens/brands/techcombank.tailwind.js",
+        "guide": "brands/techcombank.md",
+        "example": "examples/techcombank.html",
+        "palette_card": "assets/palettes/techcombank.png"
+      }
+    },
+    {
+      "slug": "vietcombank",
+      "name": "Vietcombank",
+      "industry": "Banking",
+      "primary": "#00703C",
+      "files": {
+        "tokens_json": "tokens/brands/vietcombank.json",
+        "tokens_css": "tokens/brands/vietcombank.css",
+        "tailwind": "tokens/brands/vietcombank.tailwind.js",
+        "guide": "brands/vietcombank.md",
+        "example": "examples/vietcombank.html",
+        "palette_card": "assets/palettes/vietcombank.png"
+      }
+    },
+    {
+      "slug": "mbbank",
+      "name": "MB Bank",
+      "industry": "Banking",
+      "primary": "#0033A0",
+      "files": {
+        "tokens_json": "tokens/brands/mbbank.json",
+        "tokens_css": "tokens/brands/mbbank.css",
+        "tailwind": "tokens/brands/mbbank.tailwind.js",
+        "guide": "brands/mbbank.md",
+        "example": "examples/mbbank.html",
+        "palette_card": "assets/palettes/mbbank.png"
+      }
+    },
+    {
+      "slug": "vpbank",
+      "name": "VPBank",
+      "industry": "Banking",
+      "primary": "#00A651",
+      "files": {
+        "tokens_json": "tokens/brands/vpbank.json",
+        "tokens_css": "tokens/brands/vpbank.css",
+        "tailwind": "tokens/brands/vpbank.tailwind.js",
+        "guide": "brands/vpbank.md",
+        "example": "examples/vpbank.html",
+        "palette_card": "assets/palettes/vpbank.png"
+      }
+    },
+    {
+      "slug": "momo",
+      "name": "MoMo",
+      "industry": "Fintech & e-wallet",
+      "primary": "#A50064",
+      "files": {
+        "tokens_json": "tokens/brands/momo.json",
+        "tokens_css": "tokens/brands/momo.css",
+        "tailwind": "tokens/brands/momo.tailwind.js",
+        "guide": "brands/momo.md",
+        "example": "examples/momo.html",
+        "palette_card": "assets/palettes/momo.png"
+      }
+    },
+    {
+      "slug": "zalo",
+      "name": "Zalo (VNG)",
+      "industry": "Messaging & social platform",
+      "primary": "#0068FF",
+      "files": {
+        "tokens_json": "tokens/brands/zalo.json",
+        "tokens_css": "tokens/brands/zalo.css",
+        "tailwind": "tokens/brands/zalo.tailwind.js",
+        "guide": "brands/zalo.md",
+        "example": "examples/zalo.html",
+        "palette_card": "assets/palettes/zalo.png"
+      }
+    },
+    {
+      "slug": "vnpay",
+      "name": "VNPay",
+      "industry": "Payments & QR",
+      "primary": "#005BAA",
+      "files": {
+        "tokens_json": "tokens/brands/vnpay.json",
+        "tokens_css": "tokens/brands/vnpay.css",
+        "tailwind": "tokens/brands/vnpay.tailwind.js",
+        "guide": "brands/vnpay.md",
+        "example": "examples/vnpay.html",
+        "palette_card": "assets/palettes/vnpay.png"
+      }
+    },
+    {
+      "slug": "vietnam-airlines",
+      "name": "Vietnam Airlines",
+      "industry": "Aviation",
+      "primary": "#0066B3",
+      "files": {
+        "tokens_json": "tokens/brands/vietnam-airlines.json",
+        "tokens_css": "tokens/brands/vietnam-airlines.css",
+        "tailwind": "tokens/brands/vietnam-airlines.tailwind.js",
+        "guide": "brands/vietnam-airlines.md",
+        "example": "examples/vietnam-airlines.html",
+        "palette_card": "assets/palettes/vietnam-airlines.png"
+      }
+    },
+    {
+      "slug": "vietjet",
+      "name": "Vietjet Air",
+      "industry": "Aviation (low-cost)",
+      "primary": "#E30613",
+      "files": {
+        "tokens_json": "tokens/brands/vietjet.json",
+        "tokens_css": "tokens/brands/vietjet.css",
+        "tailwind": "tokens/brands/vietjet.tailwind.js",
+        "guide": "brands/vietjet.md",
+        "example": "examples/vietjet.html",
+        "palette_card": "assets/palettes/vietjet.png"
+      }
+    },
+    {
+      "slug": "xanh-sm",
+      "name": "Xanh SM",
+      "industry": "Electric taxi & mobility",
+      "primary": "#00BFA6",
+      "files": {
+        "tokens_json": "tokens/brands/xanh-sm.json",
+        "tokens_css": "tokens/brands/xanh-sm.css",
+        "tailwind": "tokens/brands/xanh-sm.tailwind.js",
+        "guide": "brands/xanh-sm.md",
+        "example": "examples/xanh-sm.html",
+        "palette_card": "assets/palettes/xanh-sm.png"
+      }
+    },
+    {
+      "slug": "be",
+      "name": "be (Be Group)",
+      "industry": "Ride-hailing & delivery",
+      "primary": "#FFC700",
+      "files": {
+        "tokens_json": "tokens/brands/be.json",
+        "tokens_css": "tokens/brands/be.css",
+        "tailwind": "tokens/brands/be.tailwind.js",
+        "guide": "brands/be.md",
+        "example": "examples/be.html",
+        "palette_card": "assets/palettes/be.png"
+      }
+    },
+    {
+      "slug": "tiki",
+      "name": "Tiki",
+      "industry": "E-commerce",
+      "primary": "#1A94FF",
+      "files": {
+        "tokens_json": "tokens/brands/tiki.json",
+        "tokens_css": "tokens/brands/tiki.css",
+        "tailwind": "tokens/brands/tiki.tailwind.js",
+        "guide": "brands/tiki.md",
+        "example": "examples/tiki.html",
+        "palette_card": "assets/palettes/tiki.png"
+      }
+    },
+    {
+      "slug": "the-gioi-di-dong",
+      "name": "Thế Giới Di Động",
+      "industry": "Electronics retail (MWG)",
+      "primary": "#FFD400",
+      "files": {
+        "tokens_json": "tokens/brands/the-gioi-di-dong.json",
+        "tokens_css": "tokens/brands/the-gioi-di-dong.css",
+        "tailwind": "tokens/brands/the-gioi-di-dong.tailwind.js",
+        "guide": "brands/the-gioi-di-dong.md",
+        "example": "examples/the-gioi-di-dong.html",
+        "palette_card": "assets/palettes/the-gioi-di-dong.png"
+      }
+    },
+    {
+      "slug": "bach-hoa-xanh",
+      "name": "Bách Hóa Xanh",
+      "industry": "Grocery retail (MWG)",
+      "primary": "#008848",
+      "files": {
+        "tokens_json": "tokens/brands/bach-hoa-xanh.json",
+        "tokens_css": "tokens/brands/bach-hoa-xanh.css",
+        "tailwind": "tokens/brands/bach-hoa-xanh.tailwind.js",
+        "guide": "brands/bach-hoa-xanh.md",
+        "example": "examples/bach-hoa-xanh.html",
+        "palette_card": "assets/palettes/bach-hoa-xanh.png"
+      }
+    },
+    {
+      "slug": "pnj",
+      "name": "PNJ",
+      "industry": "Jewelry retail",
+      "primary": "#A6093D",
+      "files": {
+        "tokens_json": "tokens/brands/pnj.json",
+        "tokens_css": "tokens/brands/pnj.css",
+        "tailwind": "tokens/brands/pnj.tailwind.js",
+        "guide": "brands/pnj.md",
+        "example": "examples/pnj.html",
+        "palette_card": "assets/palettes/pnj.png"
+      }
+    },
+    {
+      "slug": "hoa-phat",
+      "name": "Hòa Phát",
+      "industry": "Steel & industry",
+      "primary": "#00529B",
+      "files": {
+        "tokens_json": "tokens/brands/hoa-phat.json",
+        "tokens_css": "tokens/brands/hoa-phat.css",
+        "tailwind": "tokens/brands/hoa-phat.tailwind.js",
+        "guide": "brands/hoa-phat.md",
+        "example": "examples/hoa-phat.html",
+        "palette_card": "assets/palettes/hoa-phat.png"
+      }
+    },
+    {
+      "slug": "highlands-coffee",
+      "name": "Highlands Coffee",
+      "industry": "Coffee chain",
+      "primary": "#A6192E",
+      "files": {
+        "tokens_json": "tokens/brands/highlands-coffee.json",
+        "tokens_css": "tokens/brands/highlands-coffee.css",
+        "tailwind": "tokens/brands/highlands-coffee.tailwind.js",
+        "guide": "brands/highlands-coffee.md",
+        "example": "examples/highlands-coffee.html",
+        "palette_card": "assets/palettes/highlands-coffee.png"
+      }
+    },
+    {
+      "slug": "phuc-long",
+      "name": "Phúc Long",
+      "industry": "Tea & coffee chain",
+      "primary": "#00693C",
+      "files": {
+        "tokens_json": "tokens/brands/phuc-long.json",
+        "tokens_css": "tokens/brands/phuc-long.css",
+        "tailwind": "tokens/brands/phuc-long.tailwind.js",
+        "guide": "brands/phuc-long.md",
+        "example": "examples/phuc-long.html",
+        "palette_card": "assets/palettes/phuc-long.png"
+      }
+    },
+    {
+      "slug": "th-true-milk",
+      "name": "TH True Milk",
+      "industry": "Dairy & FMCG",
+      "primary": "#005EB8",
+      "files": {
+        "tokens_json": "tokens/brands/th-true-milk.json",
+        "tokens_css": "tokens/brands/th-true-milk.css",
+        "tailwind": "tokens/brands/th-true-milk.tailwind.js",
+        "guide": "brands/th-true-milk.md",
+        "example": "examples/th-true-milk.html",
+        "palette_card": "assets/palettes/th-true-milk.png"
+      }
+    },
+    {
+      "slug": "bitis",
+      "name": "Biti's",
+      "industry": "Footwear",
+      "primary": "#ED1C24",
+      "files": {
+        "tokens_json": "tokens/brands/bitis.json",
+        "tokens_css": "tokens/brands/bitis.css",
+        "tailwind": "tokens/brands/bitis.tailwind.js",
+        "guide": "brands/bitis.md",
+        "example": "examples/bitis.html",
+        "palette_card": "assets/palettes/bitis.png"
+      }
+    },
+    {
+      "slug": "winmart",
+      "name": "WinMart (Masan)",
+      "industry": "Retail & FMCG",
+      "primary": "#ED1C24",
+      "files": {
+        "tokens_json": "tokens/brands/winmart.json",
+        "tokens_css": "tokens/brands/winmart.css",
+        "tailwind": "tokens/brands/winmart.tailwind.js",
+        "guide": "brands/winmart.md",
+        "example": "examples/winmart.html",
+        "palette_card": "assets/palettes/winmart.png"
+      }
+    }
+  ]
+}

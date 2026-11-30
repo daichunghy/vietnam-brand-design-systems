@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.1.0 - 2026-11-30
+
+- Per-brand token layer: `tokens/brands/<slug>.json` in W3C DTCG format
+  for all 26 brands, with semantic color roles (primary, on-primary,
+  hover and active shades, surface, text, named accents), font stacks
+  from each brand file, a type scale, and spacing, radius and shadow
+  defaults. Every token is labeled documented or derived; derived values
+  (on-primary by WCAG contrast, hover and active shades) are never
+  presented as documented brand facts.
+- Per-brand `tokens/brands/<slug>.css` (link one brand, not all 26) and
+  `tokens/brands/<slug>.tailwind.js` theme files.
+- `tokens/index.json` manifest listing every brand, its primary color and
+  the paths of its guide, token files, example and palette card.
+- One generated token showcase per brand at `examples/<slug>.html`
+  (26 examples, up from 2), each built only from that brand's CSS file.
+- `scripts/validate_tokens.py`: validates the token layer end to end,
+  including a rule that examples may not use hex values outside their
+  brand's token set.
+- SKILL.md rewritten as a step-by-step consumption contract, and
+  `docs/USAGE.md` documents the formats and the labeling rule.
+
 ## 1.0.0 - 2026-11-29
 
 - Initial release: 26 Vietnamese brands with color palettes, typography

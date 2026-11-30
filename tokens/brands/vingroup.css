@@ -1,0 +1,53 @@
+/* Vingroup design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/vingroup.md; derived and repo-default
+   values are marked in tokens/brands/vingroup.json. */
+:root {
+  --vingroup-color-primary: #ED1C24;
+  --vingroup-color-on-primary: #FFFFFF;
+  --vingroup-color-primary-hover: #DA1A21;
+  --vingroup-color-primary-active: #C7181E;
+  --vingroup-color-accent-vingroup-gold: #C9A227;
+  --vingroup-color-accent-dark-gray: #333333;
+  --vingroup-color-accent-white: #FFFFFF;
+  --vingroup-color-surface: #FFFFFF;
+  --vingroup-color-text: #333333;
+  --vingroup-font-family: Montserrat, Inter, "Be Vietnam Pro", sans-serif;
+  --vingroup-font-size-display: 40px;
+  --vingroup-line-height-display: 48px;
+  --vingroup-font-weight-display: 700;
+  --vingroup-font-size-headline: 32px;
+  --vingroup-line-height-headline: 40px;
+  --vingroup-font-weight-headline: 700;
+  --vingroup-font-size-title: 24px;
+  --vingroup-line-height-title: 32px;
+  --vingroup-font-weight-title: 600;
+  --vingroup-font-size-subtitle: 20px;
+  --vingroup-line-height-subtitle: 28px;
+  --vingroup-font-weight-subtitle: 600;
+  --vingroup-font-size-body: 16px;
+  --vingroup-line-height-body: 24px;
+  --vingroup-font-weight-body: 400;
+  --vingroup-font-size-small: 14px;
+  --vingroup-line-height-small: 21px;
+  --vingroup-font-weight-small: 400;
+  --vingroup-font-size-caption: 12px;
+  --vingroup-line-height-caption: 18px;
+  --vingroup-font-weight-caption: 500;
+  --vingroup-space-0: 0px;
+  --vingroup-space-1: 4px;
+  --vingroup-space-2: 8px;
+  --vingroup-space-3: 12px;
+  --vingroup-space-4: 16px;
+  --vingroup-space-5: 24px;
+  --vingroup-space-6: 32px;
+  --vingroup-space-7: 48px;
+  --vingroup-space-8: 64px;
+  --vingroup-radius-none: 0px;
+  --vingroup-radius-sm: 4px;
+  --vingroup-radius-md: 8px;
+  --vingroup-radius-lg: 12px;
+  --vingroup-radius-full: 9999px;
+  --vingroup-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --vingroup-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --vingroup-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

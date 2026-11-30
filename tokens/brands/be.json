@@ -1,0 +1,281 @@
+{
+  "brand": {
+    "$value": "be (Be Group)",
+    "$type": "other",
+    "$description": "Ride-hailing & delivery. Full prose guide: brands/be.md"
+  },
+  "color": {
+    "primary": {
+      "$value": "#FFC700",
+      "$type": "color",
+      "$description": "Documented brand primary from brands/be.md section 2.",
+      "$extensions": {
+        "vn.source": "documented"
+      }
+    },
+    "on-primary": {
+      "$value": "#111111",
+      "$type": "color",
+      "$description": "Derived: text color on primary, picked by WCAG contrast (white 1.56:1 vs near-black 12.07:1 against #FFC700). Not a documented brand value.",
+      "$extensions": {
+        "vn.source": "derived"
+      }
+    },
+    "primary-hover": {
+      "$value": "#EBB700",
+      "$type": "color",
+      "$description": "Derived: primary darkened 8% for hover states. Not a documented brand value.",
+      "$extensions": {
+        "vn.source": "derived"
+      }
+    },
+    "primary-active": {
+      "$value": "#D6A700",
+      "$type": "color",
+      "$description": "Derived: primary darkened 16% for active states. Not a documented brand value.",
+      "$extensions": {
+        "vn.source": "derived"
+      }
+    },
+    "accent": {
+      "be-black": {
+        "$value": "#111111",
+        "$type": "color",
+        "$description": "Documented accent 'be Black' from brands/be.md section 2.",
+        "$extensions": {
+          "vn.source": "documented"
+        }
+      },
+      "white": {
+        "$value": "#FFFFFF",
+        "$type": "color",
+        "$description": "Documented accent 'White' from brands/be.md section 2.",
+        "$extensions": {
+          "vn.source": "documented"
+        }
+      }
+    },
+    "surface": {
+      "$value": "#FFFFFF",
+      "$type": "color",
+      "$description": "Backgrounds, cards, breathing room (role wording from brands/be.md section 2).",
+      "$extensions": {
+        "vn.source": "documented"
+      }
+    },
+    "text": {
+      "$value": "#333333",
+      "$type": "color",
+      "$description": "Default text color for this brand layer in this repo.",
+      "$extensions": {
+        "vn.source": "derived"
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "$value": [
+        "Red Hat Display",
+        "Manrope",
+        "Poppins"
+      ],
+      "$type": "fontFamily",
+      "$description": "Open alternatives named in brands/be.md section 3, in that file's order. All listed families support Vietnamese diacritics or are paired with Be Vietnam Pro in the CSS fallback chain.",
+      "$extensions": {
+        "vn.source": "documented"
+      }
+    },
+    "scale": {
+      "display": {
+        "fontSize": {
+          "$value": "40px",
+          "$type": "dimension"
+        },
+        "lineHeight": {
+          "$value": "50px",
+          "$type": "dimension"
+        },
+        "fontWeight": {
+          "$value": 700,
+          "$type": "fontWeight"
+        }
+      },
+      "headline": {
+        "fontSize": {
+          "$value": "32px",
+          "$type": "dimension"
+        },
+        "lineHeight": {
+          "$value": "40px",
+          "$type": "dimension"
+        },
+        "fontWeight": {
+          "$value": 700,
+          "$type": "fontWeight"
+        }
+      },
+      "title": {
+        "fontSize": {
+          "$value": "24px",
+          "$type": "dimension"
+        },
+        "lineHeight": {
+          "$value": "32px",
+          "$type": "dimension"
+        },
+        "fontWeight": {
+          "$value": 600,
+          "$type": "fontWeight"
+        }
+      },
+      "subtitle": {
+        "fontSize": {
+          "$value": "20px",
+          "$type": "dimension"
+        },
+        "lineHeight": {
+          "$value": "28px",
+          "$type": "dimension"
+        },
+        "fontWeight": {
+          "$value": 600,
+          "$type": "fontWeight"
+        }
+      },
+      "body": {
+        "fontSize": {
+          "$value": "14px",
+          "$type": "dimension"
+        },
+        "lineHeight": {
+          "$value": "21px",
+          "$type": "dimension"
+        },
+        "fontWeight": {
+          "$value": 400,
+          "$type": "fontWeight"
+        }
+      },
+      "small": {
+        "fontSize": {
+          "$value": "14px",
+          "$type": "dimension"
+        },
+        "lineHeight": {
+          "$value": "21px",
+          "$type": "dimension"
+        },
+        "fontWeight": {
+          "$value": 400,
+          "$type": "fontWeight"
+        }
+      },
+      "caption": {
+        "fontSize": {
+          "$value": "12px",
+          "$type": "dimension"
+        },
+        "lineHeight": {
+          "$value": "18px",
+          "$type": "dimension"
+        },
+        "fontWeight": {
+          "$value": 700,
+          "$type": "fontWeight"
+        }
+      }
+    },
+    "$description": "Type scale source: observed on the brand's public website, see brands/be.md section 3."
+  },
+  "spacing": {
+    "0": {
+      "$value": "0px",
+      "$type": "dimension",
+      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+    },
+    "1": {
+      "$value": "4px",
+      "$type": "dimension",
+      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+    },
+    "2": {
+      "$value": "8px",
+      "$type": "dimension",
+      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+    },
+    "3": {
+      "$value": "12px",
+      "$type": "dimension",
+      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+    },
+    "4": {
+      "$value": "16px",
+      "$type": "dimension",
+      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+    },
+    "5": {
+      "$value": "24px",
+      "$type": "dimension",
+      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+    },
+    "6": {
+      "$value": "32px",
+      "$type": "dimension",
+      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+    },
+    "7": {
+      "$value": "48px",
+      "$type": "dimension",
+      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+    },
+    "8": {
+      "$value": "64px",
+      "$type": "dimension",
+      "$description": "Repo default 4pt spacing scale (not a documented brand value)."
+    }
+  },
+  "radius": {
+    "none": {
+      "$value": "0px",
+      "$type": "dimension",
+      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/be.md section 5 where documented)."
+    },
+    "sm": {
+      "$value": "4px",
+      "$type": "dimension",
+      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/be.md section 5 where documented)."
+    },
+    "md": {
+      "$value": "8px",
+      "$type": "dimension",
+      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/be.md section 5 where documented)."
+    },
+    "lg": {
+      "$value": "12px",
+      "$type": "dimension",
+      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/be.md section 5 where documented)."
+    },
+    "full": {
+      "$value": "9999px",
+      "$type": "dimension",
+      "$description": "Repo default radius scale, 'default' profile (corner character follows brands/be.md section 5 where documented)."
+    }
+  },
+  "shadow": {
+    "sm": {
+      "$value": "0 1px 2px rgba(0,0,0,0.08)",
+      "$type": "shadow",
+      "$description": "Repo default shadow (not a documented brand value)."
+    },
+    "md": {
+      "$value": "0 4px 16px rgba(0,0,0,0.12)",
+      "$type": "shadow",
+      "$description": "Repo default shadow (not a documented brand value)."
+    },
+    "lg": {
+      "$value": "0 12px 40px rgba(0,0,0,0.18)",
+      "$type": "shadow",
+      "$description": "Repo default shadow (not a documented brand value)."
+    }
+  }
+}

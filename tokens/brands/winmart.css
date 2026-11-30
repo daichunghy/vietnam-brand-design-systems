@@ -1,0 +1,53 @@
+/* WinMart (Masan) design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/winmart.md; derived and repo-default
+   values are marked in tokens/brands/winmart.json. */
+:root {
+  --winmart-color-primary: #ED1C24;
+  --winmart-color-on-primary: #FFFFFF;
+  --winmart-color-primary-hover: #DA1A21;
+  --winmart-color-primary-active: #C7181E;
+  --winmart-color-accent-winmart-green: #008848;
+  --winmart-color-accent-white: #FFFFFF;
+  --winmart-color-accent-dark-gray: #333333;
+  --winmart-color-surface: #FFFFFF;
+  --winmart-color-text: #333333;
+  --winmart-font-family: "Nunito Sans", Montserrat, "Be Vietnam Pro", sans-serif;
+  --winmart-font-size-display: 40px;
+  --winmart-line-height-display: 48px;
+  --winmart-font-weight-display: 700;
+  --winmart-font-size-headline: 32px;
+  --winmart-line-height-headline: 40px;
+  --winmart-font-weight-headline: 700;
+  --winmart-font-size-title: 24px;
+  --winmart-line-height-title: 32px;
+  --winmart-font-weight-title: 600;
+  --winmart-font-size-subtitle: 20px;
+  --winmart-line-height-subtitle: 28px;
+  --winmart-font-weight-subtitle: 600;
+  --winmart-font-size-body: 16px;
+  --winmart-line-height-body: 24px;
+  --winmart-font-weight-body: 400;
+  --winmart-font-size-small: 14px;
+  --winmart-line-height-small: 21px;
+  --winmart-font-weight-small: 400;
+  --winmart-font-size-caption: 12px;
+  --winmart-line-height-caption: 18px;
+  --winmart-font-weight-caption: 500;
+  --winmart-space-0: 0px;
+  --winmart-space-1: 4px;
+  --winmart-space-2: 8px;
+  --winmart-space-3: 12px;
+  --winmart-space-4: 16px;
+  --winmart-space-5: 24px;
+  --winmart-space-6: 32px;
+  --winmart-space-7: 48px;
+  --winmart-space-8: 64px;
+  --winmart-radius-none: 0px;
+  --winmart-radius-sm: 4px;
+  --winmart-radius-md: 8px;
+  --winmart-radius-lg: 12px;
+  --winmart-radius-full: 9999px;
+  --winmart-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --winmart-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --winmart-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

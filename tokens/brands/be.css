@@ -1,0 +1,52 @@
+/* be (Be Group) design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/be.md; derived and repo-default
+   values are marked in tokens/brands/be.json. */
+:root {
+  --be-color-primary: #FFC700;
+  --be-color-on-primary: #111111;
+  --be-color-primary-hover: #EBB700;
+  --be-color-primary-active: #D6A700;
+  --be-color-accent-be-black: #111111;
+  --be-color-accent-white: #FFFFFF;
+  --be-color-surface: #FFFFFF;
+  --be-color-text: #333333;
+  --be-font-family: "Red Hat Display", Manrope, Poppins, sans-serif;
+  --be-font-size-display: 40px;
+  --be-line-height-display: 50px;
+  --be-font-weight-display: 700;
+  --be-font-size-headline: 32px;
+  --be-line-height-headline: 40px;
+  --be-font-weight-headline: 700;
+  --be-font-size-title: 24px;
+  --be-line-height-title: 32px;
+  --be-font-weight-title: 600;
+  --be-font-size-subtitle: 20px;
+  --be-line-height-subtitle: 28px;
+  --be-font-weight-subtitle: 600;
+  --be-font-size-body: 14px;
+  --be-line-height-body: 21px;
+  --be-font-weight-body: 400;
+  --be-font-size-small: 14px;
+  --be-line-height-small: 21px;
+  --be-font-weight-small: 400;
+  --be-font-size-caption: 12px;
+  --be-line-height-caption: 18px;
+  --be-font-weight-caption: 700;
+  --be-space-0: 0px;
+  --be-space-1: 4px;
+  --be-space-2: 8px;
+  --be-space-3: 12px;
+  --be-space-4: 16px;
+  --be-space-5: 24px;
+  --be-space-6: 32px;
+  --be-space-7: 48px;
+  --be-space-8: 64px;
+  --be-radius-none: 0px;
+  --be-radius-sm: 4px;
+  --be-radius-md: 8px;
+  --be-radius-lg: 12px;
+  --be-radius-full: 9999px;
+  --be-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --be-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --be-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

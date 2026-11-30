@@ -1,0 +1,53 @@
+/* Zalo (VNG) design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/zalo.md; derived and repo-default
+   values are marked in tokens/brands/zalo.json. */
+:root {
+  --zalo-color-primary: #0068FF;
+  --zalo-color-on-primary: #FFFFFF;
+  --zalo-color-primary-hover: #0060EB;
+  --zalo-color-primary-active: #0057D6;
+  --zalo-color-accent-light-blue: #00A0E3;
+  --zalo-color-accent-dark-gray: #333333;
+  --zalo-color-accent-white: #FFFFFF;
+  --zalo-color-surface: #FFFFFF;
+  --zalo-color-text: #333333;
+  --zalo-font-family: Inter, Montserrat, "Be Vietnam Pro", sans-serif;
+  --zalo-font-size-display: 40px;
+  --zalo-line-height-display: 48px;
+  --zalo-font-weight-display: 700;
+  --zalo-font-size-headline: 32px;
+  --zalo-line-height-headline: 40px;
+  --zalo-font-weight-headline: 700;
+  --zalo-font-size-title: 24px;
+  --zalo-line-height-title: 32px;
+  --zalo-font-weight-title: 600;
+  --zalo-font-size-subtitle: 20px;
+  --zalo-line-height-subtitle: 28px;
+  --zalo-font-weight-subtitle: 600;
+  --zalo-font-size-body: 16px;
+  --zalo-line-height-body: 24px;
+  --zalo-font-weight-body: 400;
+  --zalo-font-size-small: 14px;
+  --zalo-line-height-small: 21px;
+  --zalo-font-weight-small: 400;
+  --zalo-font-size-caption: 12px;
+  --zalo-line-height-caption: 18px;
+  --zalo-font-weight-caption: 500;
+  --zalo-space-0: 0px;
+  --zalo-space-1: 4px;
+  --zalo-space-2: 8px;
+  --zalo-space-3: 12px;
+  --zalo-space-4: 16px;
+  --zalo-space-5: 24px;
+  --zalo-space-6: 32px;
+  --zalo-space-7: 48px;
+  --zalo-space-8: 64px;
+  --zalo-radius-none: 0px;
+  --zalo-radius-sm: 4px;
+  --zalo-radius-md: 8px;
+  --zalo-radius-lg: 12px;
+  --zalo-radius-full: 9999px;
+  --zalo-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --zalo-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --zalo-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

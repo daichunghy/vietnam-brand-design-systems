@@ -1,0 +1,53 @@
+/* MB Bank design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/mbbank.md; derived and repo-default
+   values are marked in tokens/brands/mbbank.json. */
+:root {
+  --mbbank-color-primary: #0033A0;
+  --mbbank-color-on-primary: #FFFFFF;
+  --mbbank-color-primary-hover: #002F93;
+  --mbbank-color-primary-active: #002B86;
+  --mbbank-color-accent-gold-accent: #FFD700;
+  --mbbank-color-accent-dark-gray: #333333;
+  --mbbank-color-accent-white: #FFFFFF;
+  --mbbank-color-surface: #FFFFFF;
+  --mbbank-color-text: #333333;
+  --mbbank-font-family: Inter, Montserrat, "Be Vietnam Pro", sans-serif;
+  --mbbank-font-size-display: 40px;
+  --mbbank-line-height-display: 48px;
+  --mbbank-font-weight-display: 700;
+  --mbbank-font-size-headline: 32px;
+  --mbbank-line-height-headline: 40px;
+  --mbbank-font-weight-headline: 700;
+  --mbbank-font-size-title: 24px;
+  --mbbank-line-height-title: 32px;
+  --mbbank-font-weight-title: 600;
+  --mbbank-font-size-subtitle: 20px;
+  --mbbank-line-height-subtitle: 28px;
+  --mbbank-font-weight-subtitle: 600;
+  --mbbank-font-size-body: 16px;
+  --mbbank-line-height-body: 24px;
+  --mbbank-font-weight-body: 400;
+  --mbbank-font-size-small: 14px;
+  --mbbank-line-height-small: 21px;
+  --mbbank-font-weight-small: 400;
+  --mbbank-font-size-caption: 12px;
+  --mbbank-line-height-caption: 18px;
+  --mbbank-font-weight-caption: 500;
+  --mbbank-space-0: 0px;
+  --mbbank-space-1: 4px;
+  --mbbank-space-2: 8px;
+  --mbbank-space-3: 12px;
+  --mbbank-space-4: 16px;
+  --mbbank-space-5: 24px;
+  --mbbank-space-6: 32px;
+  --mbbank-space-7: 48px;
+  --mbbank-space-8: 64px;
+  --mbbank-radius-none: 0px;
+  --mbbank-radius-sm: 4px;
+  --mbbank-radius-md: 8px;
+  --mbbank-radius-lg: 12px;
+  --mbbank-radius-full: 9999px;
+  --mbbank-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --mbbank-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --mbbank-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

@@ -1,0 +1,53 @@
+/* Vietcombank design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/vietcombank.md; derived and repo-default
+   values are marked in tokens/brands/vietcombank.json. */
+:root {
+  --vietcombank-color-primary: #00703C;
+  --vietcombank-color-on-primary: #FFFFFF;
+  --vietcombank-color-primary-hover: #006737;
+  --vietcombank-color-primary-active: #005E32;
+  --vietcombank-color-accent-gold-accent: #FFD700;
+  --vietcombank-color-accent-dark-gray: #333333;
+  --vietcombank-color-accent-white: #FFFFFF;
+  --vietcombank-color-surface: #FFFFFF;
+  --vietcombank-color-text: #333333;
+  --vietcombank-font-family: Inter, Montserrat, "Be Vietnam Pro", sans-serif;
+  --vietcombank-font-size-display: 40px;
+  --vietcombank-line-height-display: 48px;
+  --vietcombank-font-weight-display: 700;
+  --vietcombank-font-size-headline: 32px;
+  --vietcombank-line-height-headline: 40px;
+  --vietcombank-font-weight-headline: 700;
+  --vietcombank-font-size-title: 24px;
+  --vietcombank-line-height-title: 32px;
+  --vietcombank-font-weight-title: 600;
+  --vietcombank-font-size-subtitle: 20px;
+  --vietcombank-line-height-subtitle: 28px;
+  --vietcombank-font-weight-subtitle: 600;
+  --vietcombank-font-size-body: 16px;
+  --vietcombank-line-height-body: 24px;
+  --vietcombank-font-weight-body: 400;
+  --vietcombank-font-size-small: 14px;
+  --vietcombank-line-height-small: 21px;
+  --vietcombank-font-weight-small: 400;
+  --vietcombank-font-size-caption: 12px;
+  --vietcombank-line-height-caption: 18px;
+  --vietcombank-font-weight-caption: 500;
+  --vietcombank-space-0: 0px;
+  --vietcombank-space-1: 4px;
+  --vietcombank-space-2: 8px;
+  --vietcombank-space-3: 12px;
+  --vietcombank-space-4: 16px;
+  --vietcombank-space-5: 24px;
+  --vietcombank-space-6: 32px;
+  --vietcombank-space-7: 48px;
+  --vietcombank-space-8: 64px;
+  --vietcombank-radius-none: 0px;
+  --vietcombank-radius-sm: 4px;
+  --vietcombank-radius-md: 8px;
+  --vietcombank-radius-lg: 12px;
+  --vietcombank-radius-full: 9999px;
+  --vietcombank-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --vietcombank-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --vietcombank-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

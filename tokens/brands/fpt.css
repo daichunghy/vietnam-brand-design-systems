@@ -1,0 +1,54 @@
+/* FPT design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/fpt.md; derived and repo-default
+   values are marked in tokens/brands/fpt.json. */
+:root {
+  --fpt-color-primary: #F37021;
+  --fpt-color-on-primary: #111111;
+  --fpt-color-primary-hover: #E0671E;
+  --fpt-color-primary-active: #CC5E1C;
+  --fpt-color-accent-fpt-blue: #00A0E3;
+  --fpt-color-accent-fpt-yellow: #FFDD00;
+  --fpt-color-accent-dark-gray: #333333;
+  --fpt-color-accent-white-neutrals: #FFFFFF;
+  --fpt-color-surface: #FFFFFF;
+  --fpt-color-text: #333333;
+  --fpt-font-family: Inter, Roboto, "Be Vietnam Pro", sans-serif;
+  --fpt-font-size-display: 40px;
+  --fpt-line-height-display: 48px;
+  --fpt-font-weight-display: 700;
+  --fpt-font-size-headline: 32px;
+  --fpt-line-height-headline: 40px;
+  --fpt-font-weight-headline: 700;
+  --fpt-font-size-title: 24px;
+  --fpt-line-height-title: 32px;
+  --fpt-font-weight-title: 600;
+  --fpt-font-size-subtitle: 20px;
+  --fpt-line-height-subtitle: 28px;
+  --fpt-font-weight-subtitle: 600;
+  --fpt-font-size-body: 16px;
+  --fpt-line-height-body: 24px;
+  --fpt-font-weight-body: 400;
+  --fpt-font-size-small: 14px;
+  --fpt-line-height-small: 21px;
+  --fpt-font-weight-small: 400;
+  --fpt-font-size-caption: 12px;
+  --fpt-line-height-caption: 18px;
+  --fpt-font-weight-caption: 500;
+  --fpt-space-0: 0px;
+  --fpt-space-1: 4px;
+  --fpt-space-2: 8px;
+  --fpt-space-3: 12px;
+  --fpt-space-4: 16px;
+  --fpt-space-5: 24px;
+  --fpt-space-6: 32px;
+  --fpt-space-7: 48px;
+  --fpt-space-8: 64px;
+  --fpt-radius-none: 0px;
+  --fpt-radius-sm: 4px;
+  --fpt-radius-md: 8px;
+  --fpt-radius-lg: 12px;
+  --fpt-radius-full: 9999px;
+  --fpt-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --fpt-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --fpt-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

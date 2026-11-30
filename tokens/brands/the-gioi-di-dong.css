@@ -1,0 +1,52 @@
+/* Thế Giới Di Động design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/the-gioi-di-dong.md; derived and repo-default
+   values are marked in tokens/brands/the-gioi-di-dong.json. */
+:root {
+  --the-gioi-di-dong-color-primary: #FFD400;
+  --the-gioi-di-dong-color-on-primary: #111111;
+  --the-gioi-di-dong-color-primary-hover: #EBC300;
+  --the-gioi-di-dong-color-primary-active: #D6B200;
+  --the-gioi-di-dong-color-accent-tgdd-black: #111111;
+  --the-gioi-di-dong-color-accent-white: #FFFFFF;
+  --the-gioi-di-dong-color-surface: #FFFFFF;
+  --the-gioi-di-dong-color-text: #333333;
+  --the-gioi-di-dong-font-family: "Be Vietnam Pro", Roboto, Montserrat, sans-serif;
+  --the-gioi-di-dong-font-size-display: 40px;
+  --the-gioi-di-dong-line-height-display: 48px;
+  --the-gioi-di-dong-font-weight-display: 700;
+  --the-gioi-di-dong-font-size-headline: 32px;
+  --the-gioi-di-dong-line-height-headline: 40px;
+  --the-gioi-di-dong-font-weight-headline: 700;
+  --the-gioi-di-dong-font-size-title: 24px;
+  --the-gioi-di-dong-line-height-title: 32px;
+  --the-gioi-di-dong-font-weight-title: 600;
+  --the-gioi-di-dong-font-size-subtitle: 20px;
+  --the-gioi-di-dong-line-height-subtitle: 28px;
+  --the-gioi-di-dong-font-weight-subtitle: 600;
+  --the-gioi-di-dong-font-size-body: 16px;
+  --the-gioi-di-dong-line-height-body: 24px;
+  --the-gioi-di-dong-font-weight-body: 400;
+  --the-gioi-di-dong-font-size-small: 14px;
+  --the-gioi-di-dong-line-height-small: 21px;
+  --the-gioi-di-dong-font-weight-small: 400;
+  --the-gioi-di-dong-font-size-caption: 12px;
+  --the-gioi-di-dong-line-height-caption: 18px;
+  --the-gioi-di-dong-font-weight-caption: 500;
+  --the-gioi-di-dong-space-0: 0px;
+  --the-gioi-di-dong-space-1: 4px;
+  --the-gioi-di-dong-space-2: 8px;
+  --the-gioi-di-dong-space-3: 12px;
+  --the-gioi-di-dong-space-4: 16px;
+  --the-gioi-di-dong-space-5: 24px;
+  --the-gioi-di-dong-space-6: 32px;
+  --the-gioi-di-dong-space-7: 48px;
+  --the-gioi-di-dong-space-8: 64px;
+  --the-gioi-di-dong-radius-none: 0px;
+  --the-gioi-di-dong-radius-sm: 4px;
+  --the-gioi-di-dong-radius-md: 8px;
+  --the-gioi-di-dong-radius-lg: 12px;
+  --the-gioi-di-dong-radius-full: 9999px;
+  --the-gioi-di-dong-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --the-gioi-di-dong-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --the-gioi-di-dong-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

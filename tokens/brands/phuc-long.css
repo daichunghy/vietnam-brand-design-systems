@@ -1,0 +1,55 @@
+/* Phúc Long design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/phuc-long.md; derived and repo-default
+   values are marked in tokens/brands/phuc-long.json. */
+:root {
+  --phuc-long-color-primary: #00693C;
+  --phuc-long-color-on-primary: #FFFFFF;
+  --phuc-long-color-primary-hover: #006137;
+  --phuc-long-color-primary-active: #005832;
+  --phuc-long-color-accent-tea-gold: #C9A227;
+  --phuc-long-color-accent-cream: #F5EFE6;
+  --phuc-long-color-accent-white: #FFFFFF;
+  --phuc-long-color-surface: #FFFFFF;
+  --phuc-long-color-text: #333333;
+  --phuc-long-color-surface-warm: #F5EFE6;
+  --phuc-long-font-family: Montserrat, sans-serif;
+  --phuc-long-font-family-display: "Space Grotesk", Montserrat, sans-serif;
+  --phuc-long-font-size-display: 40px;
+  --phuc-long-line-height-display: 48px;
+  --phuc-long-font-weight-display: 700;
+  --phuc-long-font-size-headline: 32px;
+  --phuc-long-line-height-headline: 40px;
+  --phuc-long-font-weight-headline: 700;
+  --phuc-long-font-size-title: 24px;
+  --phuc-long-line-height-title: 32px;
+  --phuc-long-font-weight-title: 600;
+  --phuc-long-font-size-subtitle: 20px;
+  --phuc-long-line-height-subtitle: 28px;
+  --phuc-long-font-weight-subtitle: 600;
+  --phuc-long-font-size-body: 16px;
+  --phuc-long-line-height-body: 24px;
+  --phuc-long-font-weight-body: 400;
+  --phuc-long-font-size-small: 14px;
+  --phuc-long-line-height-small: 21px;
+  --phuc-long-font-weight-small: 400;
+  --phuc-long-font-size-caption: 12px;
+  --phuc-long-line-height-caption: 18px;
+  --phuc-long-font-weight-caption: 500;
+  --phuc-long-space-0: 0px;
+  --phuc-long-space-1: 4px;
+  --phuc-long-space-2: 8px;
+  --phuc-long-space-3: 12px;
+  --phuc-long-space-4: 16px;
+  --phuc-long-space-5: 24px;
+  --phuc-long-space-6: 32px;
+  --phuc-long-space-7: 48px;
+  --phuc-long-space-8: 64px;
+  --phuc-long-radius-none: 0px;
+  --phuc-long-radius-sm: 4px;
+  --phuc-long-radius-md: 8px;
+  --phuc-long-radius-lg: 12px;
+  --phuc-long-radius-full: 9999px;
+  --phuc-long-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --phuc-long-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --phuc-long-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

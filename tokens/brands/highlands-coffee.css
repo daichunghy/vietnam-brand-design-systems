@@ -1,0 +1,55 @@
+/* Highlands Coffee design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/highlands-coffee.md; derived and repo-default
+   values are marked in tokens/brands/highlands-coffee.json. */
+:root {
+  --highlands-coffee-color-primary: #A6192E;
+  --highlands-coffee-color-on-primary: #FFFFFF;
+  --highlands-coffee-color-primary-hover: #99172A;
+  --highlands-coffee-color-primary-active: #8B1527;
+  --highlands-coffee-color-accent-highlands-brown: #5C2E1F;
+  --highlands-coffee-color-accent-cream: #F5EFE6;
+  --highlands-coffee-color-accent-white: #FFFFFF;
+  --highlands-coffee-color-surface: #FFFFFF;
+  --highlands-coffee-color-text: #333333;
+  --highlands-coffee-color-surface-warm: #F5EFE6;
+  --highlands-coffee-font-family: Montserrat, "Be Vietnam Pro", sans-serif;
+  --highlands-coffee-font-family-display: "Roboto Slab", Montserrat, "Be Vietnam Pro", sans-serif;
+  --highlands-coffee-font-size-display: 40px;
+  --highlands-coffee-line-height-display: 48px;
+  --highlands-coffee-font-weight-display: 700;
+  --highlands-coffee-font-size-headline: 32px;
+  --highlands-coffee-line-height-headline: 40px;
+  --highlands-coffee-font-weight-headline: 700;
+  --highlands-coffee-font-size-title: 24px;
+  --highlands-coffee-line-height-title: 32px;
+  --highlands-coffee-font-weight-title: 600;
+  --highlands-coffee-font-size-subtitle: 20px;
+  --highlands-coffee-line-height-subtitle: 28px;
+  --highlands-coffee-font-weight-subtitle: 600;
+  --highlands-coffee-font-size-body: 16px;
+  --highlands-coffee-line-height-body: 24px;
+  --highlands-coffee-font-weight-body: 400;
+  --highlands-coffee-font-size-small: 14px;
+  --highlands-coffee-line-height-small: 21px;
+  --highlands-coffee-font-weight-small: 400;
+  --highlands-coffee-font-size-caption: 12px;
+  --highlands-coffee-line-height-caption: 18px;
+  --highlands-coffee-font-weight-caption: 500;
+  --highlands-coffee-space-0: 0px;
+  --highlands-coffee-space-1: 4px;
+  --highlands-coffee-space-2: 8px;
+  --highlands-coffee-space-3: 12px;
+  --highlands-coffee-space-4: 16px;
+  --highlands-coffee-space-5: 24px;
+  --highlands-coffee-space-6: 32px;
+  --highlands-coffee-space-7: 48px;
+  --highlands-coffee-space-8: 64px;
+  --highlands-coffee-radius-none: 0px;
+  --highlands-coffee-radius-sm: 4px;
+  --highlands-coffee-radius-md: 8px;
+  --highlands-coffee-radius-lg: 12px;
+  --highlands-coffee-radius-full: 9999px;
+  --highlands-coffee-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --highlands-coffee-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --highlands-coffee-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

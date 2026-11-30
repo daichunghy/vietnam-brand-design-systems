@@ -1,0 +1,53 @@
+/* VNPay design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/vnpay.md; derived and repo-default
+   values are marked in tokens/brands/vnpay.json. */
+:root {
+  --vnpay-color-primary: #005BAA;
+  --vnpay-color-on-primary: #FFFFFF;
+  --vnpay-color-primary-hover: #00549C;
+  --vnpay-color-primary-active: #004C8F;
+  --vnpay-color-accent-vnpay-red: #ED1C24;
+  --vnpay-color-accent-gold-accent: #FFD700;
+  --vnpay-color-accent-white: #FFFFFF;
+  --vnpay-color-surface: #FFFFFF;
+  --vnpay-color-text: #333333;
+  --vnpay-font-family: Inter, Montserrat, "Be Vietnam Pro", sans-serif;
+  --vnpay-font-size-display: 40px;
+  --vnpay-line-height-display: 48px;
+  --vnpay-font-weight-display: 700;
+  --vnpay-font-size-headline: 32px;
+  --vnpay-line-height-headline: 40px;
+  --vnpay-font-weight-headline: 700;
+  --vnpay-font-size-title: 24px;
+  --vnpay-line-height-title: 32px;
+  --vnpay-font-weight-title: 600;
+  --vnpay-font-size-subtitle: 20px;
+  --vnpay-line-height-subtitle: 28px;
+  --vnpay-font-weight-subtitle: 600;
+  --vnpay-font-size-body: 16px;
+  --vnpay-line-height-body: 24px;
+  --vnpay-font-weight-body: 400;
+  --vnpay-font-size-small: 14px;
+  --vnpay-line-height-small: 21px;
+  --vnpay-font-weight-small: 400;
+  --vnpay-font-size-caption: 12px;
+  --vnpay-line-height-caption: 18px;
+  --vnpay-font-weight-caption: 500;
+  --vnpay-space-0: 0px;
+  --vnpay-space-1: 4px;
+  --vnpay-space-2: 8px;
+  --vnpay-space-3: 12px;
+  --vnpay-space-4: 16px;
+  --vnpay-space-5: 24px;
+  --vnpay-space-6: 32px;
+  --vnpay-space-7: 48px;
+  --vnpay-space-8: 64px;
+  --vnpay-radius-none: 0px;
+  --vnpay-radius-sm: 4px;
+  --vnpay-radius-md: 8px;
+  --vnpay-radius-lg: 12px;
+  --vnpay-radius-full: 9999px;
+  --vnpay-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --vnpay-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --vnpay-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

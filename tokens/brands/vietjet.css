@@ -1,0 +1,53 @@
+/* Vietjet Air design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/vietjet.md; derived and repo-default
+   values are marked in tokens/brands/vietjet.json. */
+:root {
+  --vietjet-color-primary: #E30613;
+  --vietjet-color-on-primary: #FFFFFF;
+  --vietjet-color-primary-hover: #D10611;
+  --vietjet-color-primary-active: #BF0510;
+  --vietjet-color-accent-vietjet-yellow: #FFC20E;
+  --vietjet-color-accent-white: #FFFFFF;
+  --vietjet-color-accent-dark-gray: #333333;
+  --vietjet-color-surface: #FFFFFF;
+  --vietjet-color-text: #333333;
+  --vietjet-font-family: "Source Sans 3", "Open Sans", sans-serif;
+  --vietjet-font-size-display: 40px;
+  --vietjet-line-height-display: 48px;
+  --vietjet-font-weight-display: 700;
+  --vietjet-font-size-headline: 32px;
+  --vietjet-line-height-headline: 40px;
+  --vietjet-font-weight-headline: 700;
+  --vietjet-font-size-title: 24px;
+  --vietjet-line-height-title: 32px;
+  --vietjet-font-weight-title: 600;
+  --vietjet-font-size-subtitle: 20px;
+  --vietjet-line-height-subtitle: 28px;
+  --vietjet-font-weight-subtitle: 600;
+  --vietjet-font-size-body: 16px;
+  --vietjet-line-height-body: 24px;
+  --vietjet-font-weight-body: 400;
+  --vietjet-font-size-small: 14px;
+  --vietjet-line-height-small: 21px;
+  --vietjet-font-weight-small: 400;
+  --vietjet-font-size-caption: 12px;
+  --vietjet-line-height-caption: 18px;
+  --vietjet-font-weight-caption: 500;
+  --vietjet-space-0: 0px;
+  --vietjet-space-1: 4px;
+  --vietjet-space-2: 8px;
+  --vietjet-space-3: 12px;
+  --vietjet-space-4: 16px;
+  --vietjet-space-5: 24px;
+  --vietjet-space-6: 32px;
+  --vietjet-space-7: 48px;
+  --vietjet-space-8: 64px;
+  --vietjet-radius-none: 0px;
+  --vietjet-radius-sm: 4px;
+  --vietjet-radius-md: 8px;
+  --vietjet-radius-lg: 12px;
+  --vietjet-radius-full: 9999px;
+  --vietjet-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --vietjet-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --vietjet-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

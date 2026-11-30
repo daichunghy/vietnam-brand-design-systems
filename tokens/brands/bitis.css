@@ -1,0 +1,53 @@
+/* Biti's design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/bitis.md; derived and repo-default
+   values are marked in tokens/brands/bitis.json. */
+:root {
+  --bitis-color-primary: #ED1C24;
+  --bitis-color-on-primary: #FFFFFF;
+  --bitis-color-primary-hover: #DA1A21;
+  --bitis-color-primary-active: #C7181E;
+  --bitis-color-accent-hunter-orange: #FF4F00;
+  --bitis-color-accent-white: #FFFFFF;
+  --bitis-color-accent-dark-gray: #333333;
+  --bitis-color-surface: #FFFFFF;
+  --bitis-color-text: #333333;
+  --bitis-font-family: Manrope, Montserrat, sans-serif;
+  --bitis-font-size-display: 40px;
+  --bitis-line-height-display: 48px;
+  --bitis-font-weight-display: 700;
+  --bitis-font-size-headline: 32px;
+  --bitis-line-height-headline: 40px;
+  --bitis-font-weight-headline: 700;
+  --bitis-font-size-title: 24px;
+  --bitis-line-height-title: 32px;
+  --bitis-font-weight-title: 600;
+  --bitis-font-size-subtitle: 20px;
+  --bitis-line-height-subtitle: 28px;
+  --bitis-font-weight-subtitle: 600;
+  --bitis-font-size-body: 16px;
+  --bitis-line-height-body: 24px;
+  --bitis-font-weight-body: 400;
+  --bitis-font-size-small: 14px;
+  --bitis-line-height-small: 21px;
+  --bitis-font-weight-small: 400;
+  --bitis-font-size-caption: 12px;
+  --bitis-line-height-caption: 18px;
+  --bitis-font-weight-caption: 500;
+  --bitis-space-0: 0px;
+  --bitis-space-1: 4px;
+  --bitis-space-2: 8px;
+  --bitis-space-3: 12px;
+  --bitis-space-4: 16px;
+  --bitis-space-5: 24px;
+  --bitis-space-6: 32px;
+  --bitis-space-7: 48px;
+  --bitis-space-8: 64px;
+  --bitis-radius-none: 0px;
+  --bitis-radius-sm: 4px;
+  --bitis-radius-md: 8px;
+  --bitis-radius-lg: 12px;
+  --bitis-radius-full: 9999px;
+  --bitis-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --bitis-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --bitis-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

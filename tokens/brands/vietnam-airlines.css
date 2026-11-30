@@ -1,0 +1,53 @@
+/* Vietnam Airlines design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/vietnam-airlines.md; derived and repo-default
+   values are marked in tokens/brands/vietnam-airlines.json. */
+:root {
+  --vietnam-airlines-color-primary: #0066B3;
+  --vietnam-airlines-color-on-primary: #FFFFFF;
+  --vietnam-airlines-color-primary-hover: #005EA5;
+  --vietnam-airlines-color-primary-active: #005696;
+  --vietnam-airlines-color-accent-lotus-gold: #C9A227;
+  --vietnam-airlines-color-accent-dark-gray: #333333;
+  --vietnam-airlines-color-accent-white: #FFFFFF;
+  --vietnam-airlines-color-surface: #FFFFFF;
+  --vietnam-airlines-color-text: #333333;
+  --vietnam-airlines-font-family: Inter, Montserrat, "Be Vietnam Pro", sans-serif;
+  --vietnam-airlines-font-size-display: 40px;
+  --vietnam-airlines-line-height-display: 48px;
+  --vietnam-airlines-font-weight-display: 700;
+  --vietnam-airlines-font-size-headline: 32px;
+  --vietnam-airlines-line-height-headline: 40px;
+  --vietnam-airlines-font-weight-headline: 700;
+  --vietnam-airlines-font-size-title: 24px;
+  --vietnam-airlines-line-height-title: 32px;
+  --vietnam-airlines-font-weight-title: 600;
+  --vietnam-airlines-font-size-subtitle: 20px;
+  --vietnam-airlines-line-height-subtitle: 28px;
+  --vietnam-airlines-font-weight-subtitle: 600;
+  --vietnam-airlines-font-size-body: 16px;
+  --vietnam-airlines-line-height-body: 24px;
+  --vietnam-airlines-font-weight-body: 400;
+  --vietnam-airlines-font-size-small: 14px;
+  --vietnam-airlines-line-height-small: 21px;
+  --vietnam-airlines-font-weight-small: 400;
+  --vietnam-airlines-font-size-caption: 12px;
+  --vietnam-airlines-line-height-caption: 18px;
+  --vietnam-airlines-font-weight-caption: 500;
+  --vietnam-airlines-space-0: 0px;
+  --vietnam-airlines-space-1: 4px;
+  --vietnam-airlines-space-2: 8px;
+  --vietnam-airlines-space-3: 12px;
+  --vietnam-airlines-space-4: 16px;
+  --vietnam-airlines-space-5: 24px;
+  --vietnam-airlines-space-6: 32px;
+  --vietnam-airlines-space-7: 48px;
+  --vietnam-airlines-space-8: 64px;
+  --vietnam-airlines-radius-none: 0px;
+  --vietnam-airlines-radius-sm: 4px;
+  --vietnam-airlines-radius-md: 8px;
+  --vietnam-airlines-radius-lg: 12px;
+  --vietnam-airlines-radius-full: 9999px;
+  --vietnam-airlines-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --vietnam-airlines-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --vietnam-airlines-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

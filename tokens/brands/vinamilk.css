@@ -1,0 +1,54 @@
+/* Vinamilk design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/vinamilk.md; derived and repo-default
+   values are marked in tokens/brands/vinamilk.json. */
+:root {
+  --vinamilk-color-primary: #0057A8;
+  --vinamilk-color-on-primary: #FFFFFF;
+  --vinamilk-color-primary-hover: #00509B;
+  --vinamilk-color-primary-active: #00498D;
+  --vinamilk-color-accent-golden-yellow: #F4B400;
+  --vinamilk-color-accent-leaf-green: #8BC34A;
+  --vinamilk-color-accent-teal: #00918A;
+  --vinamilk-color-accent-white: #FFFFFF;
+  --vinamilk-color-surface: #FFFFFF;
+  --vinamilk-color-text: #333333;
+  --vinamilk-font-family: "Be Vietnam Pro", Montserrat, Inter, sans-serif;
+  --vinamilk-font-size-display: 40px;
+  --vinamilk-line-height-display: 48px;
+  --vinamilk-font-weight-display: 700;
+  --vinamilk-font-size-headline: 32px;
+  --vinamilk-line-height-headline: 40px;
+  --vinamilk-font-weight-headline: 700;
+  --vinamilk-font-size-title: 24px;
+  --vinamilk-line-height-title: 32px;
+  --vinamilk-font-weight-title: 600;
+  --vinamilk-font-size-subtitle: 20px;
+  --vinamilk-line-height-subtitle: 28px;
+  --vinamilk-font-weight-subtitle: 600;
+  --vinamilk-font-size-body: 16px;
+  --vinamilk-line-height-body: 24px;
+  --vinamilk-font-weight-body: 400;
+  --vinamilk-font-size-small: 14px;
+  --vinamilk-line-height-small: 21px;
+  --vinamilk-font-weight-small: 400;
+  --vinamilk-font-size-caption: 12px;
+  --vinamilk-line-height-caption: 18px;
+  --vinamilk-font-weight-caption: 500;
+  --vinamilk-space-0: 0px;
+  --vinamilk-space-1: 4px;
+  --vinamilk-space-2: 8px;
+  --vinamilk-space-3: 12px;
+  --vinamilk-space-4: 16px;
+  --vinamilk-space-5: 24px;
+  --vinamilk-space-6: 32px;
+  --vinamilk-space-7: 48px;
+  --vinamilk-space-8: 64px;
+  --vinamilk-radius-none: 0px;
+  --vinamilk-radius-sm: 4px;
+  --vinamilk-radius-md: 8px;
+  --vinamilk-radius-lg: 12px;
+  --vinamilk-radius-full: 9999px;
+  --vinamilk-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --vinamilk-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --vinamilk-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}

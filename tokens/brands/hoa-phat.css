@@ -1,0 +1,53 @@
+/* Hòa Phát design tokens, generated layer for vietnam-brand-design-systems.
+   Documented values match brands/hoa-phat.md; derived and repo-default
+   values are marked in tokens/brands/hoa-phat.json. */
+:root {
+  --hoa-phat-color-primary: #00529B;
+  --hoa-phat-color-on-primary: #FFFFFF;
+  --hoa-phat-color-primary-hover: #004B8F;
+  --hoa-phat-color-primary-active: #004582;
+  --hoa-phat-color-accent-steel-gray: #6B7280;
+  --hoa-phat-color-accent-white: #FFFFFF;
+  --hoa-phat-color-accent-dark-gray: #333333;
+  --hoa-phat-color-surface: #FFFFFF;
+  --hoa-phat-color-text: #333333;
+  --hoa-phat-font-family: Avenir, "Avenir Next", Montserrat, sans-serif;
+  --hoa-phat-font-size-display: 40px;
+  --hoa-phat-line-height-display: 48px;
+  --hoa-phat-font-weight-display: 700;
+  --hoa-phat-font-size-headline: 32px;
+  --hoa-phat-line-height-headline: 40px;
+  --hoa-phat-font-weight-headline: 700;
+  --hoa-phat-font-size-title: 24px;
+  --hoa-phat-line-height-title: 32px;
+  --hoa-phat-font-weight-title: 600;
+  --hoa-phat-font-size-subtitle: 20px;
+  --hoa-phat-line-height-subtitle: 28px;
+  --hoa-phat-font-weight-subtitle: 600;
+  --hoa-phat-font-size-body: 16px;
+  --hoa-phat-line-height-body: 24px;
+  --hoa-phat-font-weight-body: 400;
+  --hoa-phat-font-size-small: 14px;
+  --hoa-phat-line-height-small: 21px;
+  --hoa-phat-font-weight-small: 400;
+  --hoa-phat-font-size-caption: 12px;
+  --hoa-phat-line-height-caption: 18px;
+  --hoa-phat-font-weight-caption: 500;
+  --hoa-phat-space-0: 0px;
+  --hoa-phat-space-1: 4px;
+  --hoa-phat-space-2: 8px;
+  --hoa-phat-space-3: 12px;
+  --hoa-phat-space-4: 16px;
+  --hoa-phat-space-5: 24px;
+  --hoa-phat-space-6: 32px;
+  --hoa-phat-space-7: 48px;
+  --hoa-phat-space-8: 64px;
+  --hoa-phat-radius-none: 0px;
+  --hoa-phat-radius-sm: 4px;
+  --hoa-phat-radius-md: 8px;
+  --hoa-phat-radius-lg: 12px;
+  --hoa-phat-radius-full: 9999px;
+  --hoa-phat-shadow-sm: 0 1px 2px rgba(0,0,0,0.08);
+  --hoa-phat-shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --hoa-phat-shadow-lg: 0 12px 40px rgba(0,0,0,0.18);
+}
