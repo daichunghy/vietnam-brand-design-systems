@@ -56,6 +56,10 @@ typography direction and design tokens in formats it can consume directly
 Each brand file includes a palette card image, the color table, typography
 direction, ready-to-paste CSS variables, and usage notes for agents.
 
+## Interactive gallery
+
+Explore the token layer in a searchable browser interface: **[Open the interactive brand atlas](gallery/)**. The gallery supports industry filters, token inspection, CSS copying and direct links to the source guides. Preview locally with the instructions in [`gallery/README.md`](gallery/README.md).
+
 ## Palette gallery
 
 <table>

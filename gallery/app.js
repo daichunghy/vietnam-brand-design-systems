@@ -1,0 +1,191 @@
+const galleryRoot = /\/gallery\/?$/.test(location.pathname) ? "../" : "./";
+const asset = (path) => galleryRoot + path;
+const $ = (selector) => document.querySelector(selector);
+const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+const collectTokens = (node, prefix = "") => {
+  const found = [];
+  if (!node || typeof node !== "object") return found;
+  for (const [key, value] of Object.entries(node)) {
+    if (key.startsWith("$")) continue;
+    const name = prefix ? prefix + "." + key : key;
+    if (value && typeof value === "object" && Object.prototype.hasOwnProperty.call(value, "$value")) found.push({name, token:value});
+    else found.push(...collectTokens(value, name));
+  }
+  return found;
+};
+const getStatus = (token) => token?.$extensions?.["vn.source"] || "unverified";
+const getHex = (token) => token?.$value?.hex || "";
+let brands = [];
+let toastTimer;
+
+async function fetchJSON(path) {
+  const response = await fetch(asset(path));
+  if (!response.ok) throw new Error("Could not load " + path + " (" + response.status + ")");
+  return response.json();
+}
+async function fetchText(path) {
+  const response = await fetch(asset(path));
+  if (!response.ok) throw new Error("Could not load " + path + " (" + response.status + ")");
+  return response.text();
+}
+function showToast(message) {
+  const toast = $("#toast");
+  toast.textContent = message;
+  toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove("show"), 1800);
+}
+async function copyText(value, label = "Copied") {
+  try {
+    await navigator.clipboard.writeText(value);
+    showToast(label);
+  } catch {
+    const input = document.createElement("textarea");
+    input.value = value;
+    input.style.position = "fixed";
+    input.style.opacity = "0";
+    document.body.append(input);
+    input.select();
+    document.execCommand("copy");
+    input.remove();
+    showToast(label);
+  }
+}
+function summarize(record) {
+  const all = record.tokensFlat;
+  const counts = {};
+  all.forEach(({token}) => { const status = getStatus(token); counts[status] = (counts[status] || 0) + 1; });
+  return counts;
+}
+function renderCard(brand) {
+  const status = getStatus(brand.tokens.color?.primary);
+  return `<article class="brand-card">
+    <button class="card-open" type="button" data-brand="${escapeHTML(brand.slug)}" aria-label="Open ${escapeHTML(brand.name)} design system">
+      <div class="card-image"><img src="${escapeHTML(asset(brand.files.palette_card))}" alt="${escapeHTML(brand.name)} palette card" loading="lazy"></div>
+      <div class="card-body">
+        <div class="card-topline"><span class="card-industry">${escapeHTML(brand.industry)}</span><span class="status-pill">${escapeHTML(status)}</span></div>
+        <h3 class="card-name">${escapeHTML(brand.name)}</h3>
+        <div class="card-foot"><span class="primary-ref"><i class="primary-dot" style="background:${escapeHTML(brand.primary)}"></i>${escapeHTML(brand.primary)}</span><span class="token-meta">${brand.colorCount} colors · ${brand.tokenCount} tokens ↗</span></div>
+      </div>
+    </button>
+  </article>`;
+}
+function renderBrands() {
+  const query = $("#search").value.trim().toLowerCase();
+  const industry = $("#industry").value;
+  const source = $("#source").value;
+  const filtered = brands.filter((brand) => {
+    const searchable = (brand.name + " " + brand.industry + " " + brand.slug).toLowerCase();
+    const primaryStatus = getStatus(brand.tokens.color?.primary);
+    return (!query || searchable.includes(query)) && (!industry || brand.industry === industry) && (!source || primaryStatus === source);
+  });
+  $("#brand-grid").innerHTML = filtered.length ? filtered.map(renderCard).join("") : "";
+  $("#empty-state").hidden = filtered.length !== 0;
+  $("#result-count").textContent = filtered.length + " / " + brands.length + " SYSTEMS";
+}
+function initFilters() {
+  const industries = [...new Set(brands.map((brand) => brand.industry))].sort();
+  $("#industry").innerHTML = '<option value="">All industries</option>' + industries.map((item) => `<option value="${escapeHTML(item)}">${escapeHTML(item)}</option>`).join("");
+  $("#industry-total").textContent = industries.length;
+  ["input","change"].forEach((eventName) => {
+    $("#search").addEventListener(eventName, renderBrands);
+    $("#industry").addEventListener(eventName, renderBrands);
+    $("#source").addEventListener(eventName, renderBrands);
+  });
+  $("#search").addEventListener("keydown", (event) => {
+    if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") { event.preventDefault(); $("#search").focus(); }
+  });
+}
+function renderSwatches(colors) {
+  if (!colors.length) return '<p class="notice">No color tokens were found in this brand file.</p>';
+  return '<div class="swatch-grid">' + colors.map(({name,token}) => {
+    const hex = getHex(token) || "#777777";
+    const status = getStatus(token);
+    return `<button class="swatch-item" type="button" data-copy-value="${escapeHTML(hex)}" aria-label="Copy ${escapeHTML(name)} ${escapeHTML(hex)}">
+      <span class="swatch-chip" style="background:${escapeHTML(hex)}"></span>
+      <span><span class="swatch-name">${escapeHTML(name.replaceAll("."," / "))}</span><br><span class="swatch-hex">${escapeHTML(hex)}</span></span>
+      <span class="swatch-status">${escapeHTML(status)}</span>
+    </button>`;
+  }).join("") + "</div>";
+}
+function renderTypeTokens(tokens) {
+  const items = tokens.filter(({name}) => /fontFamily|fontWeight/i.test(name));
+  if (!items.length) return '<p class="notice">No font tokens are recorded in this file yet.</p>';
+  return '<div class="type-list">' + items.map(({name,token}) => {
+    const value = token.$value;
+    const display = Array.isArray(value) ? value.join(", ") : String(value);
+    return `<span class="type-chip"><b>${escapeHTML(name)}</b> · ${escapeHTML(display)}</span>`;
+  }).join("") + "</div>";
+}
+async function openBrand(slug) {
+  const brand = brands.find((item) => item.slug === slug);
+  if (!brand) return;
+  const dialog = $("#detail-dialog");
+  $("#dialog-content").innerHTML = '<div class="loading-card">Loading design tokens…</div>';
+  dialog.showModal();
+  try {
+    const [css] = await Promise.all([fetchText(brand.files.tokens_css)]);
+    const all = brand.tokensFlat;
+    const colors = brand.colorTokens;
+    const counts = summarize(brand);
+    const statusLine = Object.entries(counts).map(([key,value]) => `<span><b>${value}</b> ${escapeHTML(key)}</span>`).join("");
+    const html = `
+      <section class="detail-hero" style="--primary:${escapeHTML(brand.primary)}">
+        <div><p class="eyebrow">BRAND SYSTEM / ${escapeHTML(brand.slug.toUpperCase())}</p><h2 id="detail-title">${escapeHTML(brand.name)}</h2><p>${escapeHTML(brand.industry)} · ${brand.colorCount} color tokens · ${brand.tokenCount} total tokens</p></div>
+        <div class="detail-primary"><span>PRIMARY REFERENCE</span><strong>${escapeHTML(brand.primary)}</strong></div>
+      </section>
+      <div class="detail-stats">${statusLine}</div>
+      <section class="detail-section"><h3>Color tokens</h3>${renderSwatches(colors)}</section>
+      <section class="detail-section"><h3>Typography tokens</h3>${renderTypeTokens(all)}</section>
+      <section class="detail-section">
+        <div class="code-head"><h3>CSS variables</h3><button class="copy-button" type="button" data-copy-css>Copy CSS ↗</button></div>
+        <pre class="code-block" id="brand-css">${escapeHTML(css)}</pre>
+      </section>
+      <div class="notice">Evidence status: <b>unverified</b> means no direct source URL is recorded; <b>derived</b> values are computed by this repository; <b>repo-default</b> values are generic fallbacks, not brand specifications.</div>
+      <div class="detail-links">
+        <a href="${escapeHTML(asset(brand.files.guide))}" target="_blank" rel="noreferrer">Brand guide ↗</a>
+        <a href="${escapeHTML(asset(brand.files.tokens_json))}" target="_blank" rel="noreferrer">DTCG JSON ↗</a>
+        <a href="${escapeHTML(asset(brand.files.tokens_css))}" target="_blank" rel="noreferrer">CSS file ↗</a>
+        <a href="${escapeHTML(asset(brand.files.example))}" target="_blank" rel="noreferrer">Worked example ↗</a>
+      </div>`;
+    $("#dialog-content").innerHTML = html;
+  } catch (error) {
+    $("#dialog-content").innerHTML = `<p class="notice">${escapeHTML(error.message)}</p>`;
+  }
+}
+async function init() {
+  try {
+    const manifest = await fetchJSON("tokens/index.json");
+    brands = await Promise.all(manifest.brands.map(async (brand) => {
+      try {
+        const tokens = await fetchJSON(brand.files.tokens_json);
+        const tokensFlat = collectTokens(tokens);
+        const colorTokens = collectTokens(tokens.color);
+        return {...brand,tokens,tokensFlat,colorTokens,tokenCount:tokensFlat.length,colorCount:colorTokens.length};
+      } catch (error) {
+        return {...brand,tokens:{color:{}},tokensFlat:[],colorTokens:[],tokenCount:0,colorCount:0,loadError:error.message};
+      }
+    }));
+    const totalTokens = brands.reduce((sum,brand) => sum + brand.tokenCount,0);
+    const totalColors = brands.reduce((sum,brand) => sum + brand.colorCount,0);
+    $("#brand-total").textContent = brands.length;
+    $("#token-total").textContent = totalTokens.toLocaleString("en-US");
+    $("#color-total").textContent = totalColors.toLocaleString("en-US");
+    initFilters();
+    renderBrands();
+  } catch (error) {
+    $("#brand-grid").innerHTML = `<div class="loading-card">Could not load the collection: ${escapeHTML(error.message)}</div>`;
+  }
+}
+$("#brand-grid").addEventListener("click", (event) => {
+  const button = event.target.closest("[data-brand]");
+  if (button) openBrand(button.dataset.brand);
+});
+$("#dialog-close").addEventListener("click", () => $("#detail-dialog").close());
+$("#detail-dialog").addEventListener("click", (event) => { if (event.target === $("#detail-dialog")) $("#detail-dialog").close(); });
+$("#dialog-content").addEventListener("click", (event) => {
+  const copyValue = event.target.closest("[data-copy-value]");
+  if (copyValue) copyText(copyValue.dataset.copyValue, "Color copied");
+  if (event.target.closest("[data-copy-css]")) copyText($("#brand-css")?.textContent || "", "CSS copied");
+});
+init();

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b100f">
+  <meta name="description" content="An interactive, source-aware index of Vietnamese brand colors, typography and design tokens.">
+  <title>Vietnam Brand Systems — Interactive Atlas</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23c9f27b'/%3E%3Cpath d='M9 11h22v6H23v13h-6V17H9z' fill='%230b100f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brandmark" href="./" aria-label="Vietnam Brand Systems home">
+      <span class="mark-grid" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span>VN<span class="mark-slash">/</span>DS</span>
+      <small>OPEN DESIGN ATLAS</small>
+    </a>
+    <nav class="topnav" aria-label="Main navigation">
+      <a href="#directory">Directory</a>
+      <a href="https://github.com/daichunghy/vietnamese-traditional-colors-patterns/tree/main/gallery">Traditional archive ↗</a>
+      <a class="nav-github" href="https://github.com/daichunghy/vietnam-brand-design-systems">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> 01 / BRAND LANGUAGE — VIETNAM</p>
+        <h1>Identity,<br><em>decoded.</em></h1>
+        <p class="hero-lede">A working atlas of Vietnamese brand systems. Explore the colors, type direction and design tokens behind 26 familiar names, then take the values straight into your next build.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#directory">Explore the directory <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="https://github.com/daichunghy/vietnam-brand-design-systems">View source repository ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-label label-top">COLOR / TYPE / SYSTEM</div>
+        <div class="prism prism-one"></div>
+        <div class="prism prism-two"></div>
+        <div class="prism-core"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="visual-code"><span>--brand-primary</span><b>#E31837</b><small>DTCG · 2025.10</small></div>
+        <div class="visual-index">VNDS<br><strong>26</strong><span>BRANDS</span></div>
+        <div class="visual-label label-bottom">A RESEARCH REFERENCE, NOT AN OFFICIAL BRAND ASSET LIBRARY</div>
+      </div>
+    </section>
+
+    <section class="metrics wrap" aria-label="Repository statistics">
+      <div><strong id="brand-total">26</strong><span>BRANDS INDEXED</span></div>
+      <div><strong id="token-total">—</strong><span>DESIGN TOKENS</span></div>
+      <div><strong id="color-total">—</strong><span>COLOR TOKENS</span></div>
+      <div><strong id="industry-total">—</strong><span>INDUSTRIES</span></div>
+    </section>
+
+    <section class="directory wrap" id="directory">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">01.01 / THE COLLECTION</p>
+          <h2>Browse the systems.</h2>
+          <p class="section-copy">Search by brand or industry. Open a card to inspect tokens, copy CSS and check the evidence status behind each value.</p>
+        </div>
+        <span class="collection-count" id="result-count">Loading collection…</span>
+      </div>
+
+      <div class="toolbar">
+        <label class="searchbox">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search" type="search" placeholder="Search brands, sectors, keywords…" autocomplete="off">
+          <kbd>⌘ K</kbd>
+        </label>
+        <label class="selectbox"><span class="sr-only">Filter by industry</span>
+          <select id="industry"><option value="">All industries</option></select>
+        </label>
+        <label class="selectbox"><span class="sr-only">Filter by evidence status</span>
+          <select id="source"><option value="">All source statuses</option><option value="unverified">Unverified</option><option value="derived">Derived</option><option value="repo-default">Repository default</option><option value="official">Official</option><option value="observed">Observed</option></select>
+        </label>
+      </div>
+
+      <div class="brand-grid" id="brand-grid" aria-live="polite">
+        <div class="loading-card">Loading brand systems…</div>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No brands match these filters. Try a broader search.</p>
+    </section>
+
+    <section class="provenance wrap">
+      <div class="provenance-mark" aria-hidden="true">i</div>
+      <div>
+        <p class="eyebrow">READ THE EVIDENCE</p>
+        <h2>Useful references, clearly labeled.</h2>
+        <p>Many palette and typography entries are still unverified because item-level source URLs have not yet been attached. Derived contrast values and repository defaults are identified separately. Check the provenance field before treating a token as an official brand specification.</p>
+      </div>
+      <a href="https://github.com/daichunghy/vietnam-brand-design-systems/blob/main/docs/PROVENANCE.md">Provenance rules ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>VN/DS — AN OPEN RESEARCH COLLECTION</span>
+    <span><a href="https://github.com/daichunghy/vietnam-brand-design-systems">Source on GitHub ↗</a> <b>·</b> <a href="https://github.com/daichunghy/vietnamese-traditional-colors-patterns">Traditional archive ↗</a></span>
+  </footer>
+
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title">
+    <div class="dialog-shell">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Close details">×</button>
+      <div id="dialog-content"></div>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
