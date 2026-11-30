@@ -18,7 +18,7 @@ The identity centers on the distinctive TH lettering, accompanied by a small dec
 | Dark Gray | `#333333` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Values marked approximate in the sources are working references reconstructed from public brand assets, not official guideline extracts. See the Sources section of the repo README.
+Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
 
 ## 3. Typography
 
