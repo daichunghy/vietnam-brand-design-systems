@@ -18,7 +18,7 @@ slides, landing pages and mockups that actually look like the brand.
 
 Ask an AI agent to "make a landing page in Techcombank style" and it will guess
 the red, guess the font, and produce something vaguely bank-like. This repo
-fixes that: it gives the agent the brand's actual documented palette,
+fixes that: it gives the agent working palette references with explicit source status,
 typography direction and design tokens in formats it can consume directly
 (Markdown, CSS variables, DTCG 2025.10 design-token JSON).
 
@@ -99,13 +99,18 @@ This repo ships a [`SKILL.md`](SKILL.md). Point your agent at it:
 
 ## Accuracy and disclaimer
 
-Color values and notes are documented from public brand materials, official
-websites and widely published brand guidelines, then cross-checked. They are a
-**close reference for design work, not official brand assets**. Trademarks and
-logos belong to their owners; this repo is an independent documentation
-project, not affiliated with or endorsed by any brand listed. Verify against
-the brand's current official guideline before production or commercial use,
-and never use this repo to imitate a brand in a way that misleads users.
+This is an independent research collection, not an official brand-guideline
+archive. The current guides do not yet attach an item-level source URL to every
+color, font or design statement. Entries without direct evidence are marked
+**unverified working references**; derived values and repository defaults are
+labeled separately. Do not present unverified values as official brand assets.
+Trademarks and logos belong to their owners; this project is not affiliated
+with or endorsed by any brand listed. Verify important values against the
+brand's current official guideline before production or commercial use.
+
+## Data provenance
+
+See [docs/PROVENANCE.md](docs/PROVENANCE.md) for evidence-status rules. Palette and font entries without direct source URLs remain marked unverified.
 
 ## Validation
 
