@@ -35,4 +35,10 @@ Source → GitHub Actions** once. Subsequent pushes to `main` deploy the
 gallery automatically.
 
 The gallery can also be served directly from the repository at
-`/gallery/`; its asset paths adapt to either route.
+`/gallery/`. To verify both layouts locally, assemble Pages into an empty
+output directory and run the asset routing tests:
+
+```bash
+python3 scripts/build_pages.py _site
+node gallery/asset-root.test.cjs _site
+```

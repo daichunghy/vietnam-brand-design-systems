@@ -1,5 +1,5 @@
-const galleryRoot = /\/gallery\/?$/.test(location.pathname) ? "../" : "./";
-const asset = (path) => galleryRoot + path;
+const galleryRoot = new URL(document.documentElement.dataset.assetRoot, location.href);
+const asset = (path) => new URL(path, galleryRoot).href;
 const $ = (selector) => document.querySelector(selector);
 const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
 const collectTokens = (node, prefix = "") => {
