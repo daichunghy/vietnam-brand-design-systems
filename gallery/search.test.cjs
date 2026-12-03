@@ -16,10 +16,15 @@ async function gallery() {
       this.selector = selector;
       this.events = {};
       this.value = '';
+      this.attributes = new Map();
+      this.classes = new Set();
+      this.classList = { toggle: (name, on) => on ? this.classes.add(name) : this.classes.delete(name) };
     }
+    setAttribute(name, value) { this.attributes.set(name, value); }
     addEventListener(name, handler) { this.events[name] = handler; }
     focus() { document.activeElement = this; }
     closest(selectors) {
+      if (selectors === '[data-compare]' && this.dataset?.compare) return this;
       const name = { '#search': 'input', '#industry': 'select', '#source': 'select', '#editor': 'textarea' }[this.selector];
       return name && selectors.split(', ').includes(name) ? this : null;
     }
@@ -59,6 +64,24 @@ async function gallery() {
     };
     document.events.keydown(event);
     return { focused: document.activeElement.selector, prevented: !!event.defaultPrevented };
+  };
+  queryDirectory.toggleCompare = (slug) => {
+    const grid = document.querySelector('#brand-grid');
+    const htmlBefore = grid.innerHTML;
+    const pick = new FakeElement('compare-button');
+    pick.dataset = { compare: slug };
+    pick.focus();
+    const toggle = () => {
+      grid.events.click({ target: pick });
+      return {
+        pressed: pick.attributes.get('aria-pressed'),
+        selected: pick.classes.has('selected'),
+        label: pick.textContent,
+        trayHidden: document.querySelector('#compare-tray').hidden,
+        gridUnchanged: grid.innerHTML === htmlBefore,
+      };
+    };
+    return [toggle(), toggle()];
   };
   return queryDirectory;
 
@@ -119,4 +142,15 @@ test('the shortcut does not consume IME composition or extra modifier keys', asy
 test('already consumed keyboard events leave focus alone', async () => {
   const directory = await gallery();
   assert.deepEqual(directory.press('#brandmark', { defaultPrevented: true }), { focused: '#brandmark', prevented: true });
+});
+
+test('adding and removing a compare pick does not rebuild the focused grid', async () => {
+  const directory = await gallery();
+  const slug = 'viettel';
+  const brand = manifest.brands.find(item => item.slug === slug);
+  assert.ok(directory('').html.includes(`aria-label="Compare ${brand.name}"`));
+  assert.deepEqual(directory.toggleCompare(slug), [
+    { pressed: 'true', selected: true, label: '✓ Added', trayHidden: false, gridUnchanged: true },
+    { pressed: 'false', selected: false, label: '+ Compare', trayHidden: true, gridUnchanged: true },
+  ]);
 });

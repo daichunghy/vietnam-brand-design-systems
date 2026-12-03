@@ -73,7 +73,7 @@ function renderCard(brand) {
         <div class="card-foot"><span class="primary-ref"><i class="primary-dot" style="background:${escapeHTML(brand.primary)}"></i>${escapeHTML(brand.primary)}</span><span class="token-meta">${brand.colorCount} colors · ${brand.tokenCount} tokens ↗</span></div>
       </div>
     </a>
-    <button class="compare-pick ${selected?"selected":""}" type="button" data-compare="${escapeHTML(brand.slug)}" aria-pressed="${selected}">${selected?"✓ Added":"+ Compare"}</button>
+    <button class="compare-pick ${selected?"selected":""}" type="button" data-compare="${escapeHTML(brand.slug)}" aria-label="Compare ${escapeHTML(brand.name)}" aria-pressed="${selected}">${selected?"✓ Added":"+ Compare"}</button>
   </article>`;
 }
 function renderBrands() {
@@ -208,7 +208,12 @@ $("#brand-grid").addEventListener("click", (event) => {
   if (compared.has(slug)) compared.delete(slug);
   else if (compared.size < 3) compared.add(slug);
   else { showToast("Compare up to three brands at a time"); return; }
-  renderBrands();
+  const selected = compared.has(slug);
+  // Keep the focused button connected for successive keyboard interactions.
+  pick.setAttribute("aria-pressed", String(selected));
+  pick.classList.toggle("selected", selected);
+  pick.textContent = selected ? "✓ Added" : "+ Compare";
+  updateCompareTray();
 });
 $("#compare-open")?.addEventListener("click", () => {
   if (compared.size < 2) return;
