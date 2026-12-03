@@ -1,6 +1,9 @@
 const galleryRoot = new URL(document.documentElement.dataset.assetRoot, location.href);
 const asset = (path) => new URL(path, galleryRoot).href;
 const $ = (selector) => document.querySelector(selector);
+// Fold accents for matching only; preserve the original Vietnamese display text.
+const normalizeSearch = (value) => value.normalize("NFD").toLowerCase()
+  .replace(/\p{M}/gu, "").replace(/đ/g, "d");
 const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
 const collectTokens = (node, prefix = "") => {
   const found = [];
@@ -74,11 +77,11 @@ function renderCard(brand) {
   </article>`;
 }
 function renderBrands() {
-  const query = $("#search").value.trim().toLowerCase();
+  const query = normalizeSearch($("#search").value.trim());
   const industry = $("#industry").value;
   const source = $("#source").value;
   const filtered = brands.filter((brand) => {
-    const searchable = (brand.name + " " + brand.industry + " " + brand.slug + " " + (brand.searchText || "")).toLowerCase();
+    const searchable = normalizeSearch(brand.name + " " + brand.industry + " " + brand.slug + " " + (brand.searchText || ""));
     const statuses = brand.tokensFlat.map(x => getStatus(x.token));
     return (!query || searchable.includes(query)) && (!industry || brand.industry === industry) && (!source || statuses.includes(source));
   });
