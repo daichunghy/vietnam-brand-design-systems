@@ -73,6 +73,7 @@ async function gallery() {
     const htmlBefore = grid.innerHTML;
     const pick = new FakeElement('compare-button');
     pick.dataset = { compare: slug };
+    pick.textContent = 'Compare';
     pick.focus();
     const toggle = () => {
       grid.events.click({ target: pick });
@@ -167,10 +168,10 @@ test('adding and removing a compare pick does not rebuild the focused grid', asy
   const directory = await gallery();
   const slug = 'viettel';
   const brand = manifest.brands.find(item => item.slug === slug);
-  assert.ok(directory('').html.includes(`aria-label="Compare ${brand.name}"`));
+  assert.ok(directory('').html.includes(`aria-label="Compare ${brand.name}" aria-pressed="false">Compare</button>`));
   assert.deepEqual(directory.toggleCompare(slug), [
-    { pressed: 'true', selected: true, label: '✓ Added', trayHidden: false, gridUnchanged: true },
-    { pressed: 'false', selected: false, label: '+ Compare', trayHidden: true, gridUnchanged: true },
+    { pressed: 'true', selected: true, label: 'Compare', trayHidden: false, gridUnchanged: true },
+    { pressed: 'false', selected: false, label: 'Compare', trayHidden: true, gridUnchanged: true },
   ]);
 });
 
@@ -182,6 +183,7 @@ test('selection remains in the tray across filtering and can free a slot', async
   const result = directory('bach hoa xanh');
   assert.doesNotMatch(result.html, /data-compare="viettel"/);
   assert.match(directory.tray().html, /aria-label="Remove Viettel"/);
+  assert.match(directory('viettel').html, /aria-label="Compare Viettel" aria-pressed="true">Compare<\/button>/);
   assert.equal(directory.tray().count, '3 selected');
   assert.notEqual(directory.add('bach-hoa-xanh'), 'true');
   directory.remove('viettel');

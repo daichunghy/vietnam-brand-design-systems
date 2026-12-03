@@ -20,3 +20,7 @@
 .compare-selection button:focus-visible,#compare-open:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
 @media(max-width:600px){.compare-selection button{width:auto}}
 @media(forced-colors:active){.compare-selection button:focus-visible,#compare-open:focus-visible{outline-color:Highlight}}
+
+/* Keep the label stable; the icon and aria-pressed signal selection. */
+.compare-pick::before{content:"+ " / ""}
+.compare-pick[aria-pressed="true"]::before{content:"✓ " / ""}

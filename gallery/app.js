@@ -73,7 +73,7 @@ function renderCard(brand) {
         <div class="card-foot"><span class="primary-ref"><i class="primary-dot" style="background:${escapeHTML(brand.primary)}"></i>${escapeHTML(brand.primary)}</span><span class="token-meta">${brand.colorCount} colors · ${brand.tokenCount} tokens ↗</span></div>
       </div>
     </a>
-    <button class="compare-pick ${selected?"selected":""}" type="button" data-compare="${escapeHTML(brand.slug)}" aria-label="Compare ${escapeHTML(brand.name)}" aria-pressed="${selected}">${selected?"✓ Added":"+ Compare"}</button>
+    <button class="compare-pick ${selected?"selected":""}" type="button" data-compare="${escapeHTML(brand.slug)}" aria-label="Compare ${escapeHTML(brand.name)}" aria-pressed="${selected}">Compare</button>
   </article>`;
 }
 function renderBrands() {
@@ -172,7 +172,6 @@ function syncComparePick(pick, selected) {
   // Keep the focused card button connected during selection changes.
   pick.setAttribute("aria-pressed", String(selected));
   pick.classList.toggle("selected", selected);
-  pick.textContent = selected ? "✓ Added" : "+ Compare";
 }
 function updateCompareTray() {
   const tray = $("#compare-tray");
