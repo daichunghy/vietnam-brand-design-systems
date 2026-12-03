@@ -9,3 +9,14 @@
 /* Keep the focus indicator on the control wrapper, including native selects. */
 .searchbox:focus-within,.selectbox:focus-within{outline:2px solid var(--lime);outline-offset:2px}
 @media(forced-colors:active){.searchbox:focus-within,.selectbox:focus-within{outline-color:Highlight}}
+
+/* Keep selected brands available while their cards are filtered out. */
+.compare-summary{min-width:0;flex-wrap:wrap}
+.compare-selection{display:flex;flex-wrap:wrap;gap:5px;min-width:0;margin:0;padding:0;list-style:none}
+.compare-selection li{max-width:100%;min-width:0}
+.compare-selection button{display:inline-flex;align-items:center;gap:6px;min-height:26px;max-width:100%;padding:4px 8px;border:1px solid var(--line);background:#17211b;color:#e1ebe1;text-align:left;overflow-wrap:anywhere}
+.compare-selection button span{color:inherit}
+.compare-selection button span:last-child{flex:none;color:var(--lime)}
+.compare-selection button:focus-visible,#compare-open:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+@media(max-width:600px){.compare-selection button{width:auto}}
+@media(forced-colors:active){.compare-selection button:focus-visible,#compare-open:focus-visible{outline-color:Highlight}}

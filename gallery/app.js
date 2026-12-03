@@ -88,7 +88,6 @@ function renderBrands() {
   $("#brand-grid").innerHTML = filtered.length ? filtered.map(renderCard).join("") : "";
   $("#empty-state").hidden = filtered.length !== 0;
   $("#result-count").textContent = filtered.length + " / " + brands.length + " SYSTEMS";
-  updateCompareTray();
 }
 function initFilters() {
   const industries = [...new Set(brands.map((brand) => brand.industry))].sort();
@@ -168,11 +167,22 @@ async function openBrand(slug) {
     $("#dialog-content").innerHTML = `<p class="notice">${escapeHTML(error.message)}</p>`;
   }
 }
+function syncComparePick(pick, selected) {
+  if (!pick) return;
+  // Keep the focused card button connected during selection changes.
+  pick.setAttribute("aria-pressed", String(selected));
+  pick.classList.toggle("selected", selected);
+  pick.textContent = selected ? "✓ Added" : "+ Compare";
+}
 function updateCompareTray() {
   const tray = $("#compare-tray");
   if (!tray) return;
   tray.hidden = compared.size === 0;
   $("#compare-count").textContent = compared.size + " selected";
+  $("#compare-selection").innerHTML = [...compared].map(slug => {
+    const name = brands.find(brand => brand.slug === slug).name;
+    return `<li><button type="button" data-remove-compare="${escapeHTML(slug)}" aria-label="Remove ${escapeHTML(name)}"><span>${escapeHTML(name)}</span><span aria-hidden="true">×</span></button></li>`;
+  }).join("");
   $("#compare-open").disabled = compared.size < 2;
   $("#compare-open").textContent = compared.size < 2 ? "Select one more brand" : "Compare selected systems ↗";
 }
@@ -208,12 +218,24 @@ $("#brand-grid").addEventListener("click", (event) => {
   if (compared.has(slug)) compared.delete(slug);
   else if (compared.size < 3) compared.add(slug);
   else { showToast("Compare up to three brands at a time"); return; }
-  const selected = compared.has(slug);
-  // Keep the focused button connected for successive keyboard interactions.
-  pick.setAttribute("aria-pressed", String(selected));
-  pick.classList.toggle("selected", selected);
-  pick.textContent = selected ? "✓ Added" : "+ Compare";
+  syncComparePick(pick, compared.has(slug));
   updateCompareTray();
+});
+$("#compare-selection").addEventListener("click", event => {
+  const remove = event.target.closest("[data-remove-compare]");
+  if (!remove) return;
+  const slug = remove.dataset.removeCompare;
+  const index = [...compared].indexOf(slug);
+  if (index < 0) return;
+  const cardPick = $("#brand-grid").querySelector(`[data-compare="${CSS.escape(slug)}"]`);
+  const shouldRestoreFocus = document.activeElement === remove;
+  compared.delete(slug);
+  syncComparePick(cardPick, false);
+  updateCompareTray();
+  if (shouldRestoreFocus) {
+    const remaining = $("#compare-selection").querySelectorAll("[data-remove-compare]");
+    (remaining[index] || remaining[index - 1] || cardPick || $("#search")).focus();
+  }
 });
 $("#compare-open")?.addEventListener("click", () => {
   if (compared.size < 2) return;

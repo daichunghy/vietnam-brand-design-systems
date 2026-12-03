@@ -97,7 +97,13 @@
     </section>
   </main>
 
-  <div class="compare-tray wrap" id="compare-tray" hidden><div><strong id="compare-count">0 selected</strong><span>Compare up to three brand systems side by side.</span></div><button id="compare-open" disabled>Select one more brand</button></div>
+  <section class="compare-tray wrap" id="compare-tray" aria-label="Brand comparison" hidden>
+    <div class="compare-summary">
+      <strong id="compare-count" role="status">0 selected</strong>
+      <ul class="compare-selection" id="compare-selection" aria-label="Selected brands" role="list"></ul>
+    </div>
+    <button id="compare-open" type="button" disabled>Select one more brand</button>
+  </section>
 
   <footer class="footer wrap">
     <span>VN/DS — AN OPEN RESEARCH COLLECTION</span>

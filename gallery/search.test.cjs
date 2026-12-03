@@ -18,13 +18,16 @@ async function gallery() {
       this.value = '';
       this.attributes = new Map();
       this.classes = new Set();
-      this.classList = { toggle: (name, on) => on ? this.classes.add(name) : this.classes.delete(name) };
+      this.classList = { add: name => this.classes.add(name), remove: name => this.classes.delete(name), toggle: (name, on) => on ? this.classes.add(name) : this.classes.delete(name) };
     }
     setAttribute(name, value) { this.attributes.set(name, value); }
     addEventListener(name, handler) { this.events[name] = handler; }
+    querySelector() { return null; }
+    querySelectorAll() { return []; }
     focus() { document.activeElement = this; }
     closest(selectors) {
       if (selectors === '[data-compare]' && this.dataset?.compare) return this;
+      if (selectors === '[data-remove-compare]' && this.dataset?.removeCompare) return this;
       const name = { '#search': 'input', '#industry': 'select', '#source': 'select', '#editor': 'textarea' }[this.selector];
       return name && selectors.split(', ').includes(name) ? this : null;
     }
@@ -43,7 +46,7 @@ async function gallery() {
     const body = fs.readFileSync(file, 'utf8');
     return {ok: true, json: async () => JSON.parse(body), text: async () => body};
   };
-  await vm.runInNewContext(source, { document, fetch, HTMLElement: FakeElement, URL, URLSearchParams, location });
+  await vm.runInNewContext(source, { document, fetch, clearTimeout: () => {}, setTimeout: () => {}, HTMLElement: FakeElement, CSS: {escape: value => value}, URL, URLSearchParams, location });
   const queryDirectory = (query, industry = '', evidence = '') => {
     const search = document.querySelector('#search');
     search.value = query;
@@ -82,6 +85,22 @@ async function gallery() {
       };
     };
     return [toggle(), toggle()];
+  };
+  queryDirectory.add = (slug) => {
+    const pick = new FakeElement('compare-button');
+    pick.dataset = { compare: slug };
+    document.querySelector('#brand-grid').events.click({ target: pick });
+    return pick.attributes.get('aria-pressed');
+  };
+  queryDirectory.tray = () => ({
+    count: document.querySelector('#compare-count').textContent,
+    html: document.querySelector('#compare-selection').innerHTML,
+  });
+  queryDirectory.remove = (slug) => {
+    const button = new FakeElement('remove-button');
+    button.dataset = { removeCompare: slug };
+    button.focus();
+    document.querySelector('#compare-selection').events.click({ target: button });
   };
   return queryDirectory;
 
@@ -153,4 +172,22 @@ test('adding and removing a compare pick does not rebuild the focused grid', asy
     { pressed: 'true', selected: true, label: '✓ Added', trayHidden: false, gridUnchanged: true },
     { pressed: 'false', selected: false, label: '+ Compare', trayHidden: true, gridUnchanged: true },
   ]);
+});
+
+test('selection remains in the tray across filtering and can free a slot', async () => {
+  const directory = await gallery();
+  for (const slug of ['viettel', 'phuc-long', 'the-gioi-di-dong']) {
+    assert.equal(directory.add(slug), 'true');
+  }
+  const result = directory('bach hoa xanh');
+  assert.doesNotMatch(result.html, /data-compare="viettel"/);
+  assert.match(directory.tray().html, /aria-label="Remove Viettel"/);
+  assert.equal(directory.tray().count, '3 selected');
+  assert.notEqual(directory.add('bach-hoa-xanh'), 'true');
+  directory.remove('viettel');
+  assert.equal(directory.tray().count, '2 selected');
+  assert.equal(directory.add('bach-hoa-xanh'), 'true');
+  assert.equal(directory.tray().count, '3 selected');
+  assert.doesNotMatch(directory.tray().html, /aria-label="Remove Viettel"/);
+  assert.match(directory.tray().html, /aria-label="Remove Bách Hóa Xanh"/);
 });
