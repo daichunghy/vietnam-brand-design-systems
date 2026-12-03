@@ -11,16 +11,25 @@ const manifest = require('../tokens/index.json');
 
 async function gallery() {
   const elements = new Map();
+  class FakeElement {
+    constructor(selector) {
+      this.selector = selector;
+      this.events = {};
+      this.value = '';
+    }
+    addEventListener(name, handler) { this.events[name] = handler; }
+    focus() { document.activeElement = this; }
+    closest(selectors) {
+      const name = { '#search': 'input', '#industry': 'select', '#source': 'select', '#editor': 'textarea' }[this.selector];
+      return name && selectors.split(', ').includes(name) ? this : null;
+    }
+  }
   const document = {
     documentElement: { dataset: { assetRoot: '../' } },
+    events: {},
+    addEventListener(name, handler) { this.events[name] = handler; },
     querySelector(selector) {
-      if (!elements.has(selector)) {
-        elements.set(selector, {
-          value: '',
-          events: {},
-          addEventListener(name, handler) { this.events[name] = handler; },
-        });
-      }
+      if (!elements.has(selector)) elements.set(selector, new FakeElement(selector));
       return elements.get(selector);
     },
   };
@@ -29,8 +38,8 @@ async function gallery() {
     const body = fs.readFileSync(file, 'utf8');
     return {ok: true, json: async () => JSON.parse(body), text: async () => body};
   };
-  await vm.runInNewContext(source, { document, fetch, URL, URLSearchParams, location });
-  return (query, industry = '', evidence = '') => {
+  await vm.runInNewContext(source, { document, fetch, HTMLElement: FakeElement, URL, URLSearchParams, location });
+  const queryDirectory = (query, industry = '', evidence = '') => {
     const search = document.querySelector('#search');
     search.value = query;
     document.querySelector('#industry').value = industry;
@@ -39,6 +48,20 @@ async function gallery() {
     const html = document.querySelector('#brand-grid').innerHTML;
     return { html, empty: !document.querySelector('#empty-state').hidden };
   };
+  queryDirectory.press = (target, options = {}, dialogOpen = false) => {
+    document.querySelector('#detail-dialog').open = dialogOpen;
+    const element = document.querySelector(target);
+    element.focus();
+    const event = {
+      key: 'k', ctrlKey: true, metaKey: false, target: element,
+      preventDefault() { this.defaultPrevented = true; },
+      ...options,
+    };
+    document.events.keydown(event);
+    return { focused: document.activeElement.selector, prevented: !!event.defaultPrevented };
+  };
+  return queryDirectory;
+
 }
 
 for (const [query, slug] of [
@@ -69,4 +92,31 @@ test('empty and unmatched queries still behave normally', async () => {
   const search = await gallery();
   assert.equal((search('').html.match(/data-compare=/g) || []).length, manifest.brands.length);
   assert.equal(search('zz-invalid-not-a-brand-zz').empty, true);
+});
+
+
+test('Ctrl+K or Meta+K focuses search from outside it', async () => {
+  const directory = await gallery();
+  const expected = { focused: '#search', prevented: true };
+  assert.deepEqual(directory.press('#brandmark'), expected);
+  assert.deepEqual(directory.press('#brandmark', { ctrlKey: false, metaKey: true }), expected);
+});
+
+test('the shortcut does not steal focus from another field or an open dialog', async () => {
+  const directory = await gallery();
+  assert.deepEqual(directory.press('#editor'), { focused: '#editor', prevented: false });
+  assert.deepEqual(directory.press('#industry'), { focused: '#industry', prevented: false });
+  assert.deepEqual(directory.press('#detail-dialog', {}, true), { focused: '#detail-dialog', prevented: false });
+});
+
+test('the shortcut does not consume IME composition or extra modifier keys', async () => {
+  const directory = await gallery();
+  for (const options of [{ isComposing: true }, { altKey: true }, { shiftKey: true }, { metaKey: true }, { ctrlKey: false }]) {
+    assert.deepEqual(directory.press('#brandmark', options), { focused: '#brandmark', prevented: false });
+  }
+});
+
+test('already consumed keyboard events leave focus alone', async () => {
+  const directory = await gallery();
+  assert.deepEqual(directory.press('#brandmark', { defaultPrevented: true }), { focused: '#brandmark', prevented: true });
 });

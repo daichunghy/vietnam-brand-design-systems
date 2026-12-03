@@ -68,8 +68,9 @@
       <div class="toolbar">
         <label class="searchbox">
           <span class="search-icon" aria-hidden="true">⌕</span>
-          <input id="search" type="search" placeholder="Search brands, sectors, typography, imagery, layout…" autocomplete="off">
-          <kbd>⌘ K</kbd>
+          <span class="sr-only">Search the brand directory</span>
+          <input id="search" type="search" placeholder="Search brands, sectors, typography, imagery, layout…" autocomplete="off" aria-keyshortcuts="Control+K Meta+K">
+          <kbd aria-hidden="true">Ctrl / ⌘ K</kbd>
         </label>
         <label class="selectbox"><span class="sr-only">Filter by industry</span>
           <select id="industry"><option value="">All industries</option></select>

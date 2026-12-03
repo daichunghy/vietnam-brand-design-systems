@@ -99,9 +99,17 @@ function initFilters() {
     $("#industry").addEventListener(eventName, renderBrands);
     $("#source").addEventListener(eventName, renderBrands);
   });
-  $("#search").addEventListener("keydown", (event) => {
-    if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") { event.preventDefault(); $("#search").focus(); }
-  });
+  document.addEventListener("keydown", focusDirectorySearch);
+}
+function focusDirectorySearch(event) {
+  if (event.defaultPrevented || event.isComposing || event.altKey || event.shiftKey ||
+      event.ctrlKey === event.metaKey || event.key.toLowerCase() !== "k") return;
+  const search = $("#search");
+  const target = event.target;
+  if ($("#detail-dialog").open || (target !== search && target instanceof HTMLElement &&
+      (target.isContentEditable || target.closest("input, textarea, select")))) return;
+  event.preventDefault();
+  search.focus();
 }
 function renderSwatches(colors) {
   if (!colors.length) return '<p class="notice">No color tokens were found in this brand file.</p>';
