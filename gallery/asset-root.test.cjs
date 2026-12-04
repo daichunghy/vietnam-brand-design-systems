@@ -82,3 +82,40 @@ test('All Pages brand guides link to the packaged provenance document', async ()
     assert.deepEqual(fs.readFileSync(artifactFile(link)), source, `Broken provenance link for ${slug}`);
   }
 });
+
+for (const [directory, route, , layout] of layouts) {
+  if (layout === 'Pages' && !process.argv[2]) continue;
+  for (const [input, expected] of [
+    ['retired,viettel,vinamilk,techcombank,zalo', 'viettel,vinamilk,techcombank'],
+    ['old-one,old-two,viettel,vinamilk', 'viettel,vinamilk'],
+    ['viettel,retired,viettel,vinamilk,techcombank', 'viettel,vinamilk,techcombank'],
+    ['retired,viettel,retired', null],
+  ]) {
+    test(layout + ' Compare resolves valid distinct brands in order: ' + input, async () => {
+      const location = new URL(route + 'compare.html?brands=' + input, 'https://example.test');
+      const html = fs.readFileSync(path.join(directory, 'compare.html'), 'utf8');
+      const assetRoot = html.match(/data-asset-root="([^"]+)"/)[1];
+      const grid = { innerHTML: '', style: { setProperty() {} } };
+      const back = {};
+      const requests = [];
+      const document = { documentElement: { dataset: { assetRoot } },
+        querySelector: () => grid, querySelectorAll: () => [back] };
+      const fetch = async url => {
+        const file = new URL(url).pathname.slice(layout === 'Pages' ? route.length : 1);
+        requests.push(file);
+        const body = fs.readFileSync(path.join(layout === 'Pages' ? directory : path.join(directory, '..'), file), 'utf8');
+        return { ok: true, text: async () => body, json: async () => JSON.parse(body) };
+      };
+      const script = fs.readFileSync(path.join(directory, 'compare.js'), 'utf8');
+      await vm.runInNewContext(script, { URL, URLSearchParams, document, fetch, location });
+      if (expected === null) {
+        assert.match(grid.innerHTML, /could not be found/);
+        assert.equal(back.href, undefined);
+        assert.deepEqual(requests, ['tokens/index.json']);
+      } else {
+        assert.equal([...grid.innerHTML.matchAll(/href='brand\.html\?brand=([^']+)'/g)].map(([, slug]) => slug).join(','), expected);
+        assert.equal(new URL(back.href).searchParams.get('compare'), expected);
+      }
+    });
+  }
+}
