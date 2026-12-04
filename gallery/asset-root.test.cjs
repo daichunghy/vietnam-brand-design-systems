@@ -38,3 +38,9 @@ for (const [directory, route, expected, layout] of layouts) {
     });
   }
 }
+
+test('Pages includes the provenance document linked by the brand guides', () => {
+  const source = path.join(__dirname, '..', 'docs', 'PROVENANCE.md');
+  const deployed = path.join(layouts[1][0], 'docs', 'PROVENANCE.md');
+  assert.deepEqual(fs.readFileSync(deployed), fs.readFileSync(source));
+});
