@@ -19,7 +19,7 @@ Vinamilk's updated identity uses a bold, modern wordmark with a blue and white c
 | White | `#FFFFFF` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Values marked approximate in the sources are working references reconstructed from public brand assets, not official guideline extracts. See the Sources section of the repo README.
+Vinamilk's 2023 identity launch is documented by the Government News portal and Vinamilk's investor presentation. These sources describe the blue/cream direction and design language but do not publish numeric HEX values; palette tokens remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 
@@ -96,3 +96,11 @@ When generating a design in the style of Vinamilk: lead with the primary color `
   --vinamilk-accent-4: #FFFFFF;
 }
 ```
+
+
+## Official sources and evidence limits
+
+- [Government News: Vinamilk embarks on global brand transformation](https://en.baochinhphu.vn/vinamilk-embarks-on-global-brand-transformation-marking-the-first-complete-rebrand-in-47-years-111230707141326922.htm) documents the 2023 wordmark redesign, brand personality, energized blue and soft cream, tropical secondary palette, custom type system, hand-drawn patterns and illustration library.
+- [Vinamilk: 1H2023 Earnings Presentation](https://www.vinamilk.com.vn/static/uploads/documents/bctc/1691482616_VNM_-_Earnings_presentation_1H2023_-_EN-882023.pdf#page=16) provides the company's investor-facing record of the identity refresh.
+
+The sources describe color direction, not numeric color specifications. Do not treat the repository's HEX values or suggested open-font alternatives as official brand values.

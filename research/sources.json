@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "checked_on": "2026-12-01",
+  "methodology": "A source supports only the claims listed. Qualitative evidence for a logo or brand story does not validate an exact sRGB/HEX token.",
+  "sources": [
+    {
+      "id": "techcombank-2019-strategy-deck",
+      "title": "Chiến lược và Kết quả Kinh doanh năm 2019",
+      "publisher": "Techcombank",
+      "published_date": "2020-02-26",
+      "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Cong_bo_KQKD_nam_2019_8d5a136695_4aa1e9b5d4.pdf#page=20",
+      "source_type": "official-corporate-presentation",
+      "language": "vi",
+      "supports": [
+        "Techcombank logo wordmark uses red for TECHCO and black for MBANK in the shown lockup",
+        "Red interlocking double-diamond mark and customer-centric brand positioning"
+      ],
+      "limitations": [
+        "Does not publish an sRGB/HEX specification for the red or black"
+      ]
+    },
+    {
+      "id": "techcombank-annual-report-2025",
+      "title": "Annual Report 2025",
+      "publisher": "Techcombank",
+      "published_year": 2026,
+      "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-2025-annual-report-eng.pdf#page=17",
+      "source_type": "official-annual-report",
+      "language": "en",
+      "supports": [
+        "Current brand story, 'Be Greater' promise and 'Change banking, Change lives' vision",
+        "2025 visual language includes red and blue diamond forms and customer-centric financial ecosystem narrative"
+      ],
+      "limitations": [
+        "Report visuals are not a formal color specification; no exact HEX values"
+      ]
+    },
+    {
+      "id": "techcombank-charter-2025",
+      "title": "Charter of Vietnam Technological & Commercial Joint Stock Bank (third amendment, 2025)",
+      "publisher": "Techcombank",
+      "published_year": 2025,
+      "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/charter-tcb-3nd-amendment-2025.pdf#page=2",
+      "source_type": "official-corporate-charter",
+      "language": "en",
+      "supports": [
+        "Official 2025 logo lockup: red double-diamond mark, TECHCOM in red and BANK in black"
+      ],
+      "limitations": [
+        "Does not publish exact sRGB/HEX values or full typography specifications"
+      ]
+    },
+    {
+      "id": "momo-brand-usage-guidelines",
+      "title": "Brand Usage & Guidelines",
+      "publisher": "MoMo Developers",
+      "url": "https://developers.momo.vn/v3/docs/payment/branding/brand-usage-agreement/",
+      "source_type": "official-brand-guideline",
+      "language": "en",
+      "supports": [
+        "Official MoMo logo composition and approved placement on signature pink background",
+        "Logo misuse restrictions and minimum-size rules"
+      ],
+      "limitations": [
+        "Does not publish exact sRGB/HEX values for the signature pink"
+      ]
+    },
+    {
+      "id": "momo-mini-app-branding-guidelines",
+      "title": "Branding Guidelines",
+      "publisher": "MoMo Developers",
+      "url": "https://developers.momo.vn/v3/docs/app-center/design-guideline/branding-guideline/",
+      "source_type": "official-brand-guideline",
+      "language": "en",
+      "supports": [
+        "Logo color rules: white wordmark/icon and pink-white or black-white icon variants",
+        "Logo spacing and minimum-size requirements"
+      ],
+      "limitations": [
+        "Does not publish exact sRGB/HEX values for the pink icon"
+      ]
+    },
+    {
+      "id": "viettel-rebranding-2021",
+      "title": "Viettel announces rebranding",
+      "publisher": "Viettel Group",
+      "published_date": "2021-01-08",
+      "url": "https://international.viettel.vn/news-detail/viettel-announces-rebranding",
+      "source_type": "official-brand-announcement",
+      "language": "en",
+      "supports": [
+        "2021 rebrand and new logo/slogan",
+        "Official announcement describes the new logo's main color as red",
+        "Slogan 'Your way' and brand-strategy rationale"
+      ],
+      "limitations": [
+        "Does not publish an exact sRGB/HEX value",
+        "Does not provide a full typography or UI token specification"
+      ]
+    },
+    {
+      "id": "vinamilk-rebrand-2023-gov",
+      "title": "Vinamilk embarks on global brand transformation, marking the first complete rebrand in 47 years",
+      "publisher": "Government News (VGP)",
+      "published_date": "2023-07-07",
+      "url": "https://en.baochinhphu.vn/vinamilk-embarks-on-global-brand-transformation-marking-the-first-complete-rebrand-in-47-years-111230707141326922.htm",
+      "source_type": "government-portal-brand-announcement",
+      "language": "en",
+      "supports": [
+        "2023 wordmark redesign and brand personality",
+        "Primary color direction: energized blue and soft cream; secondary palette inspired by local produce and ingredients",
+        "Custom typography, hand-drawn illustration and pattern library"
+      ],
+      "limitations": [
+        "Does not publish numeric HEX values or complete font files",
+        "Secondary reporting of a brand launch, not a technical brand-guideline PDF"
+      ]
+    },
+    {
+      "id": "vinamilk-investor-presentation-1h2023",
+      "title": "Vinamilk Earnings Presentation — First Half 2023",
+      "publisher": "Vinamilk",
+      "published_year": 2023,
+      "url": "https://www.vinamilk.com.vn/static/uploads/documents/bctc/1691482616_VNM_-_Earnings_presentation_1H2023_-_EN-882023.pdf#page=16",
+      "source_type": "official-investor-presentation",
+      "language": "en",
+      "supports": [
+        "Vinamilk's 2023 brand identity refresh and the strategic reason for the update"
+      ],
+      "limitations": [
+        "Investor presentation does not publish a full color or typography specification"
+      ]
+    },
+    {
+      "id": "vietnam-airlines-corporate-identity-2015",
+      "title": "Vietnam Airlines Brand Image — Corporate Identity",
+      "publisher": "Vietnam Airlines",
+      "published_year": 2015,
+      "url": "https://www.vietnamairlines.com/~/media/FilesDownload/AboutUs/Corporate-Identity/GSM-2017-Web.ashx#page=3",
+      "source_type": "official-corporate-identity-guide",
+      "language": "vi/en",
+      "supports": [
+        "Golden Lotus symbol and its 2002 introduction; 2015 identity refresh",
+        "Customized logotype, fixed logo lockups and positive/negative variants",
+        "Qualitative VNA blue and gold palette, with warmer/lighter refinements in 2015",
+        "Aircraft livery and cabin applications of blue, gold and cream"
+      ],
+      "limitations": [
+        "The cited pages describe color direction and applications; do not infer exact HEX values without checking technical color-specification pages"
+      ]
+    },
+    {
+      "id": "vietnam-airlines-corporate-identity-page",
+      "title": "Vietnam Airlines — Corporate Identity",
+      "publisher": "Vietnam Airlines",
+      "url": "https://www.vietnamairlines.com/jp/en/vietnam-airlines/about-us/corporate-identity",
+      "source_type": "official-brand-identity-page",
+      "language": "en",
+      "supports": [
+        "Current Golden Lotus identity and the cultural role of the lotus symbol"
+      ],
+      "limitations": [
+        "Overview page is not a complete numeric color or typography specification"
+      ]
+    }
+  ]
+}

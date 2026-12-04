@@ -1,75 +1,79 @@
-# Using the token layer (v1.1.0)
+# Using the token layer (DTCG 2025.10)
 
-The per-brand token layer exists so a design can be built from files, not
-by reading prose and retyping values. This page is the contract.
+The per-brand files are the machine-readable source for design tools and
+front-end projects. They use the Design Tokens Community Group (DTCG)
+Format Module 2025.10 value shapes.
 
 ## Files
 
 | Need | File |
 |---|---|
 | Discover brands and their files | `tokens/index.json` |
-| Design tokens (W3C DTCG) | `tokens/brands/<slug>.json` |
+| DTCG 2025.10 tokens | `tokens/brands/<slug>.json` |
 | CSS variables, ready to link | `tokens/brands/<slug>.css` |
 | Tailwind theme | `tokens/brands/<slug>.tailwind.js` |
-| Voice, imagery, do's and don'ts | `brands/<slug>.md` |
-| A page built only from the tokens | `examples/<slug>.html` |
-| Palette card image | `assets/palettes/<slug>.png` |
+| Research notes and design guidance | `brands/<slug>.md` |
+| Token-only showcase | `examples/<slug>.html` |
 
-The legacy all-brands files `tokens/tokens.json` and `tokens/tokens.css`
-are kept for compatibility. New work should use the per-brand files: one
-brand's CSS no longer drags the other 25 brands' variables into a project.
+The legacy all-brand files `tokens/tokens.json` and
+`tokens/tokens.css` remain for compatibility. The legacy JSON is a
+simple palette map, not a DTCG token file. New integrations should use
+the per-brand JSON or CSS files.
 
-## Token anatomy
+## Value shapes
 
-Per-brand JSON follows the W3C Design Tokens Community Group format:
-every token is an object with `$value`, `$type` and `$description`, so the
-files can be fed to Style Dictionary or any DTCG-aware tool directly.
+Color values use an sRGB object. Components are normalized to the
+0 to 1 range; the six-digit hex is a fallback for tools that need it.
 
-Groups per brand:
-
-- `color.primary`, `color.accent.<name>`: documented brand colors, values
-  identical to `brands/<slug>.md` section 2 and to the legacy token files.
-- `color.on-primary`, `color.primary-hover`, `color.primary-active`:
-  derived by this repo (contrast computation and darkening). They carry
-  `$extensions.vn.source: "derived"` and a description showing the math.
-- `color.surface`, `color.text` (and `color.surface-warm` where a brand
-  documents a cream): role assignments for the documented White, Dark Gray
-  and Cream values.
-- `font.family`: the open font alternatives named in the brand file,
-  section 3, in that file's order. `font.scale`: a type scale with sizes,
-  line heights and weights. For 25 brands this is the repo default scale;
-  for be it is the scale observed on the brand's public website. The
-  source is stated in each file.
-- `spacing`, `radius`, `shadow`: repo defaults that complete the system.
-  Radius uses a sharp, default or rounded profile per brand, following
-  the corner character described in the brand file's section 5 where
-  documented (Techcombank sharp, MoMo rounded).
-
-## The labeling rule
-
-`$extensions.vn.source` is `documented` or `derived` on every color and
-font token. Documented means the value appears in the brand's prose file.
-Derived means this repo computed it so the system is usable end to end.
-Derived values are safe design defaults; they must never be quoted to a
-client or user as official brand values.
-
-## Examples
-
-Every brand has `examples/<slug>.html`, a showcase generated from that
-brand's CSS file: header in primary with on-primary text, the full accent
-set as chips, the type scale, and a card with button states (hover and
-active use the derived shades). The validation script fails if an example
-contains a hex value that is not in its brand's token set.
-
-## Validating
-
+```json
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "color": {
+    "primary": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.8901960784, 0.0941176471, 0.2156862745],
+        "hex": "#E31837"
+      }
+    }
+  }
+}
 ```
+
+Dimensions use a numeric value and an explicit `px` or `rem` unit.
+Shadows use the DTCG composite shape: color, offsetX, offsetY, blur,
+spread, and optional inset. Font-family and font-weight tokens use
+their DTCG primitive value forms.
+
+## Provenance labels
+
+Each token carries `$extensions.vn.source` and
+`$extensions.vn.source_urls`.
+
+| Status | Meaning |
+|---|---|
+| `official` | Taken directly from a current official guideline or asset |
+| `observed` | Observed on an official public website or product |
+| `approximate` | Sampled or reconstructed from a cited source; not an exact official value |
+| `unverified` | No direct source URL is recorded yet; treat as a working reference |
+| `derived` | Computed by this repository; not an official brand value |
+| `repo-default` | A repository default used to make examples buildable |
+
+At this revision, existing palette and font entries without item-level
+citations are deliberately marked `unverified`. Do not describe them
+as official brand values. Derived values and repository defaults are
+also identified separately. Add direct source URLs before changing an
+entry to `official`, `observed`, or `approximate`.
+
+## Validation
+
+```bash
+python3 scripts/validate.py
 python3 scripts/validate_tokens.py
 ```
 
-Checks the whole token layer: every per-brand JSON parses and follows
-the DTCG shape, CSS and Tailwind files agree with the JSON primary,
-examples reference their brand CSS and stay inside the brand's values,
-and the manifest matches the brand guides on disk. The older
-`scripts/validate.py` still covers the prose layer (hex agreement
-between Markdown tables, legacy tokens and palette cards).
+The token validator checks the DTCG value shapes used here, source
+metadata, manifest parity, CSS and Tailwind primary values, and
+examples that use colors outside their own brand token set. It is a
+focused repository validator, not a full DTCG implementation.

@@ -13,7 +13,32 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
       - name: Validate content and tokens
         run: |
           python3 scripts/validate.py
           python3 scripts/validate_tokens.py
+      - name: Validate gallery and detail pages
+        run: |
+          python3 gallery/validate.py
+          node --test gallery/brand-detail.test.cjs
+          node --check gallery/app.js
+          node --check gallery/brand.js
+          node --check gallery/compare.js
+      - name: Assemble and smoke-check Pages artifact
+        run: |
+          mkdir -p _site/assets
+          cp gallery/index.html gallery/styles.css gallery/app.js gallery/brand.html gallery/brand.css gallery/brand.js gallery/compare.html gallery/compare.css gallery/compare.js _site/
+          cp -R tokens _site/tokens
+          cp -R research _site/research
+          cp -R brands _site/brands
+          cp -R examples _site/examples
+          cp -R assets/palettes _site/assets/palettes
+          test -f _site/index.html
+          test -f _site/brand.html
+          test -f _site/compare.html
+          test -f _site/tokens/index.json
+          test -f _site/research/sources.json
+          test -f _site/assets/palettes/techcombank.png

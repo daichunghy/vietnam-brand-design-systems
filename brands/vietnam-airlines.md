@@ -18,7 +18,7 @@ The Vietnam Airlines logo features a stylized golden lotus, symbolizing Vietname
 | White | `#FFFFFF` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Values marked approximate in the sources are working references reconstructed from public brand assets, not official guideline extracts. See the Sources section of the repo README.
+Vietnam Airlines' official corporate identity guide documents the Golden Lotus, logo lockups and qualitative blue/gold/cream palette. The guide's descriptive color language does not verify the repository's numeric HEX values, which remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 
@@ -96,3 +96,11 @@ When generating a design in the style of Vietnam Airlines: lead with the primary
   --vietnam-airlines-accent-3: #FFFFFF;
 }
 ```
+
+
+## Official sources and evidence limits
+
+- [Vietnam Airlines: Brand Image - Corporate Identity](https://www.vietnamairlines.com/~/media/FilesDownload/AboutUs/Corporate-Identity/GSM-2017-Web.ashx#page=3) is the public 2015 identity guide. It documents the Golden Lotus symbol, custom wordmark, fixed logo configurations, and the VNA blue/gold palette with cream and aircraft/cabin applications.
+- [Vietnam Airlines: Corporate Identity](https://www.vietnamairlines.com/jp/en/vietnam-airlines/about-us/corporate-identity) provides the current Golden Lotus brand overview.
+
+Use the source guide for logo structure and broad color direction. The numeric HEX tokens remain working approximations until checked against a technical color specification or reproducible sampling method.

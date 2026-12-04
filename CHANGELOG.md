@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Converted all 26 per-brand JSON files to DTCG Format Module 2025.10 value shapes, including sRGB colors, dimensions and composite shadows.
+- Added explicit provenance statuses and source URL fields; values without item-level citations remain unverified.
+- Strengthened validation for DTCG value shapes, provenance metadata, manifest parity, CSS/Tailwind exports and examples.
+- Corrected the skill, usage, contributor and brand-guide documentation to distinguish unverified references, derived values and repository defaults.
+
+
 ## 1.2.0 - 2026-11-30
 
 - GitHub Actions validation: `.github/workflows/validate.yml` runs
