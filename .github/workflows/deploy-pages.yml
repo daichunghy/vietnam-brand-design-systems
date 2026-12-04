@@ -8,6 +8,7 @@ on:
       - "tokens/**"
       - "research/**"
       - "brands/**"
+      - "docs/PROVENANCE.md"
       - "assets/palettes/**"
       - "examples/**"
       - "scripts/build_pages.py"
@@ -42,6 +43,7 @@ jobs:
           test -f _site/compare.html
           test -f _site/tokens/index.json
           test -f _site/research/sources.json
+          test -f _site/docs/PROVENANCE.md
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

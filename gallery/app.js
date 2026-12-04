@@ -22,6 +22,21 @@ let brands = [];
 let toastTimer;
 const compared = new Set();
 
+function restoreCompareSelection() {
+  const valid = new Set(brands.map(brand => brand.slug));
+  const slugs = new URLSearchParams(location.search).get("compare") || "";
+  for (const slug of slugs.split(",")) {
+    if (valid.has(slug)) compared.add(slug);
+    if (compared.size === 3) break;
+  }
+}
+function saveCompareSelection() {
+  const url = new URL(location.href);
+  if (compared.size) url.searchParams.set("compare", [...compared].join(","));
+  else url.searchParams.delete("compare");
+  history.replaceState(history.state, "", url);
+}
+
 async function fetchJSON(path) {
   const response = await fetch(asset(path));
   if (!response.ok) throw new Error("Could not load " + path + " (" + response.status + ")");
@@ -205,7 +220,9 @@ async function init() {
     $("#token-total").textContent = totalTokens.toLocaleString("en-US");
     $("#color-total").textContent = totalColors.toLocaleString("en-US");
     initFilters();
+    restoreCompareSelection();
     renderBrands();
+    updateCompareTray();
   } catch (error) {
     $("#brand-grid").innerHTML = `<div class="loading-card">Could not load the collection: ${escapeHTML(error.message)}</div>`;
   }
@@ -218,6 +235,7 @@ $("#brand-grid").addEventListener("click", (event) => {
   else if (compared.size < 3) compared.add(slug);
   else { showToast("Compare up to three brands at a time"); return; }
   syncComparePick(pick, compared.has(slug));
+  saveCompareSelection();
   updateCompareTray();
 });
 $("#compare-selection").addEventListener("click", event => {
@@ -230,6 +248,7 @@ $("#compare-selection").addEventListener("click", event => {
   const shouldRestoreFocus = document.activeElement === remove;
   compared.delete(slug);
   syncComparePick(cardPick, false);
+  saveCompareSelection();
   updateCompareTray();
   if (shouldRestoreFocus) {
     const remaining = $("#compare-selection").querySelectorAll("[data-remove-compare]");

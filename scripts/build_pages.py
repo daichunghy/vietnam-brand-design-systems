@@ -25,6 +25,9 @@ def build(output: Path) -> None:
         copy2(ROOT / "gallery" / name, output / name)
     for name in DIRECTORIES:
         copytree(ROOT / name, output / name)
+    # Brand guides link to this reference relative to their own path.
+    (output / "docs").mkdir()
+    copy2(ROOT / "docs/PROVENANCE.md", output / "docs/PROVENANCE.md")
 
 
 if __name__ == "__main__":
