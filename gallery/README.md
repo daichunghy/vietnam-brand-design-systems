@@ -24,7 +24,9 @@ Open <http://localhost:8000/gallery/>. For example, open
 study or select two or three systems in the directory to compare them.
 
 The gallery reads `tokens/index.json` and the per-brand token files at
-runtime. It does not duplicate or rewrite token values.
+runtime. It does not duplicate or rewrite token values. The directory accepts
+Vietnamese search terms with or without accents (for example, `the gioi di dong`);
+results keep their original Vietnamese spelling.
 
 ## GitHub Pages
 
