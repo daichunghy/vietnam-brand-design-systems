@@ -6,3 +6,21 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 
 .brand-card{position:relative;padding-bottom:42px}.compare-pick{position:absolute;bottom:12px;right:14px;border:1px solid var(--line);border-radius:99px;background:#17211b;color:#aab7ac;padding:6px 10px;font:8px "DM Mono",monospace;cursor:pointer}.compare-pick:hover,.compare-pick.selected{border-color:var(--lime);color:var(--lime);background:rgba(201,242,123,.08)}.compare-tray{position:sticky;bottom:16px;z-index:15;display:flex;align-items:center;justify-content:space-between;gap:20px;background:rgba(19,29,23,.97);border:1px solid rgba(201,242,123,.3);box-shadow:0 15px 40px rgba(0,0,0,.35);padding:14px 18px;border-radius:10px;margin-bottom:22px;backdrop-filter:blur(15px)}.compare-tray[hidden]{display:none}.compare-tray div{display:flex;align-items:center;gap:14px}.compare-tray strong{font:11px "DM Mono",monospace;color:var(--lime)}.compare-tray span{font-size:11px;color:#aebbb1}.compare-tray button{border:0;border-radius:6px;background:var(--lime);color:#10170e;padding:10px 13px;font-size:10px;font-weight:700;cursor:pointer}.compare-tray button:disabled{opacity:.55;cursor:not-allowed}@media(max-width:600px){.compare-tray{align-items:stretch;flex-direction:column;gap:10px}.compare-tray div{align-items:flex-start;flex-direction:column;gap:3px}.compare-tray button{width:100%}.brand-card{padding-bottom:48px}}
+/* Keep the focus indicator on the control wrapper, including native selects. */
+.searchbox:focus-within,.selectbox:focus-within{outline:2px solid var(--lime);outline-offset:2px}
+@media(forced-colors:active){.searchbox:focus-within,.selectbox:focus-within{outline-color:Highlight}}
+
+/* Keep selected brands available while their cards are filtered out. */
+.compare-summary{min-width:0;flex-wrap:wrap}
+.compare-selection{display:flex;flex-wrap:wrap;gap:5px;min-width:0;margin:0;padding:0;list-style:none}
+.compare-selection li{max-width:100%;min-width:0}
+.compare-selection button{display:inline-flex;align-items:center;gap:6px;min-height:26px;max-width:100%;padding:4px 8px;border:1px solid var(--line);background:#17211b;color:#e1ebe1;text-align:left;overflow-wrap:anywhere}
+.compare-selection button span{color:inherit}
+.compare-selection button span:last-child{flex:none;color:var(--lime)}
+.compare-selection button:focus-visible,#compare-open:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+@media(max-width:600px){.compare-selection button{width:auto}}
+@media(forced-colors:active){.compare-selection button:focus-visible,#compare-open:focus-visible{outline-color:Highlight}}
+
+/* Keep the label stable; the icon and aria-pressed signal selection. */
+.compare-pick::before{content:"+ " / ""}
+.compare-pick[aria-pressed="true"]::before{content:"✓ " / ""}
