@@ -39,8 +39,46 @@ for (const [directory, route, expected, layout] of layouts) {
   }
 }
 
-test('Pages includes the provenance document linked by the brand guides', () => {
-  const source = path.join(__dirname, '..', 'docs', 'PROVENANCE.md');
-  const deployed = path.join(layouts[1][0], 'docs', 'PROVENANCE.md');
-  assert.deepEqual(fs.readFileSync(deployed), fs.readFileSync(source));
+test('All Pages brand guides link to the packaged provenance document', async () => {
+  const [directory, route] = layouts[1];
+  const origin = 'https://example.test';
+  const deployRoot = new URL(route, origin);
+  const rootAttribute = fs.readFileSync(path.join(directory, 'brand.html'), 'utf8')
+    .match(/data-asset-root="([^"]+)"/)?.[1];
+  const script = fs.readFileSync(path.join(directory, 'brand.js'), 'utf8');
+  const artifactFile = url => {
+    const {origin: actualOrigin, pathname} = new URL(url);
+    assert.equal(actualOrigin, deployRoot.origin);
+    assert.ok(pathname.startsWith(route), `URL escaped the project path: ${url}`);
+    return path.join(directory, pathname.slice(route.length));
+  };
+  const {brands} = JSON.parse(fs.readFileSync(path.join(directory, 'tokens/index.json')));
+  assert.ok(brands.length > 0);
+  const source = fs.readFileSync(path.join(__dirname, '..', 'docs', 'PROVENANCE.md'));
+  for (const {slug} of brands) {
+    const elements = new Map();
+    const document = {
+      documentElement: {dataset: {assetRoot: rootAttribute}},
+      querySelector(selector) {
+        if (!elements.has(selector)) elements.set(selector, {
+          innerHTML: '', value: '', style: {setProperty() {}}, addEventListener() {},
+        });
+        return elements.get(selector);
+      },
+      querySelectorAll() { return []; },
+    };
+    const fetch = async url => {
+      const body = fs.readFileSync(artifactFile(url), 'utf8');
+      return {ok: true, text: async () => body, json: async () => JSON.parse(body)};
+    };
+    const location = new URL('brand.html?brand=' + encodeURIComponent(slug), deployRoot);
+    await vm.runInNewContext(script, {URL, URLSearchParams, document, fetch, location, window: {}});
+    assert.equal(document.querySelector('.detail-main').innerHTML, '', `Could not render ${slug}`);
+    const html = document.querySelector('#full-guide').innerHTML;
+    const link = [...html.matchAll(/href="([^"]+)"/g)]
+      .map(([, href]) => href)
+      .find(href => new URL(href, location).pathname.endsWith('/docs/PROVENANCE.md'));
+    assert.ok(link, `No provenance link rendered for ${slug}`);
+    assert.deepEqual(fs.readFileSync(artifactFile(link)), source, `Broken provenance link for ${slug}`);
+  }
 });
