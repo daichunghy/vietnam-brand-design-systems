@@ -113,7 +113,10 @@ for (const [directory, route, , layout] of layouts) {
         assert.equal(back.href, undefined);
         assert.deepEqual(requests, ['tokens/index.json']);
       } else {
-        assert.equal([...grid.innerHTML.matchAll(/href='brand\.html\?brand=([^']+)'/g)].map(([, slug]) => slug).join(','), expected);
+        const details = [...grid.innerHTML.matchAll(/href='(brand\.html[^']+)'/g)]
+          .map(([, href]) => new URL(href.replaceAll('&amp;', '&'), location));
+        assert.equal(details.map(url => url.searchParams.get('brand')).join(','), expected);
+        assert.ok(details.every(url => url.searchParams.get('compare') === expected));
         assert.equal(new URL(back.href).searchParams.get('compare'), expected);
       }
     });
