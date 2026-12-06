@@ -5,22 +5,29 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Brands](https://img.shields.io/badge/brands-26-blue) ![Format](https://img.shields.io/badge/format-Markdown%20%2B%20JSON%20%2B%20CSS-green) ![For](https://img.shields.io/badge/for-AI%20design%20agents-purple)
 [![Validate](https://github.com/daichunghy/vietnam-brand-design-systems/actions/workflows/validate.yml/badge.svg)](https://github.com/daichunghy/vietnam-brand-design-systems/actions/workflows/validate.yml)
 
-A curated, machine-readable reference of the **design systems of 26 major
-Vietnamese brands**: brand colors, typography, visual language and personality,
-organized so that **AI design agents** (and humans) can design interfaces,
-slides, landing pages and mockups that actually look like the brand.
+An independent design reference for 26 Vietnamese brands. Browse brand guides,
+compare palettes and typography, or use per-brand CSS and design tokens in a
+prototype. The values are working references, not official brand guidelines.
 
-> Vietnamese summary: Bộ sưu tập hệ thống thiết kế của 26 thương hiệu lớn tại
-> Việt Nam (màu sắc, chữ, ngôn ngữ hình ảnh), đóng gói dạng skill cho AI agent
-> dùng khi thiết kế giao diện, slide và ấn phẩm theo đúng nhận diện thương hiệu.
+> Tra cứu màu sắc, kiểu chữ và ngôn ngữ hình ảnh của 26 thương hiệu Việt Nam.
+> Kiểm tra mức độ xác thực trước khi dùng cho sản phẩm thật.
 
-## Why this exists
+## Start here
 
-Ask an AI agent to "make a landing page in Techcombank style" and it will guess
-the red, guess the font, and produce something vaguely bank-like. This repo
-fixes that: it gives the agent working palette references with explicit source status,
-typography direction and design tokens in formats it can consume directly
-(Markdown, CSS variables, DTCG 2025.10 design-token JSON).
+| If you want to... | Start with |
+| --- | --- |
+| Find a brand and its palette | The [brand index](#brand-index) below |
+| Compare colors, type and source confidence | [Preview the atlas locally](gallery/README.md#preview-locally) |
+| Give an AI agent usable design references | [Agent instructions](SKILL.md) and the selected brand guide |
+| Check what a source actually supports | [Provenance guide](docs/PROVENANCE.md) |
+
+## Try one brand
+
+Open [Techcombank's guide](brands/techcombank.md), then inspect its
+[per-brand tokens](tokens/brands/techcombank.json). Official sources support the
+qualitative use of red, but the exact primary HEX is marked unverified. For a
+prototype, use the [Techcombank CSS](tokens/brands/techcombank.css) and see the
+[example HTML source](examples/techcombank.html).
 
 ## Brand index
 
@@ -92,10 +99,11 @@ npx skills add daichunghy/vietnam-brand-design-systems
 - **Muse / Muse skills**: copy this folder into your skills directory,
   the agent will load `SKILL.md` and pull the per-brand files on demand.
 - **Any LLM agent**: give the agent the repo URL and the brand file for the
-  brand you are designing for, plus `tokens/tokens.css` or
-  `tokens/tokens.json` for exact values.
-- **Design tools & code**: import `tokens/tokens.css` directly, or convert
-  `tokens/tokens.json` with Style Dictionary.
+  brand you are designing for, plus its per-brand token JSON for values and
+  provenance.
+- **Design tools & code**: use the per-brand CSS or DTCG 2025.10 JSON in
+  [the token index](tokens/index.json). The top-level `tokens/tokens.json`
+  is a legacy palette export, not DTCG.
 
 ## Repository structure
 
@@ -105,6 +113,8 @@ npx skills add daichunghy/vietnam-brand-design-systems
 ├── README.md           # This file
 ├── brands/             # One Markdown file per brand (26)
 ├── tokens/
+│   ├── index.json      # Per-brand export paths
+│   ├── brands/         # DTCG JSON, CSS and Tailwind exports
 │   ├── tokens.json     # All brands, legacy palette JSON (not DTCG)
 │   └── tokens.css      # All brands as CSS custom properties
 └── assets/
