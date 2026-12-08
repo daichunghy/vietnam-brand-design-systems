@@ -245,5 +245,13 @@ test('all compare view links retain the resolved picks on the source and Pages m
       assert.equal(url.searchParams.get('compare'),'zalo,techcombank');
     }
     assert.equal((grid.innerHTML.match(/class='compare-card'/g)||[]).length,2);
+    assert.deepEqual([...grid.innerHTML.matchAll(/href='(brand\.html[^']+)'/g)].map(([, href]) => {
+      const url = new URL(href.replaceAll('&amp;', '&'), location);
+      return [url.pathname, url.searchParams.get('brand'), url.searchParams.get('compare')];
+    }), [
+      [route + 'brand.html', 'zalo', 'zalo,techcombank'],
+      [route + 'brand.html', 'techcombank', 'zalo,techcombank'],
+    ]);
+
   }
 });
