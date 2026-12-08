@@ -112,3 +112,44 @@ for (const [scenario, modernOK, legacyResult, expected] of [
     assert.equal(document.activeElement, button);
   });
 }
+
+test('brand detail directory links restore only valid ordered picks on both mounts', async () => {
+  const html = fs.readFileSync(path.join(__dirname, 'brand.html'), 'utf8');
+  for (const [route, assetRoot] of [
+    ['/gallery/', '../'],
+    ['/vietnam-brand-design-systems/', './'],
+  ]) {
+    for (const [query, expected] of [
+      ['', null],
+      ['&compare=retired,zalo,zalo,techcombank,momo,fpt', 'zalo,techcombank,momo'],
+      ['&compare=retired,also-retired', null],
+    ]) {
+      const location = new URL(route + 'brand.html?brand=zalo' + query, 'https://atlas.test');
+      const nav = [...html.matchAll(/<a[^>]+data-return-directory/g)].map(() => ({href: './'}));
+      const elements = new Map();
+      const document = {
+        documentElement: {dataset: {assetRoot}},
+        querySelector(selector) {
+          if (!elements.has(selector)) elements.set(selector, {addEventListener() {}, style: {setProperty() {}}, innerHTML: '', value: ''});
+          return elements.get(selector);
+        },
+        querySelectorAll(selector) { return selector === '[data-return-directory]' ? nav : []; },
+      };
+      const fetch = async asset => {
+        const sourcePrefix = assetRoot === '../' ? '/' : route;
+        const pathname = new URL(asset).pathname;
+        assert.ok(pathname.startsWith(sourcePrefix));
+        const content = fs.readFileSync(path.join(root, pathname.slice(sourcePrefix.length)), 'utf8');
+        return {ok: true, json: async () => JSON.parse(content), text: async () => content};
+      };
+      await vm.runInNewContext(source, {document, fetch, URL, URLSearchParams, window: {}, location});
+      assert.equal(document.querySelector('.detail-main').innerHTML, '');
+      assert.equal(nav.length, 3);
+      for (const link of nav) {
+        const url = new URL(link.href, location);
+        assert.equal(url.pathname, route);
+        assert.equal(url.searchParams.get('compare'), expected);
+      }
+    }
+  }
+});
