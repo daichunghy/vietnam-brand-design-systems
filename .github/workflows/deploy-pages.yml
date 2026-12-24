@@ -1,18 +1,7 @@
 name: Deploy brand gallery
 
+# Manual only until GitHub Pages is enabled in Settings > Pages (source: GitHub Actions).
 on:
-  push:
-    branches: [main]
-    paths:
-      - "gallery/**"
-      - "tokens/**"
-      - "research/**"
-      - "brands/**"
-      - "docs/PROVENANCE.md"
-      - "assets/palettes/**"
-      - "examples/**"
-      - "scripts/build_pages.py"
-      - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
 permissions:
