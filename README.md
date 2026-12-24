@@ -12,12 +12,14 @@ prototype. The values are working references, not official brand guidelines.
 > Tra cứu màu sắc, kiểu chữ và ngôn ngữ hình ảnh của 26 thương hiệu Việt Nam.
 > Kiểm tra mức độ xác thực trước khi dùng cho sản phẩm thật.
 
+**[Open the live demo](https://daichunghy.github.io/vietnam-brand-design-systems/)** - no install needed.
+
 ## Start here
 
 | If you want to... | Start with |
 | --- | --- |
 | Find a brand and its palette | The [brand index](#brand-index) below |
-| Compare colors, type and source confidence | [Preview the atlas locally](gallery/README.md#preview-locally) |
+| Compare colors, type and source confidence | [Open the live comparison](https://daichunghy.github.io/vietnam-brand-design-systems/compare.html) or [preview locally](gallery/README.md#preview-locally) |
 | Give an AI agent usable design references | [Agent instructions](SKILL.md) and the selected brand guide |
 | Check what a source actually supports | [Provenance guide](docs/PROVENANCE.md) |
 
