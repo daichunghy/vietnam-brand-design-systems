@@ -11,11 +11,13 @@
         "hex": "#1A94FF"
       },
       "$type": "color",
-      "$description": "Working primary reference listed in brands/tiki.md section 2. Source URL not yet recorded.",
+      "$description": "Tiki blue #1A94FF, as hard-coded in Tiki's @tiki.vn/tini-ui 0.17.0 (December 2022).",
       "$extensions": {
-        "vn.source": "unverified",
-        "vn.source_urls": [],
-        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+        "vn.source": "observed",
+        "vn.source_urls": [
+          "https://registry.npmjs.org/@tiki.vn/tini-ui/-/tini-ui-0.17.0.tgz"
+        ],
+        "vn.provenance_note": "Read from the icon colours in package/es/{tabs,chip,stepper}/index.js of Tiki's own TiniApp design system. It predates Tiki's August 2023 rebrand, so confirm it before treating it as the current brand colour. Accessed 2026-12-24."
       }
     },
     "on-primary": {
@@ -728,6 +730,16 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for Tiki. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "Tiki"
+    "vn.brand": "Tiki",
+    "vn.brand_evidence": [
+      {
+        "claim": "Tiki changed its brand identity on 15 August 2023.",
+        "source_ids": [
+          "tiki-rebrand-2023"
+        ],
+        "scope": "colour-and-identity-direction",
+        "limitations": "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      }
+    ]
   }
 }

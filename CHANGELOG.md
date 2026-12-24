@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Verified colour tokens for Viettel, FPT, Zalo and MoMo as `official`, and Tiki blue as `observed`, with source URLs and access dates.
+- **Changed values:** FPT Blue `#00A0E3` to `#0066B3` and Viettel Light Gray `#F5F5F5` to `#F2F2F2`, to match the brands' published specifications.
+- Added qualitative brand evidence for 11 more brands, and noted that Xanh SM is now Green SM.
 - Converted all 26 per-brand JSON files to DTCG Format Module 2025.10 value shapes, including sRGB colors, dimensions and composite shadows.
 - Added explicit provenance statuses and source URL fields; values without item-level citations remain unverified.
 - Strengthened validation for DTCG value shapes, provenance metadata, manifest parity, CSS/Tailwind exports and examples.

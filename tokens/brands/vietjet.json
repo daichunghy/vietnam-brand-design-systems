@@ -727,6 +727,16 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for Vietjet Air. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "Vietjet Air"
+    "vn.brand": "Vietjet Air",
+    "vn.brand_evidence": [
+      {
+        "claim": "Vietjet states that red and yellow, the national colours, are its base colours.",
+        "source_ids": [
+          "vietjet-planes-feature"
+        ],
+        "scope": "colour-and-identity-direction",
+        "limitations": "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      }
+    ]
   }
 }

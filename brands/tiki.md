@@ -18,7 +18,7 @@ Tiki uses a compact, friendly blue wordmark with a distinctive orange accent. It
 | Dark Gray | `#333333` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+Primary `#1A94FF` is `observed` in Tiki's [`@tiki.vn/tini-ui`](https://registry.npmjs.org/@tiki.vn/tini-ui/-/tini-ui-0.17.0.tgz) package from December 2022. Tiki changed its identity in August 2023, so confirm the value before presenting it as current. The other palette tokens remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 

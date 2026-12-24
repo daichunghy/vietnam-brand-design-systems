@@ -728,6 +728,16 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for Xanh SM. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "Xanh SM"
+    "vn.brand": "Xanh SM",
+    "vn.brand_evidence": [
+      {
+        "claim": "On 13 April 2026 GSM renamed Xanh SM to Green SM to align the identity across markets.",
+        "source_ids": [
+          "greensm-rename-2026"
+        ],
+        "scope": "colour-and-identity-direction",
+        "limitations": "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      }
+    ]
   }
 }

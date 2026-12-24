@@ -759,6 +759,16 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for Highlands Coffee. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "Highlands Coffee"
+    "vn.brand": "Highlands Coffee",
+    "vn.brand_evidence": [
+      {
+        "claim": "The November 2022 logo refresh replaced the earlier red, coffee brown and golden brown with a single red on a transparent background.",
+        "source_ids": [
+          "highlands-logo-refresh-2022"
+        ],
+        "scope": "colour-and-identity-direction",
+        "limitations": "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      }
+    ]
   }
 }

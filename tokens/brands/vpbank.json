@@ -728,6 +728,16 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for VPBank. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "VPBank"
+    "vn.brand": "VPBank",
+    "vn.brand_evidence": [
+      {
+        "claim": "VPBank's 2022 logo keeps the traditional red and green, with a brighter green.",
+        "source_ids": [
+          "vpbank-repositioning-2022"
+        ],
+        "scope": "colour-and-identity-direction",
+        "limitations": "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      }
+    ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "checked_on": "2026-12-01",
+  "checked_on": "2026-12-24",
   "methodology": "A source supports only the claims listed. Qualitative evidence for a logo or brand story does not validate an exact sRGB/HEX token.",
   "sources": [
     {
@@ -161,6 +161,262 @@
       ],
       "limitations": [
         "Overview page is not a complete numeric color or typography specification"
+      ]
+    },
+    {
+      "id": "viettel-group-brand-page",
+      "title": "Viettel Group Brand",
+      "publisher": "Viettel Group",
+      "url": "https://viettel.com.vn/en/about-viettel/viettel-group-brand/",
+      "source_type": "official-brand-identity-page",
+      "language": "en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "PANTONE, CMYK, RGB and HEX for Viettel red #EE0033, light gray #F2F2F2, middle gray #B5B5B5, heavy gray #44494D and black #000000"
+      ],
+      "limitations": [
+        "The published palette contains no yellow"
+      ]
+    },
+    {
+      "id": "fpt-brand-handbook-2023",
+      "title": "So tay thuong hieu Tap doan FPT (FPT Group brand handbook), v3.0",
+      "publisher": "FPT Corporation",
+      "url": "https://fpt.com/files/STTH%20FPT_20230929.pdf",
+      "source_type": "official-brand-guideline",
+      "language": "vi",
+      "accessed": "2026-12-24",
+      "supports": [
+        "CMYK, PANTONE, RGB and HEX for FPT Blue #0066B3, FPT Orange #F37021, FPT Green #0DB14B and FPT White #FFFFFF"
+      ],
+      "limitations": [
+        "Effective 4 October 2023; a later revision may exist",
+        "The logo palette contains no yellow"
+      ]
+    },
+    {
+      "id": "vng-colour-palettes",
+      "title": "Colour palettes",
+      "publisher": "VNG Group",
+      "url": "https://vng.com.vn/guidelines/brand/colour-palettes.html",
+      "source_type": "official-brand-guideline",
+      "language": "en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "HEX and RGB for Zalo's product colour #0068FF within the VNG identity"
+      ],
+      "limitations": [
+        "Covers VNG's corporate palette, not Zalo's product UI palette"
+      ]
+    },
+    {
+      "id": "momo-partners-brandbook-colors",
+      "title": "MoMo color palette",
+      "publisher": "MoMo (M_Service); site by M - N Associates",
+      "url": "https://momopartners.m-n.associates/en/colors/momo-color-palette/",
+      "source_type": "brand-partner-guideline",
+      "language": "en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "MoMo Pink #A50064, white #FFFFFF and black #000000 as primary colours, plus extended palettes"
+      ],
+      "limitations": [
+        "Hosted on the design agency's domain rather than a momo.vn domain"
+      ]
+    },
+    {
+      "id": "momo-kits-foundation",
+      "title": "@momo-kits/foundation 0.170.14",
+      "publisher": "MoMo (M_Service)",
+      "url": "https://registry.npmjs.org/@momo-kits/foundation/-/foundation-0.170.14.tgz",
+      "source_type": "official-design-system-package",
+      "language": "en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "pink_MoMo_Branding: '#a50064' in Consts/colors+spacing+radius.ts; maintainers use mservice.com.vn addresses"
+      ],
+      "limitations": [
+        "The app UI primary in the same package is a different pink, #EB2F96"
+      ]
+    },
+    {
+      "id": "tiki-tini-ui",
+      "title": "@tiki.vn/tini-ui 0.17.0",
+      "publisher": "Tiki",
+      "url": "https://registry.npmjs.org/@tiki.vn/tini-ui/-/tini-ui-0.17.0.tgz",
+      "source_type": "official-design-system-package",
+      "language": "en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "#1A94FF used as the active and icon colour in Tiki's TiniApp design system"
+      ],
+      "limitations": [
+        "Published December 2022, before the August 2023 rebrand"
+      ]
+    },
+    {
+      "id": "vingroup-annual-report-2024",
+      "title": "Vingroup Annual Report 2024",
+      "publisher": "Vingroup",
+      "url": "https://ircdn.vingroup.net/storage/Uploads/0_Bao%20cao%20thuong%20nien/2024/ENG_%20Vingroup%20AR24_250418.pdf",
+      "source_type": "official-brand-source",
+      "language": "en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "Vingroup's logo is a bird flying toward the sun in red and yellow, the colours of the national flag."
+      ],
+      "limitations": [
+        "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      ]
+    },
+    {
+      "id": "tgdd-mwg-logo-meaning",
+      "title": "MWG logo meaning",
+      "publisher": "The Gioi Di Dong",
+      "url": "https://www.thegioididong.com/hoi-dap/y-nghia-logo-cua-the-gioi-di-dong-la-gi-651567",
+      "source_type": "official-brand-source",
+      "language": "vi",
+      "accessed": "2026-12-24",
+      "supports": [
+        "The MWG logo uses yellow and black as its two main colours; sub-brand variants may differ."
+      ],
+      "limitations": [
+        "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      ]
+    },
+    {
+      "id": "highlands-logo-refresh-2022",
+      "title": "Highlands Coffee Is Ours",
+      "publisher": "Highlands Coffee",
+      "url": "https://www.highlandscoffee.com.vn/en/highlands-coffee-is-ours.html",
+      "source_type": "official-brand-source",
+      "language": "en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "The November 2022 logo refresh replaced the earlier red, coffee brown and golden brown with a single red on a transparent background."
+      ],
+      "limitations": [
+        "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      ]
+    },
+    {
+      "id": "be-rebrand-2022",
+      "title": "Be brand identity change",
+      "publisher": "Be Group",
+      "url": "https://be.com.vn/tin-tuc/nen-tang-tieu-dung-da-dich-vu-be-thuc-hien-thay-doi-nhan-dien-thuong-hieu/",
+      "source_type": "official-brand-source",
+      "language": "vi",
+      "accessed": "2026-12-24",
+      "supports": [
+        "Be's 2022 logo keeps two main colours, yellow and blue (xanh), in brighter shades."
+      ],
+      "limitations": [
+        "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      ]
+    },
+    {
+      "id": "vinfast-future-blue-2022",
+      "title": "VinFast identity change",
+      "publisher": "VinFast",
+      "url": "https://vinfastauto.com/vn_vi/vinfast-doi-nhan-dien-thuong-hieu-future-blue",
+      "source_type": "official-brand-source",
+      "language": "vi",
+      "accessed": "2026-12-24",
+      "supports": [
+        "Since August 2022 the main identity colour is a blue VinFast calls Future Blue."
+      ],
+      "limitations": [
+        "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      ]
+    },
+    {
+      "id": "vietjet-planes-feature",
+      "title": "Film \"Planes\" featured on VietjetAir jet",
+      "publisher": "Vietjet Air",
+      "url": "https://www.vietjetair.com/en/pages/film-planes-featured-on-vietjetair-jet-1618640627486",
+      "source_type": "official-brand-source",
+      "language": "en",
+      "accessed": "2026-12-24",
+      "supports": [
+        "Vietjet states that red and yellow, the national colours, are its base colours."
+      ],
+      "limitations": [
+        "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      ]
+    },
+    {
+      "id": "greensm-rename-2026",
+      "title": "Xanh SM renamed to Green SM",
+      "publisher": "GSM",
+      "url": "https://www.greensm.com/vn-vi/news/xanh-sm-doi-ten-thanh-green-sm-dong-bo-nhan-dien-thuong-hieu-tren-toan-cau",
+      "source_type": "official-brand-source",
+      "language": "vi",
+      "accessed": "2026-12-24",
+      "supports": [
+        "On 13 April 2026 GSM renamed Xanh SM to Green SM to align the identity across markets."
+      ],
+      "limitations": [
+        "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      ]
+    },
+    {
+      "id": "tiki-rebrand-2023",
+      "title": "Tiki marketplace introduction (Tiki Academy)",
+      "publisher": "Tiki",
+      "url": "https://hocvien.tiki.vn/faq/gioi-thieu-san-tmdt-tiki/",
+      "source_type": "official-brand-source",
+      "language": "vi",
+      "accessed": "2026-12-24",
+      "supports": [
+        "Tiki changed its brand identity on 15 August 2023."
+      ],
+      "limitations": [
+        "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      ]
+    },
+    {
+      "id": "hoa-phat-identity-rollout-2018",
+      "title": "Hoa Phat ten months after the identity change",
+      "publisher": "Hoa Phat Group",
+      "url": "https://www.hoaphat.com.vn/tin-tuc/hinh-anh-hoa-phat-sau-10-thang-chuyen-doi-nhan-dien-thuong-hieu-moi.html",
+      "source_type": "official-brand-source",
+      "language": "vi",
+      "accessed": "2026-12-24",
+      "supports": [
+        "The identity introduced in November 2017 uses two brand blues that are specially produced for signage materials."
+      ],
+      "limitations": [
+        "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      ]
+    },
+    {
+      "id": "mb-new-identity-2019",
+      "title": "MB new identity at 300 outlets",
+      "publisher": "MB",
+      "url": "https://www.mbbank.com.vn/tin-tuc/tin-khac/300-diem-giao-dich-cua-mb-co-nhan-dien-moi-2019-11-4-17-46-10",
+      "source_type": "official-brand-source",
+      "language": "vi",
+      "accessed": "2026-12-24",
+      "supports": [
+        "MB's 2019 identity keeps red and blue, combined with younger supporting colours."
+      ],
+      "limitations": [
+        "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      ]
+    },
+    {
+      "id": "vpbank-repositioning-2022",
+      "title": "VPBank brand repositioning",
+      "publisher": "VPBank",
+      "url": "https://www.vpbank.com.vn/tin-tuc/thong-cao-bao-chi/2022/vpbank-tai-dinh-vi-thuong-hieu-tuyen-bo-su-menh-moi",
+      "source_type": "official-brand-source",
+      "language": "vi",
+      "accessed": "2026-12-24",
+      "supports": [
+        "VPBank's 2022 logo keeps the traditional red and green, with a brighter green."
+      ],
+      "limitations": [
+        "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
       ]
     }
   ]

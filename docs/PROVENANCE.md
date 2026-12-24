@@ -25,11 +25,27 @@ Sources live in [`research/sources.json`](../research/sources.json). The registr
 
 Statuses `official`, `observed` and `approximate` require a direct source URL. `unverified`, `derived` and `repo-default` must not be represented as brand-published facts.
 
-## Research findings added
+## Research findings
 
-- Techcombank's official 2019 strategy deck and 2025 charter show the red/black wordmark and red double-diamond mark. The 2025 annual report documents the current “Be Greater” brand story and diamond-based visual language. None of these sources publishes the exact HEX value used in this repository.
-- MoMo's official developer guidelines document the signature pink background, logo color variants, spacing and minimum-size rules. They do not publish the exact sRGB/HEX value of the pink.
-- Therefore, the repository's Techcombank red and MoMo magenta tokens remain `unverified`. The new sources support qualitative brand claims, not numeric color values.
+Exact values with a published source (checked 2026-12-24):
+
+| Brand | Tokens | Status | Source |
+|---|---|---|---|
+| Viettel | primary `#EE0033`, light gray `#F2F2F2`, black `#000000` | `official` | Viettel Group brand page |
+| FPT | primary `#F37021`, blue `#0066B3`, white | `official` | FPT brand handbook v3.0 |
+| Zalo | primary `#0068FF` | `official` | VNG brand guidelines |
+| MoMo | primary `#A50064`, white | `official` | MoMo Partners brandbook, `@momo-kits/foundation` |
+| Tiki | primary `#1A94FF` | `observed` (December 2022, pre-rebrand) | `@tiki.vn/tini-ui` |
+
+Two earlier working values disagreed with the official source and were corrected: FPT Blue (`#00A0E3` to `#0066B3`) and Viettel Light Gray (`#F5F5F5` to `#F2F2F2`).
+
+Qualitative sources only:
+
+- Techcombank's official 2019 strategy deck and 2025 charter show the red/black wordmark and red double-diamond mark, without an exact HEX value.
+- Vietnam Airlines' 2015 identity guide describes VNA blue and gold; no numeric value could be read from it.
+- Other qualitative findings are recorded per brand under `vn.brand_evidence`.
+
+Brands not listed in the table have no verified colour token. Their values remain `unverified`.
 
 ## Contributor standard
 

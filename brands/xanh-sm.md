@@ -2,6 +2,8 @@
 
 > Electric Mobility, Transportation, Ride-hailing, Logistics.. Modern, sustainable, intelligent, reliable, innovative, and environmentally conscious.
 
+**Name change:** on 13 April 2026 Xanh SM [was renamed Green SM](https://www.greensm.com/vn-vi/news/xanh-sm-doi-ten-thanh-green-sm-dong-bo-nhan-dien-thuong-hieu-tren-toan-cau). The `xanh-sm` slug is kept so existing imports do not break.
+
 ## 1. Visual theme and overview
 
 The identity uses a modular, contemporary symbol and custom typography, supported by a distinctive cyan palette. Its visual language emphasizes electric vehicles, clean transportation, aerodynamic shapes, technology-oriented layouts, and environmental sustainability. The 2024 rebranding introduced a refreshed cyan palette and custom typeface. Important naming update: Xanh SM officially transitioned to Green SM on April 13, 2026, to unify its international identity.
