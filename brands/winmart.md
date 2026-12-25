@@ -18,7 +18,7 @@ WinMart uses a prominent red wordmark, commonly presented against white or red b
 | Dark Gray | `#333333` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+Primary `#ED1C24` is `observed` on the [official website](https://winmart.vn/) (2026-12-25), captured from the computed background colour of the header on the home page. Sampled from the web storefront only. The other palette tokens remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 

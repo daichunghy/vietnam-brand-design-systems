@@ -728,6 +728,16 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for Hòa Phát. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "Hòa Phát"
+    "vn.brand": "Hòa Phát",
+    "vn.brand_evidence": [
+      {
+        "claim": "The identity introduced in November 2017 uses two brand blues that are specially produced for signage materials.",
+        "source_ids": [
+          "hoa-phat-identity-rollout-2018"
+        ],
+        "scope": "colour-and-identity-direction",
+        "limitations": "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      }
+    ]
   }
 }

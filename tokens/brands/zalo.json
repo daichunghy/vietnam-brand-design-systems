@@ -11,11 +11,13 @@
         "hex": "#0068FF"
       },
       "$type": "color",
-      "$description": "Working primary reference listed in brands/zalo.md section 2. Source URL not yet recorded.",
+      "$description": "VNG brand guidelines, Zalo product colour #0068FF, as published by the brand.",
       "$extensions": {
-        "vn.source": "unverified",
-        "vn.source_urls": [],
-        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+        "vn.source": "official",
+        "vn.source_urls": [
+          "https://vng.com.vn/guidelines/brand/colour-palettes.html"
+        ],
+        "vn.provenance_note": "Exact value published in VNG brand guidelines, Zalo product colour. Accessed 2026-12-24."
       }
     },
     "on-primary": {

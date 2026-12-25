@@ -2,10 +2,10 @@
    Documented values match brands/vpbank.md; derived and repo-default
    values are marked in tokens/brands/vpbank.json. */
 :root {
-  --vpbank-color-primary: #00A651;
+  --vpbank-color-primary: #00B74F;
   --vpbank-color-on-primary: #111111;
-  --vpbank-color-primary-hover: #00994B;
-  --vpbank-color-primary-active: #008B44;
+  --vpbank-color-primary-hover: #00A849;
+  --vpbank-color-primary-active: #009A42;
   --vpbank-color-accent-gold-accent: #FFD700;
   --vpbank-color-accent-dark-gray: #333333;
   --vpbank-color-accent-white: #FFFFFF;

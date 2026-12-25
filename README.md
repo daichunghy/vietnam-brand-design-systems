@@ -27,8 +27,9 @@ prototype. The values are working references, not official brand guidelines.
 
 Open [Techcombank's guide](brands/techcombank.md), then inspect its
 [per-brand tokens](tokens/brands/techcombank.json). Official sources support the
-qualitative use of red, but the exact primary HEX is marked unverified. For a
-prototype, use the [Techcombank CSS](tokens/brands/techcombank.css) and see the
+qualitative use of red, and the primary HEX `#ED1C24` is marked `observed` on the
+official website. For a prototype, use the
+[Techcombank CSS](tokens/brands/techcombank.css) and see the
 [example HTML source](examples/techcombank.html).
 
 ## Brand index
@@ -40,16 +41,16 @@ prototype, use the [Techcombank CSS](tokens/brands/techcombank.css) and see the
 | 3 | VinFast | Electric vehicles | `#001E50` | [vinfast](brands/vinfast.md) |
 | 4 | Vingroup | Conglomerate & real estate | `#ED1C24` | [vingroup](brands/vingroup.md) |
 | 5 | FPT | Technology & IT services | `#F37021` | [fpt](brands/fpt.md) |
-| 6 | Techcombank | Banking | `#E31837` | [techcombank](brands/techcombank.md) |
-| 7 | Vietcombank | Banking | `#00703C` | [vietcombank](brands/vietcombank.md) |
+| 6 | Techcombank | Banking | `#ED1C24` | [techcombank](brands/techcombank.md) |
+| 7 | Vietcombank | Banking | `#00512F` | [vietcombank](brands/vietcombank.md) |
 | 8 | MB Bank | Banking | `#0033A0` | [mbbank](brands/mbbank.md) |
-| 9 | VPBank | Banking | `#00A651` | [vpbank](brands/vpbank.md) |
+| 9 | VPBank | Banking | `#00B74F` | [vpbank](brands/vpbank.md) |
 | 10 | MoMo | Fintech & e-wallet | `#A50064` | [momo](brands/momo.md) |
 | 11 | Zalo (VNG) | Messaging & social platform | `#0068FF` | [zalo](brands/zalo.md) |
 | 12 | VNPay | Payments & QR | `#005BAA` | [vnpay](brands/vnpay.md) |
 | 13 | Vietnam Airlines | Aviation | `#0066B3` | [vietnam-airlines](brands/vietnam-airlines.md) |
-| 14 | Vietjet Air | Aviation (low-cost) | `#E30613` | [vietjet](brands/vietjet.md) |
-| 15 | Xanh SM | Electric taxi & mobility | `#00BFA6` | [xanh-sm](brands/xanh-sm.md) |
+| 14 | Vietjet Air | Aviation (low-cost) | `#EC2029` | [vietjet](brands/vietjet.md) |
+| 15 | Xanh SM | Electric taxi & mobility | `#28BDBF` | [xanh-sm](brands/xanh-sm.md) |
 | 16 | be (Be Group) | Ride-hailing & delivery | `#FFC700` | [be](brands/be.md) |
 | 17 | Tiki | E-commerce | `#1A94FF` | [tiki](brands/tiki.md) |
 | 18 | Thế Giới Di Động | Electronics retail (MWG) | `#FFD400` | [the-gioi-di-dong](brands/the-gioi-di-dong.md) |
@@ -57,9 +58,9 @@ prototype, use the [Techcombank CSS](tokens/brands/techcombank.css) and see the
 | 20 | PNJ | Jewelry retail | `#A6093D` | [pnj](brands/pnj.md) |
 | 21 | Hòa Phát | Steel & industry | `#00529B` | [hoa-phat](brands/hoa-phat.md) |
 | 22 | Highlands Coffee | Coffee chain | `#A6192E` | [highlands-coffee](brands/highlands-coffee.md) |
-| 23 | Phúc Long | Tea & coffee chain | `#00693C` | [phuc-long](brands/phuc-long.md) |
+| 23 | Phúc Long | Tea & coffee chain | `#035F1D` | [phuc-long](brands/phuc-long.md) |
 | 24 | TH True Milk | Dairy & FMCG | `#005EB8` | [th-true-milk](brands/th-true-milk.md) |
-| 25 | Biti's | Footwear | `#ED1C24` | [bitis](brands/bitis.md) |
+| 25 | Biti's | Footwear | `#EC1B24` | [bitis](brands/bitis.md) |
 | 26 | WinMart (Masan) | Retail & FMCG | `#ED1C24` | [winmart](brands/winmart.md) |
 
 Each brand file includes a palette card image, the color table, typography

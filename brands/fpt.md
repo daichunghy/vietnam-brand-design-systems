@@ -13,12 +13,12 @@ The FPT logo is a distinctive orange and blue geometric mark, symbolizing innova
 | Color | Hex | Role |
 |---|---|---|
 | Primary | `#F37021` | Primary brand color: headers, primary buttons, key surfaces |
-| FPT Blue | `#00A0E3` | Accent |
+| FPT Blue | `#0066B3` | Accent |
 | FPT Yellow | `#FFDD00` | Accent |
 | Dark Gray | `#333333` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+Primary (FPT Orange), FPT Blue and White are `official`, from the [FPT brand handbook](https://fpt.com/files/STTH%20FPT_20230929.pdf). The handbook's third logo colour is FPT Green `#0DB14B`; it has no yellow, so FPT Yellow and Dark Gray remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 
@@ -89,7 +89,7 @@ When generating a design in the style of FPT: lead with the primary color `#F370
 ```css
 :root {
   --fpt-primary: #F37021;
-  --fpt-accent-1: #00A0E3;
+  --fpt-accent-1: #0066B3;
   --fpt-accent-2: #FFDD00;
   --fpt-accent-3: #333333;
 }

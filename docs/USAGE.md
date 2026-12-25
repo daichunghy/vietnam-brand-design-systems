@@ -33,8 +33,8 @@ Color values use an sRGB object. Components are normalized to the
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.8901960784, 0.0941176471, 0.2156862745],
-        "hex": "#E31837"
+        "components": [0.9294117647, 0.1098039216, 0.1411764706],
+        "hex": "#ED1C24"
       }
     }
   }

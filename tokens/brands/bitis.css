@@ -2,10 +2,10 @@
    Documented values match brands/bitis.md; derived and repo-default
    values are marked in tokens/brands/bitis.json. */
 :root {
-  --bitis-color-primary: #ED1C24;
+  --bitis-color-primary: #EC1B24;
   --bitis-color-on-primary: #FFFFFF;
-  --bitis-color-primary-hover: #DA1A21;
-  --bitis-color-primary-active: #C7181E;
+  --bitis-color-primary-hover: #D91921;
+  --bitis-color-primary-active: #C6171E;
   --bitis-color-accent-hunter-orange: #FF4F00;
   --bitis-color-accent-white: #FFFFFF;
   --bitis-color-accent-dark-gray: #333333;

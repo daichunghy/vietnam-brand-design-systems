@@ -12,13 +12,13 @@ The logo is a distinctive, custom-lettered wordmark rather than a conventional i
 
 | Color | Hex | Role |
 |---|---|---|
-| Primary | `#E30613` | Primary brand color: headers, primary buttons, key surfaces |
+| Primary | `#EC2029` | Primary brand color: headers, primary buttons, key surfaces |
 | Vietjet Yellow | `#FFC20E` | Accent |
 | White | `#FFFFFF` | Accent |
 | Dark Gray | `#333333` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+Primary `#EC2029` is `observed` on the [official website](https://www.vietjetair.com/) (2026-12-25), captured from the dominant opaque pixel colour (94%) of the logo192.png app icon. The same site sets meta theme-color to #D91A21. The other palette tokens remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 
@@ -86,13 +86,13 @@ Evidence: The original identity agency describes the brand as joyful, imaginativ
 
 ## 7. Agent prompt guide
 
-When generating a design in the style of Vietjet Air: lead with the primary color `#E30613` on key surfaces and primary buttons, use the accent colors sparingly for highlights, follow the typography and imagery direction in this file, keep the personality (energetic, youthful, playful, approachable, adventurous, and value-driven.) in every copy and layout choice, and never substitute another brand's palette. Load `tokens/tokens.css` for exact values.
+When generating a design in the style of Vietjet Air: lead with the primary color `#EC2029` on key surfaces and primary buttons, use the accent colors sparingly for highlights, follow the typography and imagery direction in this file, keep the personality (energetic, youthful, playful, approachable, adventurous, and value-driven.) in every copy and layout choice, and never substitute another brand's palette. Load `tokens/tokens.css` for exact values.
 
 ## 8. Tokens
 
 ```css
 :root {
-  --vietjet-primary: #E30613;
+  --vietjet-primary: #EC2029;
   --vietjet-accent-1: #FFC20E;
   --vietjet-accent-2: #FFFFFF;
   --vietjet-accent-3: #333333;

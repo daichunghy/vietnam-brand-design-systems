@@ -12,13 +12,13 @@ The Vietcombank logo is a green stylized "V" that symbolizes growth, stability, 
 
 | Color | Hex | Role |
 |---|---|---|
-| Primary | `#00703C` | Primary brand color: headers, primary buttons, key surfaces |
+| Primary | `#00512F` | Primary brand color: headers, primary buttons, key surfaces |
 | Gold Accent | `#FFD700` | Accent |
 | Dark Gray | `#333333` | Accent |
 | White | `#FFFFFF` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+Primary `#00512F` is `observed` on the [official website](https://www.vietcombank.com.vn/) (2026-12-25), captured from the dominant opaque pixel colour (65%) of the header logo PNG, the wordmark colour. The site stylesheet uses #074C31 for primary buttons (--vcb-btn-primary-bg). The other palette tokens remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 
@@ -82,13 +82,13 @@ Don't sacrifice stability for creative effects.
 
 ## 7. Agent prompt guide
 
-When generating a design in the style of Vietcombank: lead with the primary color `#00703C` on key surfaces and primary buttons, use the accent colors sparingly for highlights, follow the typography and imagery direction in this file, keep the personality (stable, trustworthy, traditional, and reliable.) in every copy and layout choice, and never substitute another brand's palette. Load `tokens/tokens.css` for exact values.
+When generating a design in the style of Vietcombank: lead with the primary color `#00512F` on key surfaces and primary buttons, use the accent colors sparingly for highlights, follow the typography and imagery direction in this file, keep the personality (stable, trustworthy, traditional, and reliable.) in every copy and layout choice, and never substitute another brand's palette. Load `tokens/tokens.css` for exact values.
 
 ## 8. Tokens
 
 ```css
 :root {
-  --vietcombank-primary: #00703C;
+  --vietcombank-primary: #00512F;
   --vietcombank-accent-1: #FFD700;
   --vietcombank-accent-2: #333333;
   --vietcombank-accent-3: #FFFFFF;

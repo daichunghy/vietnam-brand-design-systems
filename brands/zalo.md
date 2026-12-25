@@ -18,7 +18,7 @@ The Zalo logo is a blue wordmark with a distinctive "Z" that conveys speed and c
 | White | `#FFFFFF` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+Primary `#0068FF` is `official`, from the [VNG brand guidelines](https://vng.com.vn/guidelines/brand/colour-palettes.html). The other palette tokens remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 

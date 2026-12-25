@@ -710,6 +710,16 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for Thế Giới Di Động. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "Thế Giới Di Động"
+    "vn.brand": "Thế Giới Di Động",
+    "vn.brand_evidence": [
+      {
+        "claim": "The MWG logo uses yellow and black as its two main colours; sub-brand variants may differ.",
+        "source_ids": [
+          "tgdd-mwg-logo-meaning"
+        ],
+        "scope": "colour-and-identity-direction",
+        "limitations": "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      }
+    ]
   }
 }

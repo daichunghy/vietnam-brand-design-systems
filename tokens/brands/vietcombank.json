@@ -5,17 +5,20 @@
         "colorSpace": "srgb",
         "components": [
           0,
-          0.4392156862745098,
-          0.23529411764705882
+          0.3176470588235294,
+          0.1843137254901961
         ],
-        "hex": "#00703C"
+        "hex": "#00512F"
       },
       "$type": "color",
-      "$description": "Working primary reference listed in brands/vietcombank.md section 2. Source URL not yet recorded.",
+      "$description": "Vietcombank primary #00512F, observed on the official website.",
       "$extensions": {
-        "vn.source": "unverified",
-        "vn.source_urls": [],
-        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+        "vn.source": "observed",
+        "vn.source_urls": [
+          "https://www.vietcombank.com.vn/",
+          "https://www.vietcombank.com.vn/-/media/Project/VCB-Sites/VCB/Home-page/VCB-Logo/Logo-VCB-no-60.png"
+        ],
+        "vn.provenance_note": "Captured from the dominant opaque pixel colour (65%) of the header logo PNG, the wordmark colour. The site stylesheet uses #074C31 for primary buttons (--vcb-btn-primary-bg). Accessed 2026-12-25."
       }
     },
     "on-primary": {
@@ -29,7 +32,7 @@
         "hex": "#FFFFFF"
       },
       "$type": "color",
-      "$description": "Derived: text color on primary, picked by WCAG contrast (white 6.21:1 vs near-black 3.04:1 against #00703C). Not a documented brand value.",
+      "$description": "Derived: text color on primary, picked by WCAG contrast (white 9.47:1 vs near-black 1.99:1 against #00512F). Not a documented brand value.",
       "$extensions": {
         "vn.source": "derived",
         "vn.source_urls": [],
@@ -41,10 +44,10 @@
         "colorSpace": "srgb",
         "components": [
           0,
-          0.403921568627451,
-          0.21568627450980393
+          0.29411764705882354,
+          0.16862745098039217
         ],
-        "hex": "#006737"
+        "hex": "#004B2B"
       },
       "$type": "color",
       "$description": "Derived: primary darkened 8% for hover states. Not a documented brand value.",
@@ -59,10 +62,10 @@
         "colorSpace": "srgb",
         "components": [
           0,
-          0.3686274509803922,
-          0.19607843137254902
+          0.26666666666666666,
+          0.15294117647058825
         ],
-        "hex": "#005E32"
+        "hex": "#004427"
       },
       "$type": "color",
       "$description": "Derived: primary darkened 16% for active states. Not a documented brand value.",

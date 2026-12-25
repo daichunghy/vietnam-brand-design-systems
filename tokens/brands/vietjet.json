@@ -4,18 +4,21 @@
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0.8901960784313725,
-          0.023529411764705882,
-          0.07450980392156863
+          0.9254901960784314,
+          0.12549019607843137,
+          0.1607843137254902
         ],
-        "hex": "#E30613"
+        "hex": "#EC2029"
       },
       "$type": "color",
-      "$description": "Working primary reference listed in brands/vietjet.md section 2. Source URL not yet recorded.",
+      "$description": "Vietjet primary #EC2029, observed on the official website.",
       "$extensions": {
-        "vn.source": "unverified",
-        "vn.source_urls": [],
-        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+        "vn.source": "observed",
+        "vn.source_urls": [
+          "https://www.vietjetair.com/",
+          "https://www.vietjetair.com/logo192.png"
+        ],
+        "vn.provenance_note": "Captured from the dominant opaque pixel colour (94%) of the logo192.png app icon. The same site sets meta theme-color to #D91A21. Accessed 2026-12-25."
       }
     },
     "on-primary": {
@@ -29,7 +32,7 @@
         "hex": "#FFFFFF"
       },
       "$type": "color",
-      "$description": "Derived: text color on primary, picked by WCAG contrast (white 4.88:1 vs near-black 3.87:1 against #E30613). Not a documented brand value.",
+      "$description": "Derived: text color on primary, picked by WCAG contrast (white 4.37:1 vs near-black 4.32:1 against #EC2029). Not a documented brand value.",
       "$extensions": {
         "vn.source": "derived",
         "vn.source_urls": [],
@@ -40,11 +43,11 @@
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0.8196078431372549,
-          0.023529411764705882,
-          0.06666666666666667
+          0.8509803921568627,
+          0.11372549019607843,
+          0.14901960784313725
         ],
-        "hex": "#D10611"
+        "hex": "#D91D26"
       },
       "$type": "color",
       "$description": "Derived: primary darkened 8% for hover states. Not a documented brand value.",
@@ -58,11 +61,11 @@
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0.7490196078431373,
-          0.0196078431372549,
-          0.06274509803921569
+          0.7764705882352941,
+          0.10588235294117647,
+          0.13333333333333333
         ],
-        "hex": "#BF0510"
+        "hex": "#C61B22"
       },
       "$type": "color",
       "$description": "Derived: primary darkened 16% for active states. Not a documented brand value.",
@@ -727,6 +730,16 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for Vietjet Air. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "Vietjet Air"
+    "vn.brand": "Vietjet Air",
+    "vn.brand_evidence": [
+      {
+        "claim": "Vietjet states that red and yellow, the national colours, are its base colours.",
+        "source_ids": [
+          "vietjet-planes-feature"
+        ],
+        "scope": "colour-and-identity-direction",
+        "limitations": "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      }
+    ]
   }
 }

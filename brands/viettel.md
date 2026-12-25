@@ -14,11 +14,11 @@ The Viettel logo is a modern, lowercase wordmark with a red color scheme that si
 |---|---|---|
 | Primary | `#EE0033` | Primary brand color: headers, primary buttons, key surfaces |
 | Viettel Yellow | `#FFCC00` | Accent |
-| Light Gray | `#F5F5F5` | Accent |
+| Light Gray | `#F2F2F2` | Accent |
 | Black | `#000000` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Viettel's official 2021 rebrand announcement confirms red as the main logo color and documents the 'Your way' positioning. It does not publish the exact HEX value, so the numeric token remains `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
+Primary `#EE0033`, Light Gray and Black are `official`: the [Viettel Group brand page](https://viettel.com.vn/en/about-viettel/viettel-group-brand/) publishes their HEX values. That palette has no yellow, so Viettel Yellow and the other neutrals remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 
@@ -90,7 +90,7 @@ When generating a design in the style of Viettel: lead with the primary color `#
 :root {
   --viettel-primary: #EE0033;
   --viettel-accent-1: #FFCC00;
-  --viettel-accent-2: #F5F5F5;
+  --viettel-accent-2: #F2F2F2;
   --viettel-accent-3: #000000;
 }
 ```
@@ -100,4 +100,6 @@ When generating a design in the style of Viettel: lead with the primary color `#
 
 - [Viettel Group: Viettel announces rebranding](https://international.viettel.vn/news-detail/viettel-announces-rebranding) documents the 2021 logo and slogan update, states that red is the logo's main color, and explains the intended brand associations.
 
-The source supports the qualitative red color family and positioning. It does not publish an sRGB/HEX code, font file or full digital design system. Keep the primary token as a working reference until a technical specification is found.
+- [Viettel Group: brand page](https://viettel.com.vn/en/about-viettel/viettel-group-brand/) publishes PANTONE, CMYK, RGB and HEX values for Viettel red, three grays and black.
+
+The announcement supports the qualitative red color family and positioning; the brand page supplies the exact values. Neither publishes a font file or a full digital design system.

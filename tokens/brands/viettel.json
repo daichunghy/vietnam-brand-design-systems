@@ -11,11 +11,13 @@
         "hex": "#EE0033"
       },
       "$type": "color",
-      "$description": "Working primary reference listed in brands/viettel.md section 2. Source URL not yet recorded.",
+      "$description": "Viettel Group brand page #EE0033, as published by the brand.",
       "$extensions": {
-        "vn.source": "unverified",
-        "vn.source_urls": [],
-        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+        "vn.source": "official",
+        "vn.source_urls": [
+          "https://viettel.com.vn/en/about-viettel/viettel-group-brand/"
+        ],
+        "vn.provenance_note": "Exact value published in Viettel Group brand page. Accessed 2026-12-24."
       }
     },
     "on-primary": {
@@ -95,18 +97,20 @@
         "$value": {
           "colorSpace": "srgb",
           "components": [
-            0.9607843137254902,
-            0.9607843137254902,
-            0.9607843137254902
+            0.9490196078431372,
+            0.9490196078431372,
+            0.9490196078431372
           ],
-          "hex": "#F5F5F5"
+          "hex": "#F2F2F2"
         },
         "$type": "color",
-        "$description": "Working accent reference listed in 'Light Gray' from brands/viettel.md section 2. Source URL not yet recorded.",
+        "$description": "Viettel Group brand page #F2F2F2, as published by the brand.",
         "$extensions": {
-          "vn.source": "unverified",
-          "vn.source_urls": [],
-          "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+          "vn.source": "official",
+          "vn.source_urls": [
+            "https://viettel.com.vn/en/about-viettel/viettel-group-brand/"
+          ],
+          "vn.provenance_note": "Exact value published in Viettel Group brand page. Accessed 2026-12-24."
         }
       },
       "black": {
@@ -120,11 +124,13 @@
           "hex": "#000000"
         },
         "$type": "color",
-        "$description": "Working accent reference listed in 'Black' from brands/viettel.md section 2. Source URL not yet recorded.",
+        "$description": "Viettel Group brand page #000000, as published by the brand.",
         "$extensions": {
-          "vn.source": "unverified",
-          "vn.source_urls": [],
-          "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+          "vn.source": "official",
+          "vn.source_urls": [
+            "https://viettel.com.vn/en/about-viettel/viettel-group-brand/"
+          ],
+          "vn.provenance_note": "Exact value published in Viettel Group brand page. Accessed 2026-12-24."
         }
       },
       "white-neutrals": {
@@ -754,7 +760,7 @@
           "viettel-rebranding-2021"
         ],
         "scope": "logo-color-and-brand-personality",
-        "limitations": "The announcement does not publish the exact sRGB/HEX code; #EE0033 remains an unverified working value."
+        "limitations": "The announcement does not publish a HEX code; see viettel-group-brand-page."
       },
       {
         "claim": "The 2021 rebrand introduced the 'Your way' slogan alongside a change in the group's development strategy.",

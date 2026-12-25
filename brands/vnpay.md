@@ -18,7 +18,7 @@ The VNPay logo is a bold red wordmark with a modern, digital design. Its visual 
 | White | `#FFFFFF` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+Primary `#005BAA` and VNPay red `#ED1C24` are `observed` on the [official website](https://vnpay.vn/) (2026-12-25), captured from the exact opaque pixel colours of favicon-32x32.png. The site favicon.svg uses the near-identical #005AA9 and #EC1C24. The other palette tokens remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 

@@ -11,11 +11,14 @@
         "hex": "#A50064"
       },
       "$type": "color",
-      "$description": "Working primary reference listed in brands/momo.md section 2. Source URL not yet recorded.",
+      "$description": "MoMo's @momo-kits/foundation 0.170.14 (pink_MoMo_Branding) and the MoMo Partners brandbook #A50064, as published by the brand.",
       "$extensions": {
-        "vn.source": "unverified",
-        "vn.source_urls": [],
-        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+        "vn.source": "official",
+        "vn.source_urls": [
+          "https://registry.npmjs.org/@momo-kits/foundation/-/foundation-0.170.14.tgz",
+          "https://momopartners.m-n.associates/en/colors/momo-color-palette/"
+        ],
+        "vn.provenance_note": "Exact value published in MoMo's @momo-kits/foundation 0.170.14 (pink_MoMo_Branding) and the MoMo Partners brandbook. Accessed 2026-12-24."
       }
     },
     "on-primary": {
@@ -120,11 +123,13 @@
           "hex": "#FFFFFF"
         },
         "$type": "color",
-        "$description": "Working accent reference listed in 'White' from brands/momo.md section 2. Source URL not yet recorded.",
+        "$description": "MoMo Partners brandbook, primary colours #FFFFFF, as published by the brand.",
         "$extensions": {
-          "vn.source": "unverified",
-          "vn.source_urls": [],
-          "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+          "vn.source": "official",
+          "vn.source_urls": [
+            "https://momopartners.m-n.associates/en/colors/momo-color-palette/"
+          ],
+          "vn.provenance_note": "Exact value published in MoMo Partners brandbook, primary colours. Accessed 2026-12-24."
         }
       }
     },
@@ -736,7 +741,7 @@
           "momo-brand-usage-guidelines"
         ],
         "scope": "logo-usage-and-background",
-        "limitations": "The guide does not publish the exact sRGB/HEX value of the signature pink; #A50064 remains unverified."
+        "limitations": "This guide does not publish the HEX value; see momo-kits-foundation and momo-partners-brandbook-colors."
       },
       {
         "claim": "MoMo's Mini App guideline specifies white wordmark/icon use and pink-white or black-white icon variants, with minimum-size and clear-space requirements.",
@@ -744,7 +749,7 @@
           "momo-mini-app-branding-guidelines"
         ],
         "scope": "logo-color-variants-and-clear-space",
-        "limitations": "The guideline does not publish the exact sRGB/HEX value of the pink icon; #A50064 remains unverified."
+        "limitations": "This guideline does not publish the HEX value; see momo-kits-foundation and momo-partners-brandbook-colors."
       }
     ]
   }

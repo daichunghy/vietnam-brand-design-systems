@@ -728,6 +728,16 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for Vingroup. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "Vingroup"
+    "vn.brand": "Vingroup",
+    "vn.brand_evidence": [
+      {
+        "claim": "Vingroup's logo is a bird flying toward the sun in red and yellow, the colours of the national flag.",
+        "source_ids": [
+          "vingroup-annual-report-2024"
+        ],
+        "scope": "colour-and-identity-direction",
+        "limitations": "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      }
+    ]
   }
 }

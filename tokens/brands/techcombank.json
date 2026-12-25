@@ -4,18 +4,20 @@
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0.8901960784313725,
-          0.09411764705882353,
-          0.21568627450980393
+          0.9294117647058824,
+          0.10980392156862745,
+          0.1411764705882353
         ],
-        "hex": "#E31837"
+        "hex": "#ED1C24"
       },
       "$type": "color",
-      "$description": "Working primary reference listed in brands/techcombank.md section 2. Source URL not yet recorded.",
+      "$description": "Techcombank primary #ED1C24, observed on the official website.",
       "$extensions": {
-        "vn.source": "unverified",
-        "vn.source_urls": [],
-        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+        "vn.source": "observed",
+        "vn.source_urls": [
+          "https://techcombank.com/"
+        ],
+        "vn.provenance_note": "Captured from the --accent CSS custom property in the computed style of :root. The site also declares --primary-red #ED1B24, and its logo SVG fills #EC1C24. Accessed 2026-12-25."
       }
     },
     "on-primary": {
@@ -29,7 +31,7 @@
         "hex": "#FFFFFF"
       },
       "$type": "color",
-      "$description": "Derived: text color on primary, picked by WCAG contrast (white 4.72:1 vs near-black 4.00:1 against #E31837). Not a documented brand value.",
+      "$description": "Derived: text color on primary, picked by WCAG contrast (white 4.38:1 vs near-black 4.31:1 against #ED1C24). Not a documented brand value.",
       "$extensions": {
         "vn.source": "derived",
         "vn.source_urls": [],
@@ -40,11 +42,11 @@
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0.8196078431372549,
-          0.08627450980392157,
-          0.2
+          0.8549019607843137,
+          0.10196078431372549,
+          0.12941176470588237
         ],
-        "hex": "#D11633"
+        "hex": "#DA1A21"
       },
       "$type": "color",
       "$description": "Derived: primary darkened 8% for hover states. Not a documented brand value.",
@@ -58,11 +60,11 @@
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0.7490196078431373,
-          0.0784313725490196,
-          0.1803921568627451
+          0.7803921568627451,
+          0.09411764705882353,
+          0.11764705882352941
         ],
-        "hex": "#BF142E"
+        "hex": "#C7181E"
       },
       "$type": "color",
       "$description": "Derived: primary darkened 16% for active states. Not a documented brand value.",
@@ -77,18 +79,20 @@
         "$value": {
           "colorSpace": "srgb",
           "components": [
-            1,
-            0.8431372549019608,
-            0
+            0.8392156862745098,
+            0.7254901960784313,
+            0.45098039215686275
           ],
-          "hex": "#FFD700"
+          "hex": "#D6B973"
         },
         "$type": "color",
-        "$description": "Working accent reference listed in 'Gold Accent' from brands/techcombank.md section 2. Source URL not yet recorded.",
+        "$description": "Techcombank primary-gold #D6B973, observed on the official website.",
         "$extensions": {
-          "vn.source": "unverified",
-          "vn.source_urls": [],
-          "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+          "vn.source": "observed",
+          "vn.source_urls": [
+            "https://techcombank.com/"
+          ],
+          "vn.provenance_note": "Captured from the --primary-gold CSS custom property in the computed style of :root. Accessed 2026-12-25."
         }
       },
       "dark-gray": {
@@ -737,7 +741,7 @@
           "techcombank-charter-2025"
         ],
         "scope": "qualitative-logo-appearance",
-        "limitations": "These sources do not publish sRGB/HEX values; the repository's #E31837 primary token remains unverified."
+        "limitations": "These sources do not publish sRGB/HEX values; the primary token is observed from techcombank.com instead."
       },
       {
         "claim": "The 2025 annual report documents the 'Be Greater' brand story, the 'Change banking, Change lives' vision and a visual language using red and blue diamond forms.",

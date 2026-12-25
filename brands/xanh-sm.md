@@ -2,6 +2,8 @@
 
 > Electric Mobility, Transportation, Ride-hailing, Logistics.. Modern, sustainable, intelligent, reliable, innovative, and environmentally conscious.
 
+**Name change:** on 13 April 2026 Xanh SM [was renamed Green SM](https://www.greensm.com/vn-vi/news/xanh-sm-doi-ten-thanh-green-sm-dong-bo-nhan-dien-thuong-hieu-tren-toan-cau). The `xanh-sm` slug is kept so existing imports do not break.
+
 ## 1. Visual theme and overview
 
 The identity uses a modular, contemporary symbol and custom typography, supported by a distinctive cyan palette. Its visual language emphasizes electric vehicles, clean transportation, aerodynamic shapes, technology-oriented layouts, and environmental sustainability. The 2024 rebranding introduced a refreshed cyan palette and custom typeface. Important naming update: Xanh SM officially transitioned to Green SM on April 13, 2026, to unify its international identity.
@@ -12,13 +14,13 @@ The identity uses a modular, contemporary symbol and custom typography, supporte
 
 | Color | Hex | Role |
 |---|---|---|
-| Primary | `#00BFA6` | Primary brand color: headers, primary buttons, key surfaces |
+| Primary | `#28BDBF` | Primary brand color: headers, primary buttons, key surfaces |
 | Deep Teal | `#00897B` | Accent |
 | White | `#FFFFFF` | Accent |
 | Dark Gray | `#333333` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+Primary `#28BDBF` is `observed` on the [official website](https://www.greensm.com/vn-vi) (2026-12-25), captured from the --primary CSS custom property in the computed style of :root. The site favicon uses the brighter #2DCCD3. The other palette tokens remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 
@@ -90,13 +92,13 @@ Evidence: InSpace Creative documents the 2024 rebranding, including its refreshe
 
 ## 7. Agent prompt guide
 
-When generating a design in the style of Xanh SM: lead with the primary color `#00BFA6` on key surfaces and primary buttons, use the accent colors sparingly for highlights, follow the typography and imagery direction in this file, keep the personality (modern, sustainable, intelligent, reliable, innovative, and environmentally conscious.) in every copy and layout choice, and never substitute another brand's palette. Load `tokens/tokens.css` for exact values.
+When generating a design in the style of Xanh SM: lead with the primary color `#28BDBF` on key surfaces and primary buttons, use the accent colors sparingly for highlights, follow the typography and imagery direction in this file, keep the personality (modern, sustainable, intelligent, reliable, innovative, and environmentally conscious.) in every copy and layout choice, and never substitute another brand's palette. Load `tokens/tokens.css` for exact values.
 
 ## 8. Tokens
 
 ```css
 :root {
-  --xanh-sm-primary: #00BFA6;
+  --xanh-sm-primary: #28BDBF;
   --xanh-sm-accent-1: #00897B;
   --xanh-sm-accent-2: #FFFFFF;
   --xanh-sm-accent-3: #333333;

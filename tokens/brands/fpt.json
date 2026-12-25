@@ -11,11 +11,13 @@
         "hex": "#F37021"
       },
       "$type": "color",
-      "$description": "Working primary reference listed in brands/fpt.md section 2. Source URL not yet recorded.",
+      "$description": "FPT Group brand handbook v3.0 (4 October 2023), logo colours #F37021, as published by the brand.",
       "$extensions": {
-        "vn.source": "unverified",
-        "vn.source_urls": [],
-        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+        "vn.source": "official",
+        "vn.source_urls": [
+          "https://fpt.com/files/STTH%20FPT_20230929.pdf"
+        ],
+        "vn.provenance_note": "Exact value published in FPT Group brand handbook v3.0 (4 October 2023), logo colours. Accessed 2026-12-24."
       }
     },
     "on-primary": {
@@ -78,17 +80,19 @@
           "colorSpace": "srgb",
           "components": [
             0,
-            0.6274509803921569,
-            0.8901960784313725
+            0.4,
+            0.7019607843137254
           ],
-          "hex": "#00A0E3"
+          "hex": "#0066B3"
         },
         "$type": "color",
-        "$description": "Working accent reference listed in 'FPT Blue' from brands/fpt.md section 2. Source URL not yet recorded.",
+        "$description": "FPT Group brand handbook v3.0 (4 October 2023), logo colours #0066B3, as published by the brand.",
         "$extensions": {
-          "vn.source": "unverified",
-          "vn.source_urls": [],
-          "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+          "vn.source": "official",
+          "vn.source_urls": [
+            "https://fpt.com/files/STTH%20FPT_20230929.pdf"
+          ],
+          "vn.provenance_note": "Exact value published in FPT Group brand handbook v3.0 (4 October 2023), logo colours. Accessed 2026-12-24."
         }
       },
       "fpt-yellow": {
@@ -138,11 +142,13 @@
           "hex": "#FFFFFF"
         },
         "$type": "color",
-        "$description": "Working accent reference listed in 'White / neutrals' from brands/fpt.md section 2. Source URL not yet recorded.",
+        "$description": "FPT Group brand handbook v3.0 (4 October 2023), logo colours #FFFFFF, as published by the brand.",
         "$extensions": {
-          "vn.source": "unverified",
-          "vn.source_urls": [],
-          "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+          "vn.source": "official",
+          "vn.source_urls": [
+            "https://fpt.com/files/STTH%20FPT_20230929.pdf"
+          ],
+          "vn.provenance_note": "Exact value published in FPT Group brand handbook v3.0 (4 October 2023), logo colours. Accessed 2026-12-24."
         }
       }
     },

@@ -5,13 +5,13 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        "primary": "#E31837",
+        "primary": "#ED1C24",
         "on-primary": "#FFFFFF",
-        "primary-hover": "#D11633",
-        "primary-active": "#BF142E",
+        "primary-hover": "#DA1A21",
+        "primary-active": "#C7181E",
         "surface": "#FFFFFF",
         "text": "#333333",
-        "accent-gold-accent": "#FFD700",
+        "accent-gold-accent": "#D6B973",
         "accent-dark-gray": "#333333",
         "accent-white": "#FFFFFF"
 },

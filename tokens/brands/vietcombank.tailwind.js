@@ -5,10 +5,10 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        "primary": "#00703C",
+        "primary": "#00512F",
         "on-primary": "#FFFFFF",
-        "primary-hover": "#006737",
-        "primary-active": "#005E32",
+        "primary-hover": "#004B2B",
+        "primary-active": "#004427",
         "surface": "#FFFFFF",
         "text": "#333333",
         "accent-gold-accent": "#FFD700",

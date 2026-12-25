@@ -5,17 +5,19 @@
         "colorSpace": "srgb",
         "components": [
           0,
-          0.6509803921568628,
-          0.3176470588235294
+          0.7176470588235294,
+          0.30980392156862746
         ],
-        "hex": "#00A651"
+        "hex": "#00B74F"
       },
       "$type": "color",
-      "$description": "Working primary reference listed in brands/vpbank.md section 2. Source URL not yet recorded.",
+      "$description": "VPBank primary #00B74F, observed on the official website.",
       "$extensions": {
-        "vn.source": "unverified",
-        "vn.source_urls": [],
-        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+        "vn.source": "observed",
+        "vn.source_urls": [
+          "https://www.vpbank.com.vn/"
+        ],
+        "vn.provenance_note": "Captured from the --color-vpbank CSS custom property in the home page stylesheet. The site favicon is red (#EB2227), which this palette does not list. Accessed 2026-12-25."
       }
     },
     "on-primary": {
@@ -29,7 +31,7 @@
         "hex": "#111111"
       },
       "$type": "color",
-      "$description": "Derived: text color on primary, picked by WCAG contrast (white 3.19:1 vs near-black 5.91:1 against #00A651). Not a documented brand value.",
+      "$description": "Derived: text color on primary, picked by WCAG contrast (white 2.66:1 vs near-black 7.09:1 against #00B74F). Not a documented brand value.",
       "$extensions": {
         "vn.source": "derived",
         "vn.source_urls": [],
@@ -41,10 +43,10 @@
         "colorSpace": "srgb",
         "components": [
           0,
-          0.6,
-          0.29411764705882354
+          0.6588235294117647,
+          0.28627450980392155
         ],
-        "hex": "#00994B"
+        "hex": "#00A849"
       },
       "$type": "color",
       "$description": "Derived: primary darkened 8% for hover states. Not a documented brand value.",
@@ -59,10 +61,10 @@
         "colorSpace": "srgb",
         "components": [
           0,
-          0.5450980392156862,
-          0.26666666666666666
+          0.6039215686274509,
+          0.25882352941176473
         ],
-        "hex": "#008B44"
+        "hex": "#009A42"
       },
       "$type": "color",
       "$description": "Derived: primary darkened 16% for active states. Not a documented brand value.",
@@ -728,6 +730,16 @@
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Design tokens for VPBank. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.brand": "VPBank"
+    "vn.brand": "VPBank",
+    "vn.brand_evidence": [
+      {
+        "claim": "VPBank's 2022 logo keeps the traditional red and green, with a brighter green.",
+        "source_ids": [
+          "vpbank-repositioning-2022"
+        ],
+        "scope": "colour-and-identity-direction",
+        "limitations": "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      }
+    ]
   }
 }

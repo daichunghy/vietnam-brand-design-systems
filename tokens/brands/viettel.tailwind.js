@@ -12,7 +12,7 @@ module.exports = {
         "surface": "#FFFFFF",
         "text": "#333333",
         "accent-viettel-yellow": "#FFCC00",
-        "accent-light-gray": "#F5F5F5",
+        "accent-light-gray": "#F2F2F2",
         "accent-black": "#000000",
         "accent-white-neutrals": "#FFFFFF"
 },

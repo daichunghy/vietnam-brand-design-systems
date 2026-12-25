@@ -11,7 +11,7 @@ module.exports = {
         "primary-active": "#CC5E1C",
         "surface": "#FFFFFF",
         "text": "#333333",
-        "accent-fpt-blue": "#00A0E3",
+        "accent-fpt-blue": "#0066B3",
         "accent-fpt-yellow": "#FFDD00",
         "accent-dark-gray": "#333333",
         "accent-white-neutrals": "#FFFFFF"
