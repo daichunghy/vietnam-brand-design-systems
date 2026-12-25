@@ -12,13 +12,13 @@ The Techcombank logo is a bold red square with a white stylized "T" that conveys
 
 | Color | Hex | Role |
 |---|---|---|
-| Primary | `#E31837` | Primary brand color: headers, primary buttons, key surfaces |
-| Gold Accent | `#FFD700` | Accent |
+| Primary | `#ED1C24` | Primary brand color: headers, primary buttons, key surfaces |
+| Gold Accent | `#D6B973` | Accent |
 | Dark Gray | `#333333` | Accent |
 | White | `#FFFFFF` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Official materials support the qualitative red/black wordmark and double-diamond mark, but do not publish exact sRGB/HEX values. Palette tokens therefore remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
+Primary `#ED1C24` and primary gold `#D6B973` are `observed` on the [official website](https://techcombank.com/) (2026-12-25), captured from the --accent CSS custom property in the computed style of :root. The site also declares --primary-red #ED1B24, and its logo SVG fills #EC1C24. The other palette tokens remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 
@@ -82,14 +82,14 @@ Don't sacrifice clarity for artistic effects.
 
 ## 7. Agent prompt guide
 
-When generating a design in the style of Techcombank: lead with the primary color `#E31837` on key surfaces and primary buttons, use the accent colors sparingly for highlights, follow the typography and imagery direction in this file, keep the personality (trustworthy, modern, premium, and customer-focused.) in every copy and layout choice, and never substitute another brand's palette. Load `tokens/tokens.css` for exact values.
+When generating a design in the style of Techcombank: lead with the primary color `#ED1C24` on key surfaces and primary buttons, use the accent colors sparingly for highlights, follow the typography and imagery direction in this file, keep the personality (trustworthy, modern, premium, and customer-focused.) in every copy and layout choice, and never substitute another brand's palette. Load `tokens/tokens.css` for exact values.
 
 ## 8. Tokens
 
 ```css
 :root {
-  --techcombank-primary: #E31837;
-  --techcombank-accent-1: #FFD700;
+  --techcombank-primary: #ED1C24;
+  --techcombank-accent-1: #D6B973;
   --techcombank-accent-2: #333333;
   --techcombank-accent-3: #FFFFFF;
 }

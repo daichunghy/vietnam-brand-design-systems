@@ -12,13 +12,13 @@ The VPBank logo is a green stylized "V" that symbolizes growth, prosperity, and 
 
 | Color | Hex | Role |
 |---|---|---|
-| Primary | `#00A651` | Primary brand color: headers, primary buttons, key surfaces |
+| Primary | `#00B74F` | Primary brand color: headers, primary buttons, key surfaces |
 | Gold Accent | `#FFD700` | Accent |
 | Dark Gray | `#333333` | Accent |
 | White | `#FFFFFF` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+Primary `#00B74F` is `observed` on the [official website](https://www.vpbank.com.vn/) (2026-12-25), captured from the --color-vpbank CSS custom property in the home page stylesheet. The site favicon is red (#EB2227), which this palette does not list. The other palette tokens remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 
@@ -82,13 +82,13 @@ Don't sacrifice clarity for artistic effects.
 
 ## 7. Agent prompt guide
 
-When generating a design in the style of VPBank: lead with the primary color `#00A651` on key surfaces and primary buttons, use the accent colors sparingly for highlights, follow the typography and imagery direction in this file, keep the personality (vibrant, prosperous, modern, and customer-focused.) in every copy and layout choice, and never substitute another brand's palette. Load `tokens/tokens.css` for exact values.
+When generating a design in the style of VPBank: lead with the primary color `#00B74F` on key surfaces and primary buttons, use the accent colors sparingly for highlights, follow the typography and imagery direction in this file, keep the personality (vibrant, prosperous, modern, and customer-focused.) in every copy and layout choice, and never substitute another brand's palette. Load `tokens/tokens.css` for exact values.
 
 ## 8. Tokens
 
 ```css
 :root {
-  --vpbank-primary: #00A651;
+  --vpbank-primary: #00B74F;
   --vpbank-accent-1: #FFD700;
   --vpbank-accent-2: #333333;
   --vpbank-accent-3: #FFFFFF;

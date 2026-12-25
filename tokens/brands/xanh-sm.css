@@ -2,10 +2,10 @@
    Documented values match brands/xanh-sm.md; derived and repo-default
    values are marked in tokens/brands/xanh-sm.json. */
 :root {
-  --xanh-sm-color-primary: #00BFA6;
+  --xanh-sm-color-primary: #28BDBF;
   --xanh-sm-color-on-primary: #111111;
-  --xanh-sm-color-primary-hover: #00B099;
-  --xanh-sm-color-primary-active: #00A08B;
+  --xanh-sm-color-primary-hover: #25AEB0;
+  --xanh-sm-color-primary-active: #229FA0;
   --xanh-sm-color-accent-deep-teal: #00897B;
   --xanh-sm-color-accent-white: #FFFFFF;
   --xanh-sm-color-accent-dark-gray: #333333;

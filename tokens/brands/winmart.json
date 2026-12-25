@@ -11,11 +11,13 @@
         "hex": "#ED1C24"
       },
       "$type": "color",
-      "$description": "Working primary reference listed in brands/winmart.md section 2. Source URL not yet recorded.",
+      "$description": "WinMart primary #ED1C24, observed on the official website.",
       "$extensions": {
-        "vn.source": "unverified",
-        "vn.source_urls": [],
-        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+        "vn.source": "observed",
+        "vn.source_urls": [
+          "https://winmart.vn/"
+        ],
+        "vn.provenance_note": "Captured from the computed background colour of the header on the home page. Sampled from the web storefront only. Accessed 2026-12-25."
       }
     },
     "on-primary": {

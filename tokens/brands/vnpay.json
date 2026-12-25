@@ -11,11 +11,14 @@
         "hex": "#005BAA"
       },
       "$type": "color",
-      "$description": "Working primary reference listed in brands/vnpay.md section 2. Source URL not yet recorded.",
+      "$description": "VNPay primary #005BAA, observed on the official website.",
       "$extensions": {
-        "vn.source": "unverified",
-        "vn.source_urls": [],
-        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+        "vn.source": "observed",
+        "vn.source_urls": [
+          "https://vnpay.vn/",
+          "https://vnpay.vn/favicon-32x32.png"
+        ],
+        "vn.provenance_note": "Captured from the exact opaque pixel colours of favicon-32x32.png. The site favicon.svg uses the near-identical #005AA9 and #EC1C24. Accessed 2026-12-25."
       }
     },
     "on-primary": {
@@ -84,11 +87,14 @@
           "hex": "#ED1C24"
         },
         "$type": "color",
-        "$description": "Working accent reference listed in 'VNPay Red' from brands/vnpay.md section 2. Source URL not yet recorded.",
+        "$description": "VNPay VNPay red #ED1C24, observed on the official website.",
         "$extensions": {
-          "vn.source": "unverified",
-          "vn.source_urls": [],
-          "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+          "vn.source": "observed",
+          "vn.source_urls": [
+            "https://vnpay.vn/",
+            "https://vnpay.vn/favicon-32x32.png"
+          ],
+          "vn.provenance_note": "Captured from the exact opaque pixel colours of favicon-32x32.png. Accessed 2026-12-25."
         }
       },
       "gold-accent": {

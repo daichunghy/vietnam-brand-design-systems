@@ -2,10 +2,10 @@
    Documented values match brands/vietjet.md; derived and repo-default
    values are marked in tokens/brands/vietjet.json. */
 :root {
-  --vietjet-color-primary: #E30613;
+  --vietjet-color-primary: #EC2029;
   --vietjet-color-on-primary: #FFFFFF;
-  --vietjet-color-primary-hover: #D10611;
-  --vietjet-color-primary-active: #BF0510;
+  --vietjet-color-primary-hover: #D91D26;
+  --vietjet-color-primary-active: #C61B22;
   --vietjet-color-accent-vietjet-yellow: #FFC20E;
   --vietjet-color-accent-white: #FFFFFF;
   --vietjet-color-accent-dark-gray: #333333;

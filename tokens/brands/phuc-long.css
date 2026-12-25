@@ -2,10 +2,10 @@
    Documented values match brands/phuc-long.md; derived and repo-default
    values are marked in tokens/brands/phuc-long.json. */
 :root {
-  --phuc-long-color-primary: #00693C;
+  --phuc-long-color-primary: #035F1D;
   --phuc-long-color-on-primary: #FFFFFF;
-  --phuc-long-color-primary-hover: #006137;
-  --phuc-long-color-primary-active: #005832;
+  --phuc-long-color-primary-hover: #03571B;
+  --phuc-long-color-primary-active: #035018;
   --phuc-long-color-accent-tea-gold: #C9A227;
   --phuc-long-color-accent-cream: #F5EFE6;
   --phuc-long-color-accent-white: #FFFFFF;

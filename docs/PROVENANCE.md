@@ -27,7 +27,7 @@ Statuses `official`, `observed` and `approximate` require a direct source URL. `
 
 ## Research findings
 
-Exact values with a published source (checked 2026-12-24):
+Exact values with a published or observed source (checked 2026-12-24 and 2026-12-25):
 
 | Brand | Tokens | Status | Source |
 |---|---|---|---|
@@ -36,16 +36,25 @@ Exact values with a published source (checked 2026-12-24):
 | Zalo | primary `#0068FF` | `official` | VNG brand guidelines |
 | MoMo | primary `#A50064`, white | `official` | MoMo Partners brandbook, `@momo-kits/foundation` |
 | Tiki | primary `#1A94FF` | `observed` (December 2022, pre-rebrand) | `@tiki.vn/tini-ui` |
+| Techcombank | primary `#ED1C24`, primary gold `#D6B973` | `observed` | https://techcombank.com/ |
+| VNPay | primary `#005BAA`, VNPay red `#ED1C24` | `observed` | https://vnpay.vn/ |
+| WinMart | primary `#ED1C24` | `observed` | https://winmart.vn/ |
+| Vietjet | primary `#EC2029` | `observed` | https://www.vietjetair.com/ |
+| Green SM (Xanh SM) | primary `#28BDBF` | `observed` | https://www.greensm.com/vn-vi |
+| Phuc Long | primary `#035F1D` | `observed` | https://phuclong.com.vn/vi |
+| VPBank | primary `#00B74F` | `observed` | https://www.vpbank.com.vn/ |
+| Biti's | primary `#EC1B24` | `observed` | https://bitis.com.vn/ |
+| Vietcombank | primary `#00512F` | `observed` | https://www.vietcombank.com.vn/ |
 
 Two earlier working values disagreed with the official source and were corrected: FPT Blue (`#00A0E3` to `#0066B3`) and Viettel Light Gray (`#F5F5F5` to `#F2F2F2`).
 
 Qualitative sources only:
 
-- Techcombank's official 2019 strategy deck and 2025 charter show the red/black wordmark and red double-diamond mark, without an exact HEX value.
+- Techcombank's official 2019 strategy deck and 2025 charter show the red/black wordmark and red double-diamond mark, without an exact HEX value (the observed web value is in the table).
 - Vietnam Airlines' 2015 identity guide describes VNA blue and gold; no numeric value could be read from it.
 - Other qualitative findings are recorded per brand under `vn.brand_evidence`.
 
-Brands not listed in the table have no verified colour token. Their values remain `unverified`.
+Brands not listed in the table have no verified colour token. Their values remain `unverified`. On 2026-12-25 their websites could not be sampled for a clear brand colour: some refused automated access, some did not respond, and Be's logo file could not be loaded. No bot protection was bypassed.
 
 ## Contributor standard
 

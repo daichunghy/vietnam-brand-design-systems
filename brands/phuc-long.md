@@ -12,13 +12,13 @@ The logo combines a distinctive symbol with a rounded, customized Space Grotesk-
 
 | Color | Hex | Role |
 |---|---|---|
-| Primary | `#00693C` | Primary brand color: headers, primary buttons, key surfaces |
+| Primary | `#035F1D` | Primary brand color: headers, primary buttons, key surfaces |
 | Tea Gold | `#C9A227` | Accent |
 | Cream | `#F5EFE6` | Accent |
 | White | `#FFFFFF` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+Primary `#035F1D` is `observed` on the [official website](https://phuclong.com.vn/vi) (2026-12-25), captured from the --primary CSS custom property in the computed style of :root. The site favicon uses #025F1F. The other palette tokens remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 
@@ -120,13 +120,13 @@ Evidence: The publicly accessible Phúc Long guidelines document specifies the t
 
 ## 7. Agent prompt guide
 
-When generating a design in the style of Phúc Long: lead with the primary color `#00693C` on key surfaces and primary buttons, use the accent colors sparingly for highlights, follow the typography and imagery direction in this file, keep the personality (heritage-rich, passionate, welcoming, authentic, and quality-focused.) in every copy and layout choice, and never substitute another brand's palette. Load `tokens/tokens.css` for exact values.
+When generating a design in the style of Phúc Long: lead with the primary color `#035F1D` on key surfaces and primary buttons, use the accent colors sparingly for highlights, follow the typography and imagery direction in this file, keep the personality (heritage-rich, passionate, welcoming, authentic, and quality-focused.) in every copy and layout choice, and never substitute another brand's palette. Load `tokens/tokens.css` for exact values.
 
 ## 8. Tokens
 
 ```css
 :root {
-  --phuc-long-primary: #00693C;
+  --phuc-long-primary: #035F1D;
   --phuc-long-accent-1: #C9A227;
   --phuc-long-accent-2: #F5EFE6;
   --phuc-long-accent-3: #FFFFFF;

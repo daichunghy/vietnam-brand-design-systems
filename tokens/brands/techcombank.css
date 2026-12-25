@@ -2,11 +2,11 @@
    Documented values match brands/techcombank.md; derived and repo-default
    values are marked in tokens/brands/techcombank.json. */
 :root {
-  --techcombank-color-primary: #E31837;
+  --techcombank-color-primary: #ED1C24;
   --techcombank-color-on-primary: #FFFFFF;
-  --techcombank-color-primary-hover: #D11633;
-  --techcombank-color-primary-active: #BF142E;
-  --techcombank-color-accent-gold-accent: #FFD700;
+  --techcombank-color-primary-hover: #DA1A21;
+  --techcombank-color-primary-active: #C7181E;
+  --techcombank-color-accent-gold-accent: #D6B973;
   --techcombank-color-accent-dark-gray: #333333;
   --techcombank-color-accent-white: #FFFFFF;
   --techcombank-color-surface: #FFFFFF;

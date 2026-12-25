@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Marked primary colours of 9 more brands as `observed` from their official websites (Techcombank, VNPay, WinMart, Vietjet, Green SM, Phuc Long, VPBank, Biti's, Vietcombank).
+- **Changed values:** Techcombank primary `#E31837` to `#ED1C24` and gold `#FFD700` to `#D6B973`; Vietjet `#E30613` to `#EC2029`; Green SM `#00BFA6` to `#28BDBF`; Phuc Long `#00693C` to `#035F1D`; VPBank `#00A651` to `#00B74F`; Biti's `#ED1C24` to `#EC1B24`; Vietcombank `#00703C` to `#00512F`. Derived hover, active and on-primary tokens follow.
 - Verified colour tokens for Viettel, FPT, Zalo and MoMo as `official`, and Tiki blue as `observed`, with source URLs and access dates.
 - **Changed values:** FPT Blue `#00A0E3` to `#0066B3` and Viettel Light Gray `#F5F5F5` to `#F2F2F2`, to match the brands' published specifications.
 - Added qualitative brand evidence for 11 more brands, and noted that Xanh SM is now Green SM.

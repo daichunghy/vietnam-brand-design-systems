@@ -4,18 +4,20 @@
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0,
-          0.7490196078431373,
-          0.6509803921568628
+          0.1568627450980392,
+          0.7411764705882353,
+          0.7490196078431373
         ],
-        "hex": "#00BFA6"
+        "hex": "#28BDBF"
       },
       "$type": "color",
-      "$description": "Working primary reference listed in brands/xanh-sm.md section 2. Source URL not yet recorded.",
+      "$description": "Green SM (Xanh SM) primary #28BDBF, observed on the official website.",
       "$extensions": {
-        "vn.source": "unverified",
-        "vn.source_urls": [],
-        "vn.provenance_note": "No direct source URL is recorded for this value yet; treat it as an unverified working reference."
+        "vn.source": "observed",
+        "vn.source_urls": [
+          "https://www.greensm.com/vn-vi"
+        ],
+        "vn.provenance_note": "Captured from the --primary CSS custom property in the computed style of :root. The site favicon uses the brighter #2DCCD3. Accessed 2026-12-25."
       }
     },
     "on-primary": {
@@ -29,7 +31,7 @@
         "hex": "#111111"
       },
       "$type": "color",
-      "$description": "Derived: text color on primary, picked by WCAG contrast (white 2.33:1 vs near-black 8.10:1 against #00BFA6). Not a documented brand value.",
+      "$description": "Derived: text color on primary, picked by WCAG contrast (white 2.30:1 vs near-black 8.20:1 against #28BDBF). Not a documented brand value.",
       "$extensions": {
         "vn.source": "derived",
         "vn.source_urls": [],
@@ -40,11 +42,11 @@
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0,
-          0.6901960784313725,
-          0.6
+          0.1450980392156863,
+          0.6823529411764706,
+          0.6901960784313725
         ],
-        "hex": "#00B099"
+        "hex": "#25AEB0"
       },
       "$type": "color",
       "$description": "Derived: primary darkened 8% for hover states. Not a documented brand value.",
@@ -58,11 +60,11 @@
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0,
-          0.6274509803921569,
-          0.5450980392156862
+          0.13333333333333333,
+          0.6235294117647059,
+          0.6274509803921569
         ],
-        "hex": "#00A08B"
+        "hex": "#229FA0"
       },
       "$type": "color",
       "$description": "Derived: primary darkened 16% for active states. Not a documented brand value.",

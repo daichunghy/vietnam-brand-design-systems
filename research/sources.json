@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "checked_on": "2026-12-24",
+  "checked_on": "2026-12-25",
   "methodology": "A source supports only the claims listed. Qualitative evidence for a logo or brand story does not validate an exact sRGB/HEX token.",
   "sources": [
     {
@@ -417,6 +417,152 @@
       ],
       "limitations": [
         "Qualitative only: this source publishes no HEX value, so it verifies no colour token."
+      ]
+    },
+    {
+      "id": "techcombank-official-website-colour",
+      "title": "Techcombank official website",
+      "publisher": "Techcombank",
+      "url": "https://techcombank.com/",
+      "source_type": "official-website",
+      "language": "vi",
+      "accessed": "2026-12-25",
+      "supports": [
+        "#ED1C24 from the --accent CSS custom property in the computed style of :root",
+        "#D6B973 from the --primary-gold CSS custom property in the computed style of :root"
+      ],
+      "limitations": [
+        "The site also declares --primary-red #ED1B24, and its logo SVG fills #EC1C24.",
+        "An observed web value, not a published brand specification."
+      ]
+    },
+    {
+      "id": "vnpay-official-website-colour",
+      "title": "VNPay official website",
+      "publisher": "VNPay",
+      "url": "https://vnpay.vn/favicon-32x32.png",
+      "source_type": "official-website",
+      "language": "vi",
+      "accessed": "2026-12-25",
+      "supports": [
+        "#005BAA from the exact opaque pixel colours of favicon-32x32.png",
+        "#ED1C24 from the exact opaque pixel colours of favicon-32x32.png"
+      ],
+      "limitations": [
+        "The site favicon.svg uses the near-identical #005AA9 and #EC1C24.",
+        "An observed web value, not a published brand specification."
+      ]
+    },
+    {
+      "id": "winmart-official-website-colour",
+      "title": "WinMart official website",
+      "publisher": "WinMart",
+      "url": "https://winmart.vn/",
+      "source_type": "official-website",
+      "language": "vi",
+      "accessed": "2026-12-25",
+      "supports": [
+        "#ED1C24 from the computed background colour of the header on the home page"
+      ],
+      "limitations": [
+        "Sampled from the web storefront only.",
+        "An observed web value, not a published brand specification."
+      ]
+    },
+    {
+      "id": "vietjet-official-website-colour",
+      "title": "Vietjet official website",
+      "publisher": "Vietjet",
+      "url": "https://www.vietjetair.com/logo192.png",
+      "source_type": "official-website",
+      "language": "vi",
+      "accessed": "2026-12-25",
+      "supports": [
+        "#EC2029 from the dominant opaque pixel colour (94%) of the logo192.png app icon"
+      ],
+      "limitations": [
+        "The same site sets meta theme-color to #D91A21.",
+        "An observed web value, not a published brand specification."
+      ]
+    },
+    {
+      "id": "xanh-sm-official-website-colour",
+      "title": "Green SM (Xanh SM) official website",
+      "publisher": "Green SM (Xanh SM)",
+      "url": "https://www.greensm.com/vn-vi",
+      "source_type": "official-website",
+      "language": "vi",
+      "accessed": "2026-12-25",
+      "supports": [
+        "#28BDBF from the --primary CSS custom property in the computed style of :root"
+      ],
+      "limitations": [
+        "The site favicon uses the brighter #2DCCD3.",
+        "An observed web value, not a published brand specification."
+      ]
+    },
+    {
+      "id": "phuc-long-official-website-colour",
+      "title": "Phuc Long official website",
+      "publisher": "Phuc Long",
+      "url": "https://phuclong.com.vn/vi",
+      "source_type": "official-website",
+      "language": "vi",
+      "accessed": "2026-12-25",
+      "supports": [
+        "#035F1D from the --primary CSS custom property in the computed style of :root"
+      ],
+      "limitations": [
+        "The site favicon uses #025F1F.",
+        "An observed web value, not a published brand specification."
+      ]
+    },
+    {
+      "id": "vpbank-official-website-colour",
+      "title": "VPBank official website",
+      "publisher": "VPBank",
+      "url": "https://www.vpbank.com.vn/",
+      "source_type": "official-website",
+      "language": "vi",
+      "accessed": "2026-12-25",
+      "supports": [
+        "#00B74F from the --color-vpbank CSS custom property in the home page stylesheet"
+      ],
+      "limitations": [
+        "The site favicon is red (#EB2227), which this palette does not list.",
+        "An observed web value, not a published brand specification."
+      ]
+    },
+    {
+      "id": "bitis-official-website-colour",
+      "title": "Biti's official website",
+      "publisher": "Biti's",
+      "url": "https://bitis.com.vn/",
+      "source_type": "official-website",
+      "language": "vi",
+      "accessed": "2026-12-25",
+      "supports": [
+        "#EC1B24 from the fill attributes of the inline logo SVG on the home page"
+      ],
+      "limitations": [
+        "The same logo also uses blue #034EA0, which this palette does not list.",
+        "An observed web value, not a published brand specification."
+      ]
+    },
+    {
+      "id": "vietcombank-official-website-colour",
+      "title": "Vietcombank official website",
+      "publisher": "Vietcombank",
+      "url": "https://www.vietcombank.com.vn/-/media/Project/VCB-Sites/VCB/Home-page/VCB-Logo/Logo-VCB-no-60.png",
+      "source_type": "official-website",
+      "language": "vi",
+      "accessed": "2026-12-25",
+      "supports": [
+        "#00512F from the dominant opaque pixel colour (65%) of the header logo PNG, the wordmark colour"
+      ],
+      "limitations": [
+        "The site stylesheet uses #074C31 for primary buttons (--vcb-btn-primary-bg).",
+        "An observed web value, not a published brand specification."
       ]
     }
   ]

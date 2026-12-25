@@ -2,10 +2,10 @@
    Documented values match brands/vietcombank.md; derived and repo-default
    values are marked in tokens/brands/vietcombank.json. */
 :root {
-  --vietcombank-color-primary: #00703C;
+  --vietcombank-color-primary: #00512F;
   --vietcombank-color-on-primary: #FFFFFF;
-  --vietcombank-color-primary-hover: #006737;
-  --vietcombank-color-primary-active: #005E32;
+  --vietcombank-color-primary-hover: #004B2B;
+  --vietcombank-color-primary-active: #004427;
   --vietcombank-color-accent-gold-accent: #FFD700;
   --vietcombank-color-accent-dark-gray: #333333;
   --vietcombank-color-accent-white: #FFFFFF;

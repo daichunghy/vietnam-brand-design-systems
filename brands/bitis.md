@@ -12,13 +12,13 @@ The identity uses a distinctive lowercase wordmark and a compact blue-and-red gr
 
 | Color | Hex | Role |
 |---|---|---|
-| Primary | `#ED1C24` | Primary brand color: headers, primary buttons, key surfaces |
+| Primary | `#EC1B24` | Primary brand color: headers, primary buttons, key surfaces |
 | Hunter Orange | `#FF4F00` | Accent |
 | White | `#FFFFFF` | Accent |
 | Dark Gray | `#333333` | Accent |
 | White / neutrals | `#FFFFFF` | Backgrounds, cards, breathing room |
 
-Palette entries in this guide are working references. Their matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+Primary `#EC1B24` is `observed` on the [official website](https://bitis.com.vn/) (2026-12-25), captured from the fill attributes of the inline logo SVG on the home page. The same logo also uses blue #034EA0, which this palette does not list. The other palette tokens remain `unverified`. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 3. Typography
 
@@ -98,13 +98,13 @@ Evidence: The publicly accessible identity reference includes separate sections 
 
 ## 7. Agent prompt guide
 
-When generating a design in the style of Biti's: lead with the primary color `#ED1C24` on key surfaces and primary buttons, use the accent colors sparingly for highlights, follow the typography and imagery direction in this file, keep the personality (energetic, optimistic, resilient, approachable, and proudly vietnamese.) in every copy and layout choice, and never substitute another brand's palette. Load `tokens/tokens.css` for exact values.
+When generating a design in the style of Biti's: lead with the primary color `#EC1B24` on key surfaces and primary buttons, use the accent colors sparingly for highlights, follow the typography and imagery direction in this file, keep the personality (energetic, optimistic, resilient, approachable, and proudly vietnamese.) in every copy and layout choice, and never substitute another brand's palette. Load `tokens/tokens.css` for exact values.
 
 ## 8. Tokens
 
 ```css
 :root {
-  --bitis-primary: #ED1C24;
+  --bitis-primary: #EC1B24;
   --bitis-accent-1: #FF4F00;
   --bitis-accent-2: #FFFFFF;
   --bitis-accent-3: #333333;
