@@ -1,0 +1,14 @@
+name: Bug report
+description: Report an incorrect token, broken link, or script error
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Reference source (optional)
