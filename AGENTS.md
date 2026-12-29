@@ -11,7 +11,7 @@ Independent design reference for 26 Vietnamese brands with Markdown guides, JSON
 - Values are working references, not official brand guidelines.
 - Keep `docs/PROVENANCE.md` confidence labels accurate (`observed` vs. official sources); never invent citations or HEX claims.
 
-## Checks (Python 3.12 + Node 20)
+## Setup, build and tests (Python 3.12 + Node 20)
 
 ```bash
 python3 scripts/validate.py
@@ -22,5 +22,7 @@ node --check gallery/app.js && node --check gallery/brand.js && node --check gal
 python3 scripts/build_pages.py _site
 node gallery/asset-root.test.cjs _site
 ```
+
+## Conventions
 
 See `.github/workflows/validate.yml` for the full CI validation and Pages smoke checks.
