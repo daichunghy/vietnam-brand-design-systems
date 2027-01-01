@@ -16,6 +16,7 @@ Independent design reference for 26 Vietnamese brands with Markdown guides, JSON
 ```bash
 python3 scripts/validate.py
 python3 scripts/validate_tokens.py
+node --test scripts/color-exports.test.cjs
 python3 gallery/validate.py
 node --test gallery/brand-detail.test.cjs gallery/search.test.cjs
 node --check gallery/app.js && node --check gallery/brand.js && node --check gallery/compare.js

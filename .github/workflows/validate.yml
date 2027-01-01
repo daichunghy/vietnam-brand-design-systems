@@ -26,6 +26,7 @@ jobs:
         run: |
           python3 scripts/validate.py
           python3 scripts/validate_tokens.py
+          node --test scripts/color-exports.test.cjs
       - name: Validate gallery and detail pages
         run: |
           python3 gallery/validate.py

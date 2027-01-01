@@ -71,9 +71,12 @@ entry to `official`, `observed`, or `approximate`.
 ```bash
 python3 scripts/validate.py
 python3 scripts/validate_tokens.py
+node --test scripts/color-exports.test.cjs
 ```
 
 The token validator checks the DTCG value shapes used here, source
 metadata, manifest parity, CSS and Tailwind primary values, and
 examples that use colors outside their own brand token set. It is a
 focused repository validator, not a full DTCG implementation.
+The Node test checks that every DTCG color key and value is present
+in both the CSS and actual Tailwind exports, with no extra color keys.

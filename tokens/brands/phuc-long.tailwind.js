@@ -10,6 +10,7 @@ module.exports = {
         "primary-hover": "#03571B",
         "primary-active": "#035018",
         "surface": "#FFFFFF",
+        "surface-warm": "#F5EFE6",
         "text": "#333333",
         "accent-tea-gold": "#C9A227",
         "accent-cream": "#F5EFE6",
