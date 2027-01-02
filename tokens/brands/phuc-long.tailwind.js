@@ -10,12 +10,13 @@ module.exports = {
         "primary-hover": "#03571B",
         "primary-active": "#035018",
         "surface": "#FFFFFF",
+        "surface-warm": "#F5EFE6",
         "text": "#333333",
         "accent-tea-gold": "#C9A227",
         "accent-cream": "#F5EFE6",
         "accent-white": "#FFFFFF"
 },
-      fontFamily: { sans: ["Montserrat", "sans-serif"] },
+      fontFamily: { sans: ["Montserrat", "sans-serif"], display: ["\"Space Grotesk\"", "Montserrat", "sans-serif"] },
       borderRadius: {
         "none": "0px",
         "sm": "4px",
