@@ -52,3 +52,76 @@ for (const { slug } of brands) {
     assert.deepEqual(actual, expected);
   });
 }
+
+// CSS and the CommonJS Tailwind theme expose the same recommended family
+// stacks (plus the documented implementation fallback) and spacing/radii.
+// The CSS export also carries the repository's full type scale.
+function fontStack(value) {
+  const families = Array.isArray(value) ? [...value] : [value];
+  return [...families, 'sans-serif'];
+}
+
+function normalizeFamily(value) {
+  return value.trim().replace(/^(['"])(.*)\1$/, '$2');
+}
+
+function dimensionGroup(group) {
+  return Object.fromEntries(Object.entries(group)
+    .filter(([key]) => !key.startsWith('$'))
+    .map(([key, token]) => {
+      assert.equal(token.$type, 'dimension', key);
+      return [key, token.$value.value + token.$value.unit];
+    }));
+}
+
+function cssGroup(css, slug, prefix) {
+  const full = '--' + slug + '-' + prefix;
+  const values = {};
+  for (const [, name, value] of css.replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/(--[\w-]+):\s*([^;]+);/g)) {
+    if (!name.startsWith(full)) continue;
+    const key = name.slice(full.length);
+    assert.ok(!Object.hasOwn(values, key), slug + ': duplicate CSS variable ' + name);
+    values[key] = value.trim();
+  }
+  return values;
+}
+
+for (const { slug } of brands) {
+  const file = path.join(root, 'brands', slug);
+  test(slug + ': CSS typography, spacing and radii match DTCG', () => {
+    const tokens = require(file + '.json');
+    const css = fs.readFileSync(file + '.css', 'utf8');
+    const families = { '': fontStack(tokens.font.family.$value) };
+    if (tokens.font['family-display']) {
+      families['-display'] = fontStack(tokens.font['family-display'].$value);
+    }
+    const actual = Object.fromEntries(Object.entries(cssGroup(css, slug, 'font-family'))
+      .map(([key, value]) => [key, value.split(',').map(normalizeFamily)]));
+    assert.deepEqual(actual, families);
+    assert.deepEqual(cssGroup(css, slug, 'space-'), dimensionGroup(tokens.spacing));
+    assert.deepEqual(cssGroup(css, slug, 'radius-'), dimensionGroup(tokens.radius));
+    for (const [field, prefix] of [['fontSize', 'font-size-'], ['lineHeight', 'line-height-'], ['fontWeight', 'font-weight-']]) {
+      const expected = Object.fromEntries(Object.entries(tokens.font.scale)
+        .filter(([key]) => !key.startsWith('$'))
+        .map(([key, scale]) => {
+          const value = scale[field].$value;
+          return [key, typeof value === 'object' ? value.value + value.unit : String(value)];
+        }));
+      assert.deepEqual(cssGroup(css, slug, prefix), expected);
+    }
+  });
+
+  test(slug + ': Tailwind families, spacing and radii match DTCG', () => {
+    const tokens = require(file + '.json');
+    const theme = require(file + '.tailwind.js').theme.extend;
+    const families = { sans: fontStack(tokens.font.family.$value) };
+    if (tokens.font['family-display']) {
+      families.display = fontStack(tokens.font['family-display'].$value);
+    }
+    const actual = Object.fromEntries(Object.entries(theme.fontFamily)
+      .map(([key, value]) => [key, value.map(normalizeFamily)]));
+    assert.deepEqual(actual, families);
+    assert.deepEqual(theme.spacing, dimensionGroup(tokens.spacing));
+    assert.deepEqual(theme.borderRadius, dimensionGroup(tokens.radius));
+  });
+}

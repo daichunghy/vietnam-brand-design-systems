@@ -15,7 +15,7 @@ module.exports = {
         "accent-dark-gray": "#333333",
         "accent-white": "#FFFFFF"
 },
-      fontFamily: { sans: ["Montserrat", "Open Sans", "sans-serif"] },
+      fontFamily: { sans: ["Montserrat", "Open Sans", "sans-serif"], display: ["\"Playfair Display\"", "Montserrat", "\"Open Sans\"", "sans-serif"] },
       borderRadius: {
         "none": "0px",
         "sm": "4px",

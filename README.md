@@ -105,8 +105,12 @@ npx skills add daichunghy/vietnam-brand-design-systems
   brand you are designing for, plus its per-brand token JSON for values and
   provenance.
 - **Design tools & code**: use the per-brand CSS or DTCG 2025.10 JSON in
-  [the token index](tokens/index.json). The top-level `tokens/tokens.json`
-  is a legacy palette export, not DTCG.
+  [the token index](tokens/index.json). The per-brand CommonJS Tailwind
+  theme exports colors, spacing, radii and recommended font stacks
+  (`font-sans`, plus `font-display` where a distinct display stack is
+  recorded). Load the actual fonts separately; JSON/CSS provide the full
+  type scale. The top-level `tokens/tokens.json` is a legacy palette
+  export, not DTCG.
 
 ## Repository structure
 

@@ -16,7 +16,7 @@ module.exports = {
         "accent-cream": "#F5EFE6",
         "accent-white": "#FFFFFF"
 },
-      fontFamily: { sans: ["Montserrat", "sans-serif"] },
+      fontFamily: { sans: ["Montserrat", "sans-serif"], display: ["\"Space Grotesk\"", "Montserrat", "sans-serif"] },
       borderRadius: {
         "none": "0px",
         "sm": "4px",

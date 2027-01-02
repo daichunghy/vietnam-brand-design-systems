@@ -16,7 +16,7 @@ module.exports = {
         "accent-cream": "#F5EFE6",
         "accent-white": "#FFFFFF"
 },
-      fontFamily: { sans: ["Montserrat", "Be Vietnam Pro", "sans-serif"] },
+      fontFamily: { sans: ["Montserrat", "Be Vietnam Pro", "sans-serif"], display: ["\"Roboto Slab\"", "Montserrat", "\"Be Vietnam Pro\"", "sans-serif"] },
       borderRadius: {
         "none": "0px",
         "sm": "4px",
